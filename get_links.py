@@ -118,6 +118,38 @@ def sport_category(sport: str) -> str:
     return "other"
 
 
+def sport_icon(sport: str) -> str:
+    cat = sport_category(sport)
+    if cat == "football":
+        return "⚽"
+    if cat == "volleyball":
+        return "🏐"
+    if cat == "table_tennis":
+        return "🏓"
+    if cat == "tennis":
+        return "🎾"
+    if cat == "esport":
+        return "🎮"
+    s = plain(sport)
+    if "basket" in s or "bong ro" in s or s == "bongro":
+        return "🏀"
+    if "badminton" in s or "cau long" in s or s == "caulong":
+        return "🏸"
+    if "baseball" in s or "bong chay" in s:
+        return "⚾"
+    if "hockey" in s:
+        return "🏒"
+    if "rugby" in s:
+        return "🏉"
+    if "cricket" in s:
+        return "🏏"
+    if "formula" in s or "f1" in s or "dua xe" in s:
+        return "🏎️"
+    if "vo thuat" in s or "vothuat" in s or "box" in s or "mma" in s or "ufc" in s:
+        return "🥊"
+    return "🏆"
+
+
 def _is_epl(k: str, women: bool) -> bool:
     if re.fullmatch(
         r"(?:(?:english|england|eng) )?premier league|(?:english|england|eng) (?:pr|epl)|epl|"
@@ -1186,10 +1218,11 @@ def build_m3u(all_matches: list[dict]) -> tuple[str, int, int, int]:
         live = is_match_live(m)
         main_group = m["league"] if m["league"] in GROUP_RANK else GROUP_FOOTBALL_OTHER
         ts_val = m.get("ts") or parse_vn_time_to_ts(m.get("time_str") or "") or 9999999999
+        icon = sport_icon(m.get("sport") or "football")
         if live:
-            prefix = f"🔴 LIVE {m['time_str']}" if m.get("time_str") else "🔴 LIVE"
+            prefix = f"🔴 {icon} LIVE {m['time_str']}" if m.get("time_str") else f"🔴 {icon} LIVE"
         else:
-            prefix = f"⏰ {m['time_str']}" if m.get("time_str") else "📅 Sắp đá"
+            prefix = f"⏰ {icon} {m['time_str']}" if m.get("time_str") else f"📅 {icon} Sắp đá"
         match_title = f"{m['home']} vs {m['away']}" if m["away"] else m["home"]
 
         target_groups = [main_group] + ([GROUP_LIVE] if live else [])
