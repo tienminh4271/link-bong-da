@@ -28,6 +28,7 @@ SITE_KEY_MAP = {
     "giovang": "giovang_url",
     "xoilac": "xoilac_url",
     "antlive": "antlive_url",
+    "hoiquan": "hoiquan_url",
 }
 
 
@@ -187,7 +188,7 @@ def help_text(cfg: dict) -> str:
         "• /live — Chỉ quét các trận đang LIVE\n"
         "• /file — Gửi file thethao_tonghop.m3u về Telegram\n"
         "• /doi <web> <link> — Đổi tên miền (vd: /doi xoilac https://xoilac87.co)\n"
-        "   (<web>: chuoichien | giovang | xoilac | antlive)\n"
+        "   (<web>: chuoichien | giovang | xoilac | antlive | hoiquan)\n"
         "• /auto <phut> — Tự quét định kỳ (vd: /auto 60, tắt: /auto 0)\n"
         "• /status — Xem cấu hình hiện tại\n\n"
         f"⏱ Tự động quét: {auto_str}"
@@ -249,6 +250,7 @@ def handle_command(token: str, chat_id: str, text: str, cfg: dict) -> None:
             f"• Giờ Vàng: {site_cfg.get('giovang_url', '')}",
             f"• Xôi Lạc: {site_cfg.get('xoilac_url', '')}",
             f"• Antlive: {site_cfg.get('antlive_url', '')}",
+            f"• Hội Quán: {site_cfg.get('hoiquan_url', '')}",
             f"• Chế độ link: {site_cfg.get('quality', 'fhd')}",
             f"• Tự động quét: {f'Mỗi {mins} phút' if mins > 0 else 'Tắt'}",
         ]

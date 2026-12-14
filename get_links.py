@@ -28,6 +28,7 @@ DEFAULT_CONFIG = {
     "giovang_url": "https://giovang.hair",
     "xoilac_url": "https://xoilac86xk.co",
     "antlive_url": "https://antlive116.com",
+    "hoiquan_url": "https://hoiquantv.tech",
     "quality": "fhd",
     "drive_out": r"K:\My Drive\LinkBongDa\thethao_tonghop.m3u",
     "warp_auto": True,
@@ -1193,6 +1194,101 @@ def fetch_antlive(
 
 
 # ---------------------------------------------------------------------------
+# Nguồn 5: Hội Quán TV (hoiquantv.tech)
+# ---------------------------------------------------------------------------
+def fetch_hoiquan(site_url: str, quality_mode: str, live_only: bool) -> list[dict]:
+    import requests  # type: ignore
+
+    resp = requests.post(
+        f"{site_url}/h5/api/api/",
+        data={"service": "Home.GetHot", "limit": "100"},
+        headers={
+            "User-Agent": USER_AGENT,
+            "Origin": site_url,
+            "Referer": f"{site_url}/",
+        },
+        timeout=15,
+    )
+    resp.raise_for_status()
+    payload = resp.json()
+    items = ((payload.get("data") or {}).get("info")) or []
+
+    results: list[dict] = []
+    for item in items:
+        if not isinstance(item, dict):
+            continue
+        uid = str(item.get("uid") or "").strip()
+        if not uid:
+            continue
+
+        bname = (item.get("user_nicename") or "BLV").strip()
+        raw_streams: list[tuple[str, str, str]] = []
+        pull_h5 = (item.get("pull_h5") or "").strip()
+        pull = (item.get("pull") or "").strip()
+        if pull_h5:
+            raw_streams.append((bname, "FHD", pull_h5))
+        if pull:
+            lbl = "FHD" if ".m3u8" in pull.lower() else "FLV"
+            raw_streams.append((bname, lbl, pull))
+
+        picked = select_streams(raw_streams, quality_mode)
+        if not picked:
+            continue
+
+        raw_title = (item.get("title") or "").strip()
+        raw_league = ""
+        match_part = raw_title
+        m_gg = re.match(r"^\[GG\]([^\[]+)\[([^\]]+)\]$", raw_title)
+        if m_gg:
+            raw_league = m_gg.group(1).strip()
+            match_part = m_gg.group(2).strip()
+
+        if re.search(r"\s+vs\s+", match_part, flags=re.IGNORECASE):
+            parts = re.split(r"\s+vs\s+", match_part, maxsplit=1, flags=re.IGNORECASE)
+            home_name, away_name = parts[0].strip(), parts[1].strip()
+        else:
+            home_name, away_name = match_part or bname, ""
+
+        stream_code = str(item.get("stream") or "")
+        league_low = raw_league.lower()
+        if stream_code.startswith("201_") or "basketball" in league_low or "uba" in league_low:
+            sport = "basketball"
+        elif stream_code.startswith("203_") or "tennis" in league_low:
+            sport = "tennis"
+        elif stream_code.startswith("204_") or "volley" in league_low:
+            sport = "volleyball"
+        else:
+            sport = "football"
+
+        logo = (item.get("thumb") or item.get("avatar_thumb") or item.get("avatar") or "").strip()
+        if "default_thumb.jpg" in logo or "default.jpg" in logo:
+            alt_logo = (item.get("avatar_thumb") or item.get("avatar") or "").strip()
+            if alt_logo and "default" not in alt_logo:
+                logo = alt_logo
+
+        ts = int(item.get("starttime") or 0)
+
+        results.append(
+            {
+                "source": "HoiQuan",
+                "id": uid,
+                "sport": sport,
+                "league": normalize_league_name(sport, raw_league),
+                "home": home_name,
+                "away": away_name,
+                "logo": logo,
+                "live": True,
+                "time_str": format_vn_time_ts(ts),
+                "ts": ts,
+                "referer": f"{site_url}/",
+                "streams": picked,
+            }
+        )
+
+    return results
+
+
+# ---------------------------------------------------------------------------
 # Xuất file M3U gộp chung giải đấu
 # ---------------------------------------------------------------------------
 LIVE_WINDOW_SEC = 3 * 3600
@@ -1259,17 +1355,19 @@ def build_m3u(all_matches: list[dict]) -> tuple[str, int, int, int]:
     return "\n".join(lines) + "\n", len(group_matches), len(all_ids), len(entries)
 
 
-def run_interactive(cfg: dict) -> tuple[str, str, str, str, bool, Path]:
+def run_interactive(cfg: dict) -> tuple[str, str, str, str, str, str, bool, Path]:
     print("=== TOOL TONG HOP LINK THE THAO M3U (TELEVIZO / SPORTS TV) ===")
     cc = input(f"1. Link ChuoiChienTV (Enter = [{cfg['chuoichien_url']}]): ").strip()
     gv = input(f"2. Link GioVangTV    (Enter = [{cfg['giovang_url']}]): ").strip()
     xl = input(f"3. Link XoiLac86     (Enter = [{cfg['xoilac_url']}]): ").strip()
     al = input(f"4. Link Antlive      (Enter = [{cfg['antlive_url']}]): ").strip()
+    hq = input(f"5. Link HoiQuanTV    (Enter = [{cfg['hoiquan_url']}]): ").strip()
 
     chuoichien_url = normalize_site_url(cc, cfg["chuoichien_url"])
     giovang_url = normalize_site_url(gv, cfg["giovang_url"])
     xoilac_url = normalize_site_url(xl, cfg["xoilac_url"])
     antlive_url = normalize_site_url(al, cfg["antlive_url"])
+    hoiquan_url = normalize_site_url(hq, cfg["hoiquan_url"])
 
     default_q = "1" if cfg.get("quality", "fhd") == "fhd" else "2"
     print("\nChon che do lay link:")
@@ -1286,6 +1384,7 @@ def run_interactive(cfg: dict) -> tuple[str, str, str, str, bool, Path]:
         giovang_url,
         xoilac_url,
         antlive_url,
+        hoiquan_url,
         quality_mode,
         live_only,
         BASE_DIR / "thethao_tonghop.m3u",
@@ -1298,12 +1397,13 @@ def main() -> None:
     cfg = load_config()
 
     parser = argparse.ArgumentParser(
-        description="Tổng hợp .m3u từ Chuối Chiên TV, Giờ Vàng TV, Xôi Lạc 86, Antlive."
+        description="Tổng hợp .m3u từ Chuối Chiên TV, Giờ Vàng TV, Xôi Lạc 86, Antlive, Hội Quán TV."
     )
     parser.add_argument("--chuoichien", help="URL trang Chuối Chiên TV")
     parser.add_argument("--giovang", help="URL trang Giờ Vàng TV")
     parser.add_argument("--xoilac", help="URL trang Xôi Lạc 86")
     parser.add_argument("--antlive", help="URL trang Antlive")
+    parser.add_argument("--hoiquan", help="URL trang Hội Quán TV")
     parser.add_argument("--quality", choices=["fhd", "all"], help="Chế độ link: fhd hoặc all")
     parser.add_argument("--live-only", action="store_true", help="Chỉ lấy trận đang LIVE")
     parser.add_argument(
@@ -1315,12 +1415,13 @@ def main() -> None:
     args = parser.parse_args()
 
     if len(sys.argv) == 1 and not args.no_prompt:
-        cc_url, gv_url, xl_url, al_url, quality_mode, live_only, out_path = run_interactive(cfg)
+        cc_url, gv_url, xl_url, al_url, hq_url, quality_mode, live_only, out_path = run_interactive(cfg)
     else:
         cc_url = normalize_site_url(args.chuoichien or "", cfg["chuoichien_url"])
         gv_url = normalize_site_url(args.giovang or "", cfg["giovang_url"])
         xl_url = normalize_site_url(args.xoilac or "", cfg["xoilac_url"])
         al_url = normalize_site_url(args.antlive or "", cfg["antlive_url"])
+        hq_url = normalize_site_url(args.hoiquan or "", cfg["hoiquan_url"])
         quality_mode = args.quality or cfg.get("quality") or "fhd"
         live_only = args.live_only
         out_path = Path(args.out)
@@ -1329,6 +1430,7 @@ def main() -> None:
     cfg["giovang_url"] = gv_url
     cfg["xoilac_url"] = xl_url
     cfg["antlive_url"] = al_url
+    cfg["hoiquan_url"] = hq_url
     cfg["quality"] = quality_mode
     save_config(cfg)
 
@@ -1337,10 +1439,11 @@ def main() -> None:
 
     all_matches: list[dict] = []
 
-    # Chuối Chiên & Giờ Vàng chạy mạng trực tiếp cho nhanh
+    # Chuối Chiên, Giờ Vàng & Hội Quán chạy mạng trực tiếp cho nhanh
     for label, fn, url in (
         ("ChuoiChienTV", fetch_chuoichien, cc_url),
         ("GioVangTV", fetch_giovang, gv_url),
+        ("HoiQuanTV", fetch_hoiquan, hq_url),
     ):
         print(f"Dang quet {label} ({url}) ...")
         try:
