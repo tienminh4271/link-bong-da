@@ -959,10 +959,16 @@ def fetch_antlive(
         print("  -> [Bo qua] Chua cai playwright (pip install playwright).")
         return []
 
-    edge_ua = (
-        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-        "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 Edg/131.0.0.0"
-    )
+    if sys.platform == "win32":
+        browser_ua = (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 Edg/131.0.0.0"
+        )
+    else:
+        browser_ua = (
+            "Mozilla/5.0 (X11; Linux x86_64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+        )
     pw_proxy = to_playwright_proxy(proxy_url)
 
     with sync_playwright() as p:
@@ -975,7 +981,7 @@ def fetch_antlive(
         if pw_proxy:
             launch_kw["proxy"] = pw_proxy
         browser = p.chromium.launch(**launch_kw)
-        ctx = browser.new_context(user_agent=edge_ua, viewport={"width": 1280, "height": 800})
+        ctx = browser.new_context(user_agent=browser_ua, viewport={"width": 1280, "height": 800})
         page = ctx.new_page()
         try:
             page.goto(f"{site_url}/pc/home", wait_until="domcontentloaded", timeout=30000)
