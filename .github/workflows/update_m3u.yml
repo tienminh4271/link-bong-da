@@ -28,9 +28,33 @@ jobs:
           pip install requests pysocks playwright
           playwright install --with-deps chromium
 
+      - name: Setup Cloudflare WARP Proxy (for Antlive)
+        continue-on-error: true
+        run: |
+          curl -fsSL https://pkg.cloudflareclient.com/pubkey.gpg | sudo gpg --yes --dearmor --output /usr/share/keyrings/cloudflare-warp-archive-keyring.gpg
+          echo "deb [signed-by=/usr/share/keyrings/cloudflare-warp-archive-keyring.gpg] https://pkg.cloudflareclient.com/ $(lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/cloudflare-warp.list
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq cloudflare-warp
+          warp-cli --accept-tos registration new || true
+          warp-cli --accept-tos mode proxy
+          warp-cli --accept-tos connect
+          for i in $(seq 1 20); do
+            if warp-cli --accept-tos status | grep -q "Connected"; then
+              echo "WARP Proxy Connected!"
+              break
+            fi
+            sleep 1
+          done
+
       - name: Run scraper
         run: |
-          python get_links.py --quality fhd --no-prompt --no-warp
+          if ss -tln | grep -q ':40000'; then
+            echo "Using WARP Proxy 127.0.0.1:40000"
+            python get_links.py --quality fhd --no-prompt --proxy socks5h://127.0.0.1:40000
+          else
+            echo "WARP Proxy unavailable, running direct"
+            python get_links.py --quality fhd --no-prompt --no-warp
+          fi
 
       - name: Commit & Push M3U
         run: |
