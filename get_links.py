@@ -26,7 +26,7 @@ CONFIG_FILE = BASE_DIR / "config.json"
 DEFAULT_CONFIG = {
     "chuoichien_url": "https://live14.chuoichientv.me",
     "giovang_url": "https://giovang.hair",
-    "xoilac_url": "https://xoilac86xk.co",
+    "xoilac_url": "https://xoilac-tructiepbongda.ca",
     "antlive_url": "https://antlive116.com",
     "hoiquan_url": "https://hoiquantv.tech",
     "quality": "fhd",
@@ -806,11 +806,11 @@ def fetch_xoilac(
             continue
 
         status_val = (m_status.group(1) if m_status else "").strip()
-        # status 8 thường là đã kết thúc (FT) trên sportpulse
-        if status_val == "8":
+        # status 8..13, 100 là đã kết thúc / hoãn / hủy trên sportpulse
+        if status_val in {"8", "9", "10", "11", "12", "13", "100"}:
             continue
 
-        is_live = status_val in {"2", "3", "4", "5", "432", "434", "51", "53"} or (
+        is_live = status_val in {"2", "3", "4", "5", "6", "7", "51", "52", "53", "54", "55", "431", "432", "433", "434"} or (
             'aria-label="Đang đá"' in blk and 'style="display:none;"' not in blk
         )
         if live_only and not is_live:
