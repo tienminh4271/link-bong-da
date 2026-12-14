@@ -1291,17 +1291,33 @@ def fetch_hoiquan(site_url: str, quality_mode: str, live_only: bool) -> list[dic
 # ---------------------------------------------------------------------------
 # Xuất file M3U gộp chung giải đấu
 # ---------------------------------------------------------------------------
-LIVE_WINDOW_SEC = 3 * 3600
+FOOTBALL_MAX_SEC = 2 * 3600 + 15 * 60  # 2h15p kể từ giờ bóng lăn -> coi như đã hết trận
+OTHER_SPORT_MAX_SEC = 3 * 3600  # 3h cho bóng chuyền, tennis, bóng rổ, esport...
+
+
+def _match_max_duration(m: dict) -> int:
+    cat = sport_category(m.get("sport") or "football")
+    return FOOTBALL_MAX_SEC if cat == "football" else OTHER_SPORT_MAX_SEC
+
+
+def is_match_finished(m: dict) -> bool:
+    """Tự động loại bỏ các trận đã quá giờ thi đấu (kể cả khi web nguồn quên tắt LIVE)."""
+    ts = m.get("ts") or parse_vn_time_to_ts(m.get("time_str") or "")
+    if not ts:
+        return False
+    return (datetime.now(timezone.utc).timestamp() - ts) > _match_max_duration(m)
 
 
 def is_match_live(m: dict) -> bool:
-    """LIVE theo nguồn, hoặc suy ra từ giờ đá (đã tới giờ, chưa quá 3 tiếng) khi nguồn báo sai."""
+    """LIVE theo nguồn, hoặc suy ra từ giờ đá (đã tới giờ, chưa quá thời lượng tối đa)."""
+    if is_match_finished(m):
+        return False
     if m.get("live"):
         return True
     ts = m.get("ts") or parse_vn_time_to_ts(m.get("time_str") or "")
     if not ts:
         return False
-    return 0 <= datetime.now(timezone.utc).timestamp() - ts <= LIVE_WINDOW_SEC
+    return 0 <= datetime.now(timezone.utc).timestamp() - ts <= _match_max_duration(m)
 
 
 def build_m3u(all_matches: list[dict]) -> tuple[str, int, int, int]:
@@ -1311,6 +1327,8 @@ def build_m3u(all_matches: list[dict]) -> tuple[str, int, int, int]:
     all_ids: set[tuple[str, str]] = set()
 
     for m in all_matches:
+        if is_match_finished(m):
+            continue
         live = is_match_live(m)
         main_group = m["league"] if m["league"] in GROUP_RANK else GROUP_FOOTBALL_OTHER
         ts_val = m.get("ts") or parse_vn_time_to_ts(m.get("time_str") or "") or 9999999999
