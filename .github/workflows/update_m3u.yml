@@ -51,8 +51,8 @@ jobs:
           TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
         run: |
           if [ -z "$TG_BOT_TOKEN" ] || [ -z "$TG_CHAT_ID" ]; then
-            echo "Chua cau hinh TG_BOT_TOKEN / TG_CHAT_ID trong GitHub Secrets."
-            exit 0
+            echo "THIEU SECRET: TG_BOT_TOKEN=$( [ -n "$TG_BOT_TOKEN" ] && echo OK || echo MISSING ), TG_CHAT_ID=$( [ -n "$TG_CHAT_ID" ] && echo OK || echo MISSING )"
+            exit 1
           fi
           python - <<'EOF'
           import json, os, urllib.request
