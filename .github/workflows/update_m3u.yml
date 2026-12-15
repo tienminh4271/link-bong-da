@@ -28,33 +28,9 @@ jobs:
           pip install requests pysocks playwright
           playwright install --with-deps chromium
 
-      - name: Setup Cloudflare WARP Proxy (for Antlive)
-        continue-on-error: true
-        run: |
-          curl -fsSL https://pkg.cloudflareclient.com/pubkey.gpg | sudo gpg --yes --dearmor --output /usr/share/keyrings/cloudflare-warp-archive-keyring.gpg
-          echo "deb [signed-by=/usr/share/keyrings/cloudflare-warp-archive-keyring.gpg] https://pkg.cloudflareclient.com/ $(lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/cloudflare-warp.list
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq cloudflare-warp
-          warp-cli --accept-tos registration new || true
-          warp-cli --accept-tos mode proxy
-          warp-cli --accept-tos connect
-          for i in $(seq 1 20); do
-            if warp-cli --accept-tos status | grep -q "Connected"; then
-              echo "WARP Proxy Connected!"
-              break
-            fi
-            sleep 1
-          done
-
       - name: Run scraper
         run: |
-          if ss -tln | grep -q ':40000'; then
-            echo "Using WARP Proxy 127.0.0.1:40000"
-            python get_links.py --quality fhd --no-prompt --proxy socks5h://127.0.0.1:40000
-          else
-            echo "WARP Proxy unavailable, running direct"
-            python get_links.py --quality fhd --no-prompt --no-warp
-          fi
+          python get_links.py --quality fhd --no-prompt --no-warp | tee scan_output.txt
 
       - name: Commit & Push M3U
         run: |
@@ -67,3 +43,43 @@ jobs:
           else
             echo "Khong co thay doi moi."
           fi
+
+      - name: Notify Telegram
+        if: always()
+        env:
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+        run: |
+          if [ -z "$TG_BOT_TOKEN" ] || [ -z "$TG_CHAT_ID" ]; then
+            echo "Chua cau hinh TG_BOT_TOKEN / TG_CHAT_ID trong GitHub Secrets."
+            exit 0
+          fi
+          python - <<'EOF'
+          import json, os, urllib.request
+          from datetime import datetime, timedelta, timezone
+          from pathlib import Path
+
+          token = os.environ["TG_BOT_TOKEN"]
+          chat_id = os.environ["TG_CHAT_ID"]
+          vn_now = datetime.now(timezone(timedelta(hours=7))).strftime("%H:%M %d/%m")
+
+          raw = Path("scan_output.txt").read_text(encoding="utf-8", errors="ignore") if Path("scan_output.txt").exists() else ""
+          lines = [
+              l for l in raw.splitlines()
+              if l.strip().startswith(("Dang quet", "->", "So tran", "-", "Tong ket:"))
+          ]
+          body = "\n".join(lines) if lines else "Không có dữ liệu đầu ra."
+          msg = f"🤖 [GitHub Actions] Cập nhật lúc {vn_now}:\n\n{body}"
+
+          req = urllib.request.Request(
+              f"https://api.telegram.org/bot{token}/sendMessage",
+              data=json.dumps({
+                  "chat_id": chat_id,
+                  "text": msg[:3900],
+                  "disable_web_page_preview": True,
+              }).encode("utf-8"),
+              headers={"Content-Type": "application/json"},
+          )
+          urllib.request.urlopen(req, timeout=20).read()
+          print("Da gui thong bao Telegram!")
+          EOF
