@@ -3,7 +3,7 @@ name: Update Sports M3U
 on:
   schedule:
     # Tự động quét mỗi 30 phút (24/7, không cần bật PC)
-    - cron: '*/30 * * * *'
+    - cron: '8,38 * * * *'
   workflow_dispatch:
 
 permissions:

@@ -27,7 +27,7 @@ DEFAULT_CONFIG = {
     "chuoichien_url": "https://live14.chuoichientv.me",
     "giovang_url": "https://giovang.hair",
     "xoilac_url": "https://xoilac-tructiepbongda.ca",
-    "antlive_url": "https://antlive116.com",
+    "antlive_url": "https://www.antlive126.com",
     "hoiquan_url": "https://hoiquantv.tech",
     "quality": "fhd",
     "drive_out": r"K:\My Drive\LinkBongDa\thethao_tonghop.m3u",
@@ -1113,6 +1113,17 @@ def fetch_antlive(
         if not home_name:
             home_name = (room.get("houseName") or bname).strip()
 
+        # liveStatus == 2 mới là đang phát thật; =1 là phòng chờ (stream chưa/không chạy)
+        room_live = int(room.get("liveStatus") or 0) == 2
+        if linked_match:
+            room_live = room_live or int(
+                ((linked_match.get("result") or {}).get("match") or {}).get("matchStatus") or 0
+            ) == 2
+        if not room_live and not ts:
+            continue  # phòng chờ, không có giờ đá -> không biết đã kết thúc hay chưa, bỏ qua
+        if live_only and not room_live:
+            continue
+
         results.append(
             {
                 "source": "Antlive",
@@ -1122,7 +1133,7 @@ def fetch_antlive(
                 "home": home_name,
                 "away": away_name,
                 "logo": logo,
-                "live": True,
+                "live": room_live,
                 "time_str": format_vn_time_ts(ts),
                 "ts": ts,
                 "referer": f"{site_url}/",
@@ -1303,7 +1314,11 @@ OTHER_SPORT_MAX_SEC = 3 * 3600  # 3h cho bóng chuyền, tennis, bóng rổ, esp
 
 def _match_max_duration(m: dict) -> int:
     cat = sport_category(m.get("sport") or "football")
-    return FOOTBALL_MAX_SEC if cat == "football" else OTHER_SPORT_MAX_SEC
+    if cat == "football":
+        return FOOTBALL_MAX_SEC
+    if cat == "tennis":
+        return 5 * 3600  # tennis 5 set có thể kéo dài > 4h
+    return OTHER_SPORT_MAX_SEC
 
 
 def is_match_finished(m: dict) -> bool:
