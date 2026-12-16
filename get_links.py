@@ -46,6 +46,7 @@ NOT_STARTED_STATUSES = {"ns", "tbd", ""}
 GROUP_LIVE = "🔴 Trực Tiếp"
 GROUP_FOOTBALL_OTHER = "Bóng Đá Khác"
 GROUP_OTHER_SPORT = "Thể Thao Khác"
+GROUP_BASKETBALL = "🏀 Bóng Rổ"
 
 # Thứ tự nhóm trong file M3U (đúng thứ tự này, không có nhóm nào khác)
 GROUP_ORDER = [
@@ -1400,7 +1401,9 @@ def build_m3u(all_matches: list[dict]) -> tuple[str, int, int, int]:
             prefix = f"⏰ {icon} {m['time_str']}" if m.get("time_str") else f"📅 {icon} Sắp đá"
         match_title = f"{m['home']} vs {m['away']}" if m["away"] else m["home"]
 
-        target_groups = [main_group] + ([GROUP_LIVE] if live else [])
+        # Bóng rổ KHÔNG hiện ở tab Trực Tiếp (chỉ nằm trong tab Bóng Rổ)
+        show_in_live = live and main_group != GROUP_BASKETBALL
+        target_groups = [main_group] + ([GROUP_LIVE] if show_in_live else [])
         for grp in target_groups:
             for blv_name, label, stream_url in m["streams"]:
                 if (grp, stream_url) in seen:

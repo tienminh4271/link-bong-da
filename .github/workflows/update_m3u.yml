@@ -3,7 +3,7 @@ name: Update Sports M3U
 on:
   schedule:
     # Tự động quét mỗi 30 phút (24/7, không cần bật PC)
-    - cron: '8,38 * * * *'
+    - cron: '8 */2 * * *'
   workflow_dispatch:
 
 permissions:
@@ -89,10 +89,10 @@ jobs:
           print("Da gui thong bao Telegram!")
           EOF
 
-      - name: Chain next run (tu goi lai sau ~30 phut, vi lich cron cua GitHub hay bi bo qua)
+      - name: Chain next run (tu goi lai sau ~2 gio, vi lich cron cua GitHub hay bi bo qua)
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          sleep 1500
+          sleep 6900
           gh workflow run update_m3u.yml --ref main
