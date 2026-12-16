@@ -8,6 +8,11 @@ on:
 
 permissions:
   contents: write
+  actions: write
+
+concurrency:
+  group: update-m3u
+  cancel-in-progress: false
 
 jobs:
   update-playlist:
@@ -83,3 +88,11 @@ jobs:
           urllib.request.urlopen(req, timeout=20).read()
           print("Da gui thong bao Telegram!")
           EOF
+
+      - name: Chain next run (tu goi lai sau ~30 phut, vi lich cron cua GitHub hay bi bo qua)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sleep 1500
+          gh workflow run update_m3u.yml --ref main
