@@ -56,6 +56,7 @@ GROUP_ORDER = [
     "Đức",
     "Champions League",
     "Europa League",
+    "AFC Champions League",
     "🏐 Bóng Chuyền",
     "V-League",
     "J League (Nhật)",
@@ -156,7 +157,9 @@ def sport_icon(sport: str) -> str:
 def _is_epl(k: str, women: bool) -> bool:
     if re.fullmatch(
         r"(?:(?:english|england|eng) )?premier league|(?:english|england|eng) (?:pr|epl)|epl|"
-        r"(?:giai )?ngoai hang anh|vdqg anh|fa wsl|wsl",
+        r"(?:giai )?ngoai hang anh|vdqg anh|fa wsl|wsl|"
+        r"(?:(?:english|england|eng) )?(?:(?:emirates |the )?fa cup|(?:carabao |efl |league )cup)|"
+        r"cup fa(?: anh)?|cup quoc gia anh|cup lien doan(?: anh)?",
         k,
     ):
         return True
@@ -208,6 +211,13 @@ def _is_europa_league(k: str, women: bool) -> bool:
     ))
 
 
+def _is_afc_cl(k: str, women: bool) -> bool:
+    # AFC Champions League Elite / Two / (nữ) -> gộp 1 nhóm; bỏ U23/U20/futsal...
+    if EXCLUDE_RE.search(k):
+        return False
+    return bool(re.search(r"\bafc champions league\b|\bcup c[12] chau a\b", k))
+
+
 def _is_vleague(k: str, women: bool) -> bool:
     if EXCLUDE_RE.search(k) or re.search(r"\b(third|hang ba|hang 3)\b", k):
         return False
@@ -249,6 +259,7 @@ FOOTBALL_RULES = [
     ("Đức", _is_germany),
     ("Champions League", _is_champions_league),
     ("Europa League", _is_europa_league),
+    ("AFC Champions League", _is_afc_cl),
     ("V-League", _is_vleague),
     ("J League (Nhật)", _is_jleague),
     ("Hạng Nhất Anh", _is_championship),
