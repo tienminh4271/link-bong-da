@@ -54,6 +54,8 @@ GROUP_ORDER = [
     "Serie A",
     "La Liga",
     "Đức",
+    "Champions League",
+    "Europa League",
     "🏐 Bóng Chuyền",
     "V-League",
     "J League (Nhật)",
@@ -186,6 +188,26 @@ def _is_germany(k: str, women: bool) -> bool:
     ))
 
 
+def _is_champions_league(k: str, women: bool) -> bool:
+    # Nam & nữ chung 1 nhóm (UEFA Women's Champions League -> bỏ chữ "women" rồi khớp như nam).
+    # Không khớp AFC/CAF Champions League vì có tiền tố khác.
+    return bool(re.fullmatch(
+        r"(?:(?:uefa|cup) )?(?:champions league|ucl)"
+        r"(?: (?:league phase|group stage|qualif\w*|play ?offs?|knockout phase|final))?|"
+        r"(?:cup )?c1(?: chau au)?|cup c1 chau au",
+        k,
+    ))
+
+
+def _is_europa_league(k: str, women: bool) -> bool:
+    return bool(re.fullmatch(
+        r"(?:uefa )?europa (?:league|cup)"
+        r"(?: (?:league phase|group stage|qualif\w*|play ?offs?|knockout phase|final))?|"
+        r"(?:uefa )?uel|(?:cup )?c2(?: chau au)?|cup c2 chau au",
+        k,
+    ))
+
+
 def _is_vleague(k: str, women: bool) -> bool:
     if EXCLUDE_RE.search(k) or re.search(r"\b(third|hang ba|hang 3)\b", k):
         return False
@@ -225,6 +247,8 @@ FOOTBALL_RULES = [
     ("Serie A", _is_serie_a),
     ("La Liga", _is_la_liga),
     ("Đức", _is_germany),
+    ("Champions League", _is_champions_league),
+    ("Europa League", _is_europa_league),
     ("V-League", _is_vleague),
     ("J League (Nhật)", _is_jleague),
     ("Hạng Nhất Anh", _is_championship),
