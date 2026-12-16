@@ -67,6 +67,7 @@ GROUP_ORDER = [
     "🎾 Tennis",
     "🎮 Esport",
     GROUP_OTHER_SPORT,
+    "🏀 Bóng Rổ",
 ]
 GROUP_RANK = {name: idx for idx, name in enumerate(GROUP_ORDER)}
 
@@ -114,6 +115,8 @@ def sport_category(sport: str) -> str:
         return "table_tennis"
     if "tennis" in s or s in {"quan vot", "quanvot"}:
         return "tennis"
+    if "basketball" in s or "bong ro" in s or s in {"bongro", "nba", "wnba"}:
+        return "basketball"
     if "esport" in s or "e sport" in s or s in {
         "lol", "csgo", "cs2", "dota2", "dota 2", "valorant", "pubg", "egame", "egames",
         "lien minh", "lien quan", "aov", "mobile legends", "free fire",
@@ -293,6 +296,8 @@ def normalize_league_name(sport: str, raw_league: str) -> str:
         return "🏓 Bóng Bàn"
     if cat == "tennis":
         return "🎾 Tennis"
+    if cat == "basketball":
+        return "🏀 Bóng Rổ"
     if cat == "esport":
         return "🎮 Esport"
     return GROUP_OTHER_SPORT
