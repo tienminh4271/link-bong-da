@@ -61,7 +61,6 @@ GROUP_ORDER = [
     "🏐 Bóng Chuyền",
     "V-League",
     "J League (Nhật)",
-    "Hạng Nhất Anh",
     "Saudi Pro League",
     GROUP_FOOTBALL_OTHER,
     "🏓 Bóng Bàn",
@@ -160,14 +159,15 @@ def sport_icon(sport: str) -> str:
 
 def _is_epl(k: str, women: bool) -> bool:
     if re.fullmatch(
-        r"(?:(?:english|england|eng) )?premier league|(?:english|england|eng) (?:pr|epl)|epl|"
+        r"(?:(?:english|england|eng) )?(?:barclays )?premier league|(?:english|england|eng) (?:pr|epl)|epl|"
         r"(?:giai )?ngoai hang anh|vdqg anh|fa wsl|wsl|"
-        r"(?:(?:english|england|eng) )?(?:(?:emirates |the )?fa cup|(?:carabao |efl |league )cup)|"
+        r"(?:(?:english|england|eng) )?(?:(?:emirates |adobe |the )?fa cup|(?:carabao |efl |league )cup)"
+        r"(?: (?:round \d+|quarter ?finals?|semi ?finals?|final|replay|qualif\w*))?|"
         r"cup fa(?: anh)?|cup quoc gia anh|cup lien doan(?: anh)?",
         k,
     ):
         return True
-    return women and bool(re.fullmatch(r"(?:english |england )?super league", k))
+    return women and bool(re.fullmatch(r"(?:(?:english|england|barclays) )?super league", k))
 
 
 def _is_serie_a(k: str, women: bool) -> bool:
@@ -242,7 +242,7 @@ def _is_jleague(k: str, women: bool) -> bool:
 
 def _is_championship(k: str, women: bool) -> bool:
     return bool(re.fullmatch(
-        r"(?:(?:english|england|eng|efl|sky bet) )*(?:football league )?(?:championship|lch)|"
+        r"(?:(?:english|england|eng|efl|sky bet|barclays) )*(?:football league )?(?:championship|lch)|"
         r"(?:giai )?hang nhat anh",
         k,
     ))
@@ -258,6 +258,7 @@ def _is_saudi(k: str, women: bool) -> bool:
 
 FOOTBALL_RULES = [
     ("Ngoại Hạng Anh", _is_epl),
+    ("Ngoại Hạng Anh", _is_championship),
     ("Serie A", _is_serie_a),
     ("La Liga", _is_la_liga),
     ("Đức", _is_germany),
@@ -266,7 +267,6 @@ FOOTBALL_RULES = [
     ("AFC Champions League", _is_afc_cl),
     ("V-League", _is_vleague),
     ("J League (Nhật)", _is_jleague),
-    ("Hạng Nhất Anh", _is_championship),
     ("Saudi Pro League", _is_saudi),
 ]
 
