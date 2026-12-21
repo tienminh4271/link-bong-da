@@ -27,7 +27,7 @@ DEFAULT_CONFIG = {
     "chuoichien_url": "https://live14.chuoichientv.me",
     "giovang_url": "https://giovang.hair",
     "xoilac_url": "https://xoilac-tructiepbongda.ca",
-    "antlive_url": "https://www.antlive126.com",
+    "antlive_url": "https://antlive206.com",
     "hoiquan_url": "https://hoiquantv.tech",
     "quality": "fhd",
     "drive_out": r"K:\My Drive\LinkBongDa\thethao_tonghop.m3u",
@@ -47,6 +47,8 @@ GROUP_LIVE = "🔴 Trực Tiếp"
 GROUP_FOOTBALL_OTHER = "Bóng Đá Khác"
 GROUP_OTHER_SPORT = "Thể Thao Khác"
 GROUP_BASKETBALL = "🏀 Bóng Rổ"
+GROUP_NFL = "🏈 NFL"
+GROUP_RACING = "🏎️ Đua Xe"
 
 # Thứ tự nhóm trong file M3U (đúng thứ tự này, không có nhóm nào khác)
 GROUP_ORDER = [
@@ -66,6 +68,8 @@ GROUP_ORDER = [
     "🏓 Bóng Bàn",
     "🎾 Tennis",
     "🎮 Esport",
+    GROUP_NFL,
+    GROUP_RACING,
     GROUP_OTHER_SPORT,
     "🏀 Bóng Rổ",
 ]
@@ -105,8 +109,31 @@ EXCLUDE_RE = re.compile(
 )
 
 
+NFL_SPORT_RE = re.compile(
+    r"\b(?:nfl|american football|bong bau duc(?: my)?|bau duc(?: my)?|gridiron|ncaaf|college football|super bowl)\b"
+)
+NFL_LEAGUE_RE = re.compile(
+    r"\b(?:nfl|national football league|american football|bong bau duc(?: my)?|bau duc(?: my)?|"
+    r"super bowl|ncaaf|college football|cfl|xfl|ufl|preseason nfl)\b"
+)
+RACING_SPORT_RE = re.compile(
+    r"\b(?:dua xe|duaxe|racing|motorsports?|motor sports?|formula(?: [123e]| one)?|"
+    r"f[123]|motogp|moto gp|moto[23]|nascar|indycar|indy car|rally|wrc|wec|dtm|wsbk|superbike|karting?)\b"
+)
+RACING_LEAGUE_RE = re.compile(
+    r"\b(?:dua xe|motorsports?|motor sports?|formula(?: [123e]| one)?|f[123]|"
+    r"motogp|moto gp|moto[23]|motoe|nascar|indycar|indy ?500|wrc|rally|dakar|"
+    r"wec|le mans|24 hours|wsbk|superbike|sbk|gt3|gt world|dtm|supercars|"
+    r"world endurance|touring car|wtcr|tcr|btcc|super formula|formula drift|drift)\b"
+)
+
+
 def sport_category(sport: str) -> str:
     s = plain(sport)
+    if NFL_SPORT_RE.search(s):
+        return "nfl"
+    if RACING_SPORT_RE.search(s):
+        return "racing"
     if s in FOOTBALL_SPORTS:
         return "football"
     if "volley" in s or "bong chuyen" in s or s == "bongchuyen":
@@ -127,6 +154,10 @@ def sport_category(sport: str) -> str:
 
 def sport_icon(sport: str) -> str:
     cat = sport_category(sport)
+    if cat == "nfl":
+        return "🏈"
+    if cat == "racing":
+        return "🏎️"
     if cat == "football":
         return "⚽"
     if cat == "volleyball":
@@ -289,6 +320,11 @@ def classify_football(raw_league: str) -> str:
 def normalize_league_name(sport: str, raw_league: str) -> str:
     """Trả về TÊN NHÓM cuối cùng (một trong GROUP_ORDER, trừ nhóm Trực Tiếp)."""
     cat = sport_category(sport)
+    lg = plain(raw_league)
+    if cat == "nfl" or (lg and NFL_LEAGUE_RE.search(lg)):
+        return GROUP_NFL
+    if cat == "racing" or (lg and RACING_LEAGUE_RE.search(lg)):
+        return GROUP_RACING
     if cat == "football":
         return classify_football(raw_league)
     if cat == "volleyball":
