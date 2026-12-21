@@ -30,7 +30,7 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install requests pysocks playwright
+          pip install requests pysocks playwright pillow
           playwright install --with-deps chromium
 
       - name: Run scraper
@@ -42,6 +42,9 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add thethao_tonghop.m3u
+          if [ -d logos ]; then
+            git add -A logos
+          fi
           if ! git diff --cached --quiet; then
             git commit -m "Auto update thethao_tonghop.m3u"
             git push

@@ -7,6 +7,8 @@ theo giải đấu và xuất ra file .m3u chuẩn cho Televizo.
 
 import argparse
 import contextlib
+import hashlib
+import io
 import json
 import re
 import shutil
@@ -22,6 +24,8 @@ from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent
 CONFIG_FILE = BASE_DIR / "config.json"
+LOGOS_DIR = BASE_DIR / "logos"
+LOGOS_RAW_BASE = "https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos"
 
 DEFAULT_CONFIG = {
     "chuoichien_url": "https://live14.chuoichientv.me",
@@ -637,6 +641,8 @@ def fetch_chuoichien(site_url: str, quality_mode: str, live_only: bool) -> list[
                 ),
                 "home": (home.get("name") or "Home").strip(),
                 "away": (away.get("name") or "Away").strip(),
+                "home_logo": (home.get("logo") or "").strip(),
+                "away_logo": (away.get("logo") or "").strip(),
                 "logo": (home.get("logo") or away.get("logo") or league.get("logo") or "").strip(),
                 "live": live,
                 "time_str": vn_time,
@@ -739,6 +745,8 @@ def fetch_giovang(site_url: str, quality_mode: str, live_only: bool) -> list[dic
             "league": normalize_league_name(sport, league.get("title") or ""),
             "home": (home.get("name") or "Home").strip(),
             "away": (away.get("name") or "Away").strip(),
+            "home_logo": (home.get("logo") or "").strip(),
+            "away_logo": (away.get("logo") or "").strip(),
             "logo": (home.get("logo") or away.get("logo") or league.get("icon") or "").strip(),
             "live": is_live,
             "time_str": format_vn_time_ts(ts),
@@ -897,11 +905,16 @@ def fetch_xoilac(
         home_name = re.sub(r"<[^>]+>", "", team_names[0]).strip() if len(team_names) >= 1 else "Home"
         away_name = re.sub(r"<[^>]+>", "", team_names[1]).strip() if len(team_names) >= 2 else "Away"
 
-        logos = re.findall(r"class='lazy team-logo-0'[^>]*|src='([^']+)'", blk)
-        m_logo = re.search(r"src='([^']+)'\s+[^>]*class='lazy team-logo-0'", blk)
-        if not m_logo:
-            m_logo = re.search(r"src='(https?://imgts\.[^']+)'", blk)
-        logo = m_logo.group(1).strip() if m_logo else ""
+        m_home_logo = re.search(r"src='([^']+)'\s+[^>]*class='lazy team-logo-0'", blk)
+        m_away_logo = re.search(r"src='([^']+)'\s+[^>]*class='lazy team-logo-1'", blk)
+        if not m_home_logo:
+            m_home_logo = re.search(r"class='lazy team-logo-0'[^>]*\s+src='([^']+)'", blk)
+        if not m_away_logo:
+            m_away_logo = re.search(r"class='lazy team-logo-1'[^>]*\s+src='([^']+)'", blk)
+        imgts_logos = re.findall(r"src='(https?://imgts\.[^']+)'", blk)
+        home_logo = m_home_logo.group(1).strip() if m_home_logo else (imgts_logos[0].strip() if len(imgts_logos) >= 1 else "")
+        away_logo = m_away_logo.group(1).strip() if m_away_logo else (imgts_logos[1].strip() if len(imgts_logos) >= 2 else "")
+        logo = home_logo or away_logo
 
         m_date = re.search(r'class="grid-match__date[^"]*">\s*<span>(.*?)</span>', blk, re.S)
         time_raw = m_date.group(1).strip() if m_date else ""
@@ -914,6 +927,8 @@ def fetch_xoilac(
                 "league": m_league.group(1) if m_league else "",
                 "home": home_name,
                 "away": away_name,
+                "home_logo": home_logo,
+                "away_logo": away_logo,
                 "logo": logo,
                 "live": is_live,
                 "time_str": time_str,
@@ -983,6 +998,8 @@ def fetch_xoilac(
                 "league": normalize_league_name(r["sport"], r["league"]),
                 "home": r["home"],
                 "away": r["away"],
+                "home_logo": r.get("home_logo", ""),
+                "away_logo": r.get("away_logo", ""),
                 "logo": r["logo"],
                 "live": r["live"],
                 "time_str": r["time_str"],
@@ -1005,6 +1022,18 @@ ANTLIVE_SPORT_MAP = {
 }
 
 
+def _resolve_antlive_asset(oss_url: str, sport: str, path: str, kind: str) -> str:
+    p = (path or "").strip()
+    if not p:
+        return ""
+    if p.startswith("http"):
+        return p
+    p_clean = p.lstrip("/")
+    if "/" in p_clean:
+        return f"{oss_url}{p_clean}"
+    return f"{oss_url}{sport}/{kind}/{p_clean}"
+
+
 def build_antlive_logo(
     oss_url: str,
     sport: str,
@@ -1015,15 +1044,9 @@ def build_antlive_logo(
 ) -> str:
     """Tạo URL logo đầy đủ từ img0.aiscore.com (cần thư mục {sport}/team/ hoặc {sport}/competition/)."""
     for path, kind in ((home_logo, "team"), (away_logo, "team"), (comp_logo, "competition")):
-        p = (path or "").strip()
-        if not p:
-            continue
-        if p.startswith("http"):
-            return p
-        p_clean = p.lstrip("/")
-        if "/" in p_clean:
-            return f"{oss_url}{p_clean}"
-        return f"{oss_url}{sport}/{kind}/{p_clean}"
+        url = _resolve_antlive_asset(oss_url, sport, path, kind)
+        if url:
+            return url
     return (fallback or "").strip()
 
 
@@ -1159,6 +1182,8 @@ def fetch_antlive(
             home_name = (home_obj.get("name") or "").strip()
             away_name = (away_obj.get("name") or "").strip()
             raw_league = (linked_match.get("competitionName") or comp.get("name") or "").strip()
+            home_logo = _resolve_antlive_asset(oss_url, sport, home_obj.get("logo") or "", "team")
+            away_logo = _resolve_antlive_asset(oss_url, sport, away_obj.get("logo") or "", "team")
             logo = build_antlive_logo(
                 oss_url,
                 sport,
@@ -1184,6 +1209,8 @@ def fetch_antlive(
                 home_name, away_name = parts[0].strip(), parts[1].strip()
             else:
                 home_name, away_name = title_part or bname, ""
+            home_logo = ""
+            away_logo = ""
             logo = (room.get("houseImage") or room.get("userImage") or "").strip()
             ts = 0
 
@@ -1209,6 +1236,8 @@ def fetch_antlive(
                 "league": normalize_league_name(sport, raw_league),
                 "home": home_name,
                 "away": away_name,
+                "home_logo": home_logo,
+                "away_logo": away_logo,
                 "logo": logo,
                 "live": room_live,
                 "time_str": format_vn_time_ts(ts),
@@ -1257,6 +1286,8 @@ def fetch_antlive(
             home_name = (home_obj.get("name") or "Home").strip()
             away_name = (away_obj.get("name") or "Away").strip()
             raw_league = (m.get("competitionName") or comp.get("name") or "").strip()
+            home_logo = _resolve_antlive_asset(oss_url, sport, home_obj.get("logo") or "", "team")
+            away_logo = _resolve_antlive_asset(oss_url, sport, away_obj.get("logo") or "", "team")
             logo = build_antlive_logo(
                 oss_url,
                 sport,
@@ -1275,6 +1306,8 @@ def fetch_antlive(
                     "league": normalize_league_name(sport, raw_league),
                     "home": home_name,
                     "away": away_name,
+                    "home_logo": home_logo,
+                    "away_logo": away_logo,
                     "logo": logo,
                     "live": is_live,
                     "time_str": format_vn_time_ts(ts),
@@ -1416,6 +1449,119 @@ def is_match_live(m: dict) -> bool:
     if not ts:
         return False
     return 0 <= datetime.now(timezone.utc).timestamp() - ts <= _match_max_duration(m)
+
+
+def _download_image_bytes(url: str, referer: str = "", timeout: int = 8) -> bytes | None:
+    headers = {"User-Agent": USER_AGENT}
+    if referer:
+        headers["Referer"] = referer
+    try:
+        req = urllib.request.Request(url, headers=headers)
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            if getattr(resp, "status", 200) != 200:
+                return None
+            return resp.read()
+    except Exception:
+        return None
+
+
+def _compose_dual_logo(home_bytes: bytes, away_bytes: bytes, image_cls) -> bytes | None:
+    try:
+        h_img = image_cls.open(io.BytesIO(home_bytes)).convert("RGBA")
+        a_img = image_cls.open(io.BytesIO(away_bytes)).convert("RGBA")
+    except Exception:
+        return None
+    canvas_w, canvas_h = 224, 112
+    slot = 104
+    resample = getattr(getattr(image_cls, "Resampling", image_cls), "LANCZOS")
+    h_img.thumbnail((slot, slot), resample)
+    a_img.thumbnail((slot, slot), resample)
+    canvas = image_cls.new("RGBA", (canvas_w, canvas_h), (0, 0, 0, 0))
+    canvas.paste(h_img, ((slot - h_img.width) // 2, (canvas_h - h_img.height) // 2), h_img)
+    away_x0 = canvas_w - slot
+    canvas.paste(a_img, (away_x0 + (slot - a_img.width) // 2, (canvas_h - a_img.height) // 2), a_img)
+    buf = io.BytesIO()
+    canvas.save(buf, format="PNG", optimize=True)
+    return buf.getvalue()
+
+
+def generate_dual_logos(all_matches: list[dict]) -> None:
+    """Ghép logo đội nhà + đội khách thành 1 ảnh PNG (tvg-logo chỉ nhận 1 URL)."""
+    try:
+        from PIL import Image
+    except ImportError:
+        print("[Bo qua] Chua cai Pillow (pip install pillow), giu logo 1 doi.")
+        return
+
+    pairs: dict[tuple[str, str], tuple[str, str]] = {}
+    for m in all_matches:
+        if is_match_finished(m):
+            continue
+        hl = (m.get("home_logo") or "").strip()
+        al = (m.get("away_logo") or "").strip()
+        if not hl or not al or hl == al:
+            continue
+        if not (hl.startswith("http") and al.startswith("http")):
+            continue
+        key = (hl, al)
+        if key not in pairs:
+            digest = hashlib.sha1(f"{hl}|{al}".encode("utf-8")).hexdigest()[:12]
+            pairs[key] = (digest, m.get("referer") or "")
+
+    if not pairs:
+        return
+
+    LOGOS_DIR.mkdir(parents=True, exist_ok=True)
+    valid_hashes: set[str] = set()
+    to_build: list[tuple[str, str, str, str]] = []
+    for (hl, al), (digest, referer) in pairs.items():
+        out_file = LOGOS_DIR / f"{digest}.png"
+        if out_file.exists() and out_file.stat().st_size > 0:
+            valid_hashes.add(digest)
+        else:
+            to_build.append((digest, hl, al, referer))
+
+    def _build_one(item: tuple[str, str, str, str]) -> str | None:
+        digest, hl, al, referer = item
+        hb = _download_image_bytes(hl, referer)
+        ab = _download_image_bytes(al, referer)
+        if not hb or not ab:
+            return None
+        png = _compose_dual_logo(hb, ab, Image)
+        if not png:
+            return None
+        (LOGOS_DIR / f"{digest}.png").write_bytes(png)
+        return digest
+
+    built = 0
+    if to_build:
+        with ThreadPoolExecutor(max_workers=10) as pool:
+            for res in pool.map(_build_one, to_build):
+                if res:
+                    valid_hashes.add(res)
+                    built += 1
+
+    # Gán URL ảnh ghép cho các trận thành công
+    for m in all_matches:
+        hl = (m.get("home_logo") or "").strip()
+        al = (m.get("away_logo") or "").strip()
+        if (hl, al) in pairs:
+            digest = pairs[(hl, al)][0]
+            if digest in valid_hashes:
+                m["logo"] = f"{LOGOS_RAW_BASE}/{digest}.png"
+
+    # Dọn logo cũ không còn dùng trong danh sách trận hiện tại
+    removed = 0
+    if valid_hashes:
+        keep_names = {f"{d}.png" for d in valid_hashes}
+        for f in LOGOS_DIR.glob("*.png"):
+            if f.name not in keep_names:
+                try:
+                    f.unlink()
+                    removed += 1
+                except Exception:
+                    pass
+    print(f"Logo 2 doi: tao moi {built} | tai su dung {len(valid_hashes) - built} | don {removed} anh cu")
 
 
 def build_m3u(all_matches: list[dict]) -> tuple[str, int, int, int]:
@@ -1610,6 +1756,7 @@ def main() -> None:
                 print(f"  -> [Loi] Khong quet duoc {label}: {exc}")
                 print("     (Neu bi reset/timeout: thu kiem tra WARP hoac doi domain trong config.json)")
 
+    generate_dual_logos(all_matches)
     m3u_content, league_count, match_count, channel_count = build_m3u(all_matches)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(m3u_content, encoding="utf-8")
