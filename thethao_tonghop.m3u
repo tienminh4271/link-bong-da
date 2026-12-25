@@ -1,168 +1,72 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="1142" tvg-name="Ittihad Alexandria vs ZED FC" tvg-logo="https://live-peter-ii.obs.ap-southeast-1.myhuaweicloud.com/image/avatar/20261123/5744af0f49de8957cef7223db2949305?imageView2/2/w/200/h/200" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 22:06 24/12 | Ittihad Alexandria vs ZED FC [HoiQuan - CÁ VOI - FHD]
-#EXTVLCOPT:http-referrer=https://hoiquantv.tech/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gogozbpull.hbavnna.cn/live/1142_1796650062.m3u8?txSecret=9fd6dc1be38555631e95f8ea30337f0b&txTime=6b2d6d69
-#EXTINF:-1 tvg-id="1063" tvg-name="Al-Sharjah vs Al-Ain SFC" tvg-logo="https://admin.gogosports.live/upload/images/liveScreenShot/20261224/pic_1063_1798125487.jpg" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 22:16 24/12 | Al-Sharjah vs Al-Ain SFC [HoiQuan - Trực tiếp gốc - FLV]
-#EXTVLCOPT:http-referrer=https://hoiquantv.tech/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gogozbpull.hbavnna.cn/live/202_5897935_1.flv?txSecret=bba357329d792b7faaf6ba12f88c3e1c&txTime=6b2d6d63
-#EXTINF:-1 tvg-id="976" tvg-name="Ittihad Alexandria SC vs ZED FC" tvg-logo="https://admin.gogosports.live/upload/images/liveScreenShot/20261224/pic_976_1798125548.jpg" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 22:18 24/12 | Ittihad Alexandria SC vs ZED FC [HoiQuan - Trực tiếp gốc - FLV]
-#EXTVLCOPT:http-referrer=https://hoiquantv.tech/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gogozbpull.hbavnna.cn/live/202_5807612_2.flv?txSecret=773bfdea8905d9f91efe7cd99839f534&txTime=6b2d6d63
-#EXTINF:-1 tvg-id="1643089" tvg-name="Sharjah FC vs Al Ain" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/8d6294e88184.png" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 22:35 24/12 | Sharjah FC vs Al Ain [ChuoiChien - Chuối Tây - FHD]
-#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="6b2477ac0cc820fc8fb399bd" tvg-name="Al-Sharjah vs Al Ain" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/63a0e0685baf.png" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 22:35 24/12 | Al-Sharjah vs Al Ain [GioVang - Tỵ - FHD]
+#EXTINF:-1 tvg-id="44uaiemulp9r" tvg-name="Houston Texans vs Philadelphia Eagles" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/759cf57972f2.png" group-title="🔴 Trực Tiếp",🔴 🏉 LIVE 08:15 25/12 | Houston Texans vs Philadelphia Eagles [GioVang - Cận - FHD]
 #EXTVLCOPT:http-referrer=https://giovang.hair/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798042945_hd/1798042945_hd@720p.m3u8
-#EXTINF:-1 tvg-id="1145" tvg-name="Al-Sharjah vs Al Ain" tvg-logo="https://live-peter-ii.obs.ap-southeast-1.myhuaweicloud.com/image/avatar/20261204/9fb9d3e023dae5fd936b9a683b454a1d?imageView2/2/w/200/h/200" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 22:38 24/12 | Al-Sharjah vs Al Ain [HoiQuan - BÉ MÈO - FHD]
+https://pzhgifbkllliv.vcdn.cloud/1798098576_hd/1798098576_hd@720p.m3u8
+#EXTINF:-1 tvg-id="1050" tvg-name="Osaka Taiiku University Women vs Waseda University AFC Women" tvg-logo="https://admin.gogosports.live/upload/images/liveScreenShot/20261225/pic_1050_1798163730.jpg" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 08:54 25/12 | Osaka Taiiku University Women vs Waseda University AFC Women [HoiQuan - Trực tiếp gốc - FLV]
 #EXTVLCOPT:http-referrer=https://hoiquantv.tech/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gogozbpull.hbavnna.cn/live/1145_1796667796.m3u8?txSecret=3d6c685470c8fa92ae03c000d827ba73&txTime=6b2d6d69
-#EXTINF:-1 tvg-id="928" tvg-name="Trabzonspor vs Sebat Genclikspor" tvg-logo="https://admin.gogosports.live/upload/images/liveScreenShot/20261224/pic_928_1798127772.jpg" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 22:54 24/12 | Trabzonspor vs Sebat Genclikspor [HoiQuan - Trực tiếp gốc - FLV]
+https://gogozbpull.hbavnna.cn/live/202_6197463_1.flv?txSecret=3b20040fed325b115c1eaf536288cdc1&txTime=6b2df671
+#EXTINF:-1 tvg-id="913" tvg-name="Yamanashi Gakuin University (W) vs Fukuoka University Women" tvg-logo="https://admin.gogosports.live/upload/images/liveScreenShot/20261225/pic_913_1798163792.jpg" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 08:55 25/12 | Yamanashi Gakuin University (W) vs Fukuoka University Women [HoiQuan - Trực tiếp gốc - FLV]
 #EXTVLCOPT:http-referrer=https://hoiquantv.tech/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gogozbpull.hbavnna.cn/live/202_6148549_1.flv?txSecret=b33cf37b19a9751dbbc679bc523c3174&txTime=6b2d6d63
-#EXTINF:-1 tvg-id="1654410" tvg-name="Trabzonspor vs Sebat Gençlikspor" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/87f22feaa0c5.png" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 23:00 24/12 | Trabzonspor vs Sebat Gençlikspor [ChuoiChien - Chuối Chao - FHD]
-#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8
-#EXTINF:-1 tvg-id="947" tvg-name="Buri vs Bahrain SC" tvg-logo="https://admin.gogosports.live/upload/images/liveScreenShot/20261225/pic_947_1798128198.jpg" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 23:01 24/12 | Buri vs Bahrain SC [HoiQuan - Trực tiếp gốc - FLV]
+https://gogozbpull.hbavnna.cn/live/202_6197464_1.flv?txSecret=e3713a211b958fc56016fab5c03be49f&txTime=6b2df671
+#EXTINF:-1 tvg-id="1083" tvg-name="Nanchang County vs Yushan County" tvg-logo="https://admin.gogosports.live/upload/images/liveScreenShot/20261225/pic_1083_1798163853.jpg" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 08:56 25/12 | Nanchang County vs Yushan County [HoiQuan - Trực tiếp gốc - FLV]
 #EXTVLCOPT:http-referrer=https://hoiquantv.tech/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gogozbpull.hbavnna.cn/live/202_6182198_1.flv?txSecret=76529c9e6a0c9b4612f02766389fb950&txTime=6b2d6d63
-#EXTINF:-1 tvg-id="943" tvg-name="Al Kuwait SC vs Al Fahaheel SC" tvg-logo="https://admin.gogosports.live/upload/images/liveScreenShot/20261225/pic_943_1798131265.jpg" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 23:53 24/12 | Al Kuwait SC vs Al Fahaheel SC [HoiQuan - Trực tiếp gốc - FLV]
+https://gogozbpull.hbavnna.cn/live/202_6198882_1.flv?txSecret=3bc718c06d733cd6efe400486ae4176d&txTime=6b2df671
+#EXTINF:-1 tvg-id="1042" tvg-name="Yugan County vs Yuanzhou District" tvg-logo="https://admin.gogosports.live/upload/images/liveScreenShot/20261225/pic_1042_1798163852.jpg" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 08:56 25/12 | Yugan County vs Yuanzhou District [HoiQuan - Trực tiếp gốc - FLV]
 #EXTVLCOPT:http-referrer=https://hoiquantv.tech/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gogozbpull.hbavnna.cn/live/202_6187505_1.flv?txSecret=ddc1e7bd56b2a261a0d71de4f2b2c9a1&txTime=6b2d6d63
-#EXTINF:-1 tvg-id="l8511iete6m4" tvg-name="Besiktas vs Eskisehirspor" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/35a01751a7bc.png" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 00:30 25/12 | Besiktas vs Eskisehirspor [GioVang - Ngọng - FHD]
+https://gogozbpull.hbavnna.cn/live/202_6198887_1.flv?txSecret=4d67c970e6d40cf6b595e40f455ff645&txTime=6b2df671
+#EXTINF:-1 tvg-id="962" tvg-name="Aichi Toho University Women vs Nittaidai SMG Yokohama Women" tvg-logo="https://admin.gogosports.live/upload/images/liveScreenShot/20261225/pic_962_1798164153.jpg" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 09:01 25/12 | Aichi Toho University Women vs Nittaidai SMG Yokohama Women [HoiQuan - Trực tiếp gốc - FLV]
+#EXTVLCOPT:http-referrer=https://hoiquantv.tech/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://gogozbpull.hbavnna.cn/live/202_6198307_1.flv?txSecret=6bb2f504dfb54feaa577d5eaf84ff51a&txTime=6b2df671
+#EXTINF:-1 tvg-id="930" tvg-name="Otemon Gakuin University Women vs Kanagawa University Women" tvg-logo="https://admin.gogosports.live/upload/images/liveScreenShot/20261225/pic_930_1798166914.jpg" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 09:47 25/12 | Otemon Gakuin University Women vs Kanagawa University Women [HoiQuan - Trực tiếp gốc - FLV]
+#EXTVLCOPT:http-referrer=https://hoiquantv.tech/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://gogozbpull.hbavnna.cn/live/202_6198915_1.flv?txSecret=eedc53b2d2adeaf210e519b9b8182316&txTime=6b2df671
+#EXTINF:-1 tvg-id="cerefalqy5qy" tvg-name="Lynn Vision vs DQZS" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/a49913e19e48.png" group-title="🔴 Trực Tiếp",🔴 🎮 LIVE 10:00 25/12 | Lynn Vision vs DQZS [GioVang - Mickey - FHD]
 #EXTVLCOPT:http-referrer=https://giovang.hair/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798120814_hd/1798120814_hd@720p.m3u8
-#EXTINF:-1 tvg-id="6b2477ad0cc820fc8fb39a44" tvg-name="Petrojet FC vs Future FC" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/38e518506aa7.png" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 01:00 25/12 | Petrojet FC vs Future FC [GioVang - Tèo - FHD]
-#EXTVLCOPT:http-referrer=https://giovang.hair/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1797956864_hd/1797956864_hd@720p.m3u8
-#EXTINF:-1 tvg-id="965mkyhk6dxnr1g" tvg-name="Ittihad Alexandria vs ZED FC" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/f373990c357e.png" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 22:00 24.12 | Ittihad Alexandria vs ZED FC [XoiLac86 - XoiLac - SV1]
+https://pzhgifbkllliv.vcdn.cloud/1798117693_hd/1798117693_hd@720p.m3u8
+#EXTINF:-1 tvg-id="4wyrn4hyd87yq86" tvg-name="Nữ Osaka Taiiku Uni. vs Nữ Waseda University" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/f968968cfb67.png" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 09:00 25.12 | Nữ Osaka Taiiku Uni. vs Nữ Waseda University [XoiLac86 - XoiLac - SV1]
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1080.nyxelledgepipeline.com/live/channel1.flv
-#EXTINF:-1 tvg-id="2y8m4zh5277xql0" tvg-name="Al Talaba vs Erbil SC" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/4607d5ca827e.png" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 22:30 24.12 | Al Talaba vs Erbil SC [XoiLac86 - XoiLac - SV1]
+https://live1.zelvarmediatransit.com/live/channel20.flv?wsSecret=3333acf7d3b76e74df100ac2ed065b6f&wsABSTime=1798210337
+#EXTINF:-1 tvg-id="dn1m1gh9n4olmoe" tvg-name="Nữ Yamanashi Gakuin vs Nữ Fukuoka University" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/e88098134a20.png" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 09:00 25.12 | Nữ Yamanashi Gakuin vs Nữ Fukuoka University [XoiLac86 - XoiLac - SV1]
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1080.nyxelledgepipeline.com/live/channel20.flv
-#EXTINF:-1 tvg-id="pxwrxlhy6nn5ryk" tvg-name="Karbalaa vs Diyala" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/4be5bf9a858e.png" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 22:30 24.12 | Karbalaa vs Diyala [XoiLac86 - XoiLac - SV1]
+https://live1.zelvarmediatransit.com/live/channel21.flv?wsSecret=f84cea3ce3bd5798af80281f915d43b8&wsABSTime=1798210337
+#EXTINF:-1 tvg-id="2y8m4zhvg34yql0" tvg-name="Nữ Aichi Toho (R) vs Nữ Nittaidai SMG" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/0e0e65c8eeec.png" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 09:00 25.12 | Nữ Aichi Toho (R) vs Nữ Nittaidai SMG [XoiLac86 - XoiLac - SV1]
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1080.nyxelledgepipeline.com/live/channel8.flv
-#EXTINF:-1 tvg-id="965mkyh872zer1g" tvg-name="CFFEB vs FocuSport FC" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/5260c4708b8c.png" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 22:30 24.12 | CFFEB vs FocuSport FC [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=7c15528750152980041cb35d68c1fe84&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="318q66h8o6j7qo9" tvg-name="Sonabel Ouagadougou vs AS Douanes" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/8f232dbaa267.png" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 22:30 24.12 | Sonabel Ouagadougou vs AS Douanes [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=fdb204cf57497ab98cf09951dda72cf8&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="3glrw7h4w3z5qdy" tvg-name="US Comoe vs RC Kadiogo" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/243c2f0b7d89.png" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 22:30 24.12 | US Comoe vs RC Kadiogo [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=656507ad7aaed8981f5c0afe0aef8871&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="vjxm8ghk458dr6o" tvg-name="Vitesse Delft vs Salitas FC" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/e157f14aefdc.png" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 22:30 24.12 | Vitesse Delft vs Salitas FC [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel16.flv?wsSecret=809e532540ac73ea645e74dc7befdf59&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="1l4rjnhny7vxm7v" tvg-name="Al Sharjah vs Al-Ain FC" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/48cffd4d2d99.png" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 22:35 24.12 | Al Sharjah vs Al-Ain FC [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1080.nyxelledgepipeline.com/live/channel13.flv
-#EXTINF:-1 tvg-id="dn1m1gh9vo3vmoe" tvg-name="Nữ Qiryat Gat vs Nữ Hapoel Jerusalem" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/bd6429bdceb2.png" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 23:00 24.12 | Nữ Qiryat Gat vs Nữ Hapoel Jerusalem [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=04574678888be8d49081b237659f2444&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="l7oqdehj6eo9r51" tvg-name="Trabzonspor vs Sebat Genclikspor" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/e41486015836.png" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 23:00 24.12 | Trabzonspor vs Sebat Genclikspor [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1080.nyxelledgepipeline.com/live/channel11.flv
-#EXTINF:-1 tvg-id="2y8m4zhv39ngql0" tvg-name="Al-Tahaddi vs Al Batnan" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/6e698e49bb2a.png" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 23:00 24.12 | Al-Tahaddi vs Al Batnan [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel6.flv?wsSecret=1e3a85f4f7fd603a5dcfa296d5bb2dd3&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="k82rekh2z8y5rep" tvg-name="Nữ AS Tel Aviv vs Nữ Bnot Netanya" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/09011b1868fa.png" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 23:00 24.12 | Nữ AS Tel Aviv vs Nữ Bnot Netanya [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel14.flv?wsSecret=99edfe0fce6fb915c1a7de17f7365e9f&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="y39mp1hdvkj2moj" tvg-name="Nữ Hapoel Raanana vs Nữ Hapoel Tel Aviv" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/01b8964a549c.png" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 23:00 24.12 | Nữ Hapoel Raanana vs Nữ Hapoel Tel Aviv [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel15.flv?wsSecret=cd3a5bd77abf9686228c0ac8d57d051b&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="4jwq2ghgk55km0v" tvg-name="Buri vs Bahrain SC" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/f6cde09955e3.png" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 23:00 24.12 | Buri vs Bahrain SC [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel17.flv?wsSecret=ae9384857fd933c85bea8c1661dd9d8b&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="4jwq2ghgk20zm0v" tvg-name="AS Bakaridjan vs CS Bamako" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/1752f77c0fb4.png" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 23:00 24.12 | AS Bakaridjan vs CS Bamako [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel18.flv?wsSecret=69cefc2daedda805c333ab4a7a996644&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="965mkyh8400er1g" tvg-name="Qalali vs Al-Budaiya" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/24d093b39923.png" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 23:30 24.12 | Qalali vs Al-Budaiya [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel20.flv?wsSecret=dd42756d9a10488f875f868d86000189&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="965mkyh8498nr1g" tvg-name="Al Kuwait SC vs Al Fahaheel SC" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/101be0c6a2fd.png" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 23:45 24.12 | Al Kuwait SC vs Al Fahaheel SC [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel19.flv?wsSecret=76aa9d0d0607ea257208d523ef4d23cd&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="3glrw7h411koqdy" tvg-name="Hapoel Azor vs Kiryat Gat" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/41cf79d63dd6.png" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 00:00 25.12 | Hapoel Azor vs Kiryat Gat [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel8.flv?wsSecret=4b9d36591421409294bab20a30a18b8b&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="pxwrxlhl11pzryk" tvg-name="Hapoel Akko vs Maccabi Ahi Nazareth" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/80785f6d1854.png" group-title="🔴 Trực Tiếp",🔴 ⚽ LIVE 00:00 25.12 | Hapoel Akko vs Maccabi Ahi Nazareth [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel21.flv?wsSecret=72f577bf2a33b3274b5519feb42de986&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="yomowki42jjpr0j" tvg-name="Froglings vs Kalmychata" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/65e689becb4a.png" group-title="🔴 Trực Tiếp",🔴 🎮 LIVE 23:58 24.12 | Froglings vs Kalmychata [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel74.flv?wsSecret=9642ec9b0e35f51b1053079ddfac97a1&wsABSTime=1798175243
+https://live1.zelvarmediatransit.com/live/channel22.flv?wsSecret=4e363ecef2778d12a8f58350f5484808&wsABSTime=1798210337
 #EXTINF:-1 tvg-id="1651273" tvg-name="Al Ittifaq Maqaba vs A'Ali" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/7a6ccd86f645.png" group-title="Ngoại Hạng Anh",⏰ ⚽ 22:00 25/12 | Al Ittifaq Maqaba vs A'Ali [ChuoiChien - Chuối Nhỏ - FHD]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8
-#EXTINF:-1 tvg-id="1651274" tvg-name="Manama vs Al Najma" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/650cdf5262ff.png" group-title="Ngoại Hạng Anh",⏰ ⚽ 22:00 25/12 | Manama vs Al Najma [ChuoiChien - Chuối Tây - FHD]
+#EXTINF:-1 tvg-id="1651274" tvg-name="Manama vs Al Najma" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/650cdf5262ff.png" group-title="Ngoại Hạng Anh",⏰ ⚽ 22:00 25/12 | Manama vs Al Najma [ChuoiChien - Chuối Chao - FHD]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8
+https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8
 #EXTINF:-1 tvg-id="6b2477af0cc820fc8fb39cbc" tvg-name="Aston Villa vs Leeds United" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/d79a14468459.png" group-title="Ngoại Hạng Anh",⏰ ⚽ 19:30 26/12 | Aston Villa vs Leeds United [GioVang - Súp - FHD]
 #EXTVLCOPT:http-referrer=https://giovang.hair/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1798050692_hd/1798050692_hd@720p.m3u8
-#EXTINF:-1 tvg-id="6b2477b00cc820fc8fb39e3f" tvg-name="Fulham vs Brighton   Hove Albion" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/0557ad4f19fe.png" group-title="Ngoại Hạng Anh",⏰ ⚽ 22:00 26/12 | Fulham vs Brighton   Hove Albion [GioVang - Riko - FHD]
-#EXTVLCOPT:http-referrer=https://giovang.hair/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798051059_hd/1798051059_hd@720p.m3u8
-#EXTINF:-1 tvg-id="6b2477b00cc820fc8fb39e4e" tvg-name="Blackburn Rovers vs Birmingham" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/474188cfb95f.png" group-title="Ngoại Hạng Anh",⏰ ⚽ 22:00 26/12 | Blackburn Rovers vs Birmingham [GioVang - Trĩ - FHD]
-#EXTVLCOPT:http-referrer=https://giovang.hair/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798050868_hd/1798050868_hd@720p.m3u8
-#EXTINF:-1 tvg-id="6b2477b00cc820fc8fb39e4a" tvg-name="Tottenham Hotspur vs AFC Bournemouth" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/be40cfcadd02.png" group-title="Ngoại Hạng Anh",⏰ ⚽ 22:00 26/12 | Tottenham Hotspur vs AFC Bournemouth [GioVang - Mason + Mù - FHD]
-#EXTVLCOPT:http-referrer=https://giovang.hair/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798051407_hd/1798051407_hd@720p.m3u8
-#EXTINF:-1 tvg-id="6b2477b00cc820fc8fb39e4a" tvg-name="Tottenham Hotspur vs AFC Bournemouth" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/be40cfcadd02.png" group-title="Ngoại Hạng Anh",⏰ ⚽ 22:00 26/12 | Tottenham Hotspur vs AFC Bournemouth [GioVang - Ngọng - FHD]
-#EXTVLCOPT:http-referrer=https://giovang.hair/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798051416_hd/1798051416_hd@720p.m3u8
 #EXTINF:-1 tvg-id="6b2477b00cc820fc8fb39e3b" tvg-name="Everton vs Sunderland" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/07879188125e.png" group-title="Ngoại Hạng Anh",⏰ ⚽ 22:00 26/12 | Everton vs Sunderland [GioVang - Tỵ - FHD]
 #EXTVLCOPT:http-referrer=https://giovang.hair/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1798050975_hd/1798050975_hd@720p.m3u8
-#EXTINF:-1 tvg-id="6b2477b00cc820fc8fb39e70" tvg-name="West Ham United vs Norwich City" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/e91b32bf2832.png" group-title="Ngoại Hạng Anh",⏰ ⚽ 22:00 26/12 | West Ham United vs Norwich City [GioVang - Fin - FHD]
+#EXTINF:-1 tvg-id="6b2477b00cc820fc8fb39e54" tvg-name="Charlton Athletic vs Southampton" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/421aecb4205f.png" group-title="Ngoại Hạng Anh",⏰ ⚽ 22:00 26/12 | Charlton Athletic vs Southampton [GioVang - Ngu - FHD]
 #EXTVLCOPT:http-referrer=https://giovang.hair/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798051290_hd/1798051290_hd@720p.m3u8
+https://pzhgifbkllliv.vcdn.cloud/1798050919_hd/1798050919_hd@720p.m3u8
+#EXTINF:-1 tvg-id="6b2477b00cc820fc8fb39e3f" tvg-name="Fulham vs Brighton   Hove Albion" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/0557ad4f19fe.png" group-title="Ngoại Hạng Anh",⏰ ⚽ 22:00 26/12 | Fulham vs Brighton   Hove Albion [GioVang - Riko - FHD]
+#EXTVLCOPT:http-referrer=https://giovang.hair/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1798051059_hd/1798051059_hd@720p.m3u8
 #EXTINF:-1 tvg-id="6b2477b00cc820fc8fb39e80" tvg-name="Wolves vs Swansea City" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/29ed5d898316.png" group-title="Ngoại Hạng Anh",⏰ ⚽ 22:00 26/12 | Wolves vs Swansea City [GioVang - Hấu - FHD]
 #EXTVLCOPT:http-referrer=https://giovang.hair/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -171,10 +75,22 @@ https://pzhgifbkllliv.vcdn.cloud/1798051336_hd/1798051336_hd@720p.m3u8
 #EXTVLCOPT:http-referrer=https://giovang.hair/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1798051149_hd/1798051149_hd@720p.m3u8
-#EXTINF:-1 tvg-id="6b2477b00cc820fc8fb39e54" tvg-name="Charlton Athletic vs Southampton" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/421aecb4205f.png" group-title="Ngoại Hạng Anh",⏰ ⚽ 22:00 26/12 | Charlton Athletic vs Southampton [GioVang - Ngu - FHD]
+#EXTINF:-1 tvg-id="6b2477b00cc820fc8fb39e70" tvg-name="West Ham United vs Norwich City" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/e91b32bf2832.png" group-title="Ngoại Hạng Anh",⏰ ⚽ 22:00 26/12 | West Ham United vs Norwich City [GioVang - Fin - FHD]
 #EXTVLCOPT:http-referrer=https://giovang.hair/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798050919_hd/1798050919_hd@720p.m3u8
+https://pzhgifbkllliv.vcdn.cloud/1798051290_hd/1798051290_hd@720p.m3u8
+#EXTINF:-1 tvg-id="6b2477b00cc820fc8fb39e4a" tvg-name="Tottenham Hotspur vs AFC Bournemouth" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/be40cfcadd02.png" group-title="Ngoại Hạng Anh",⏰ ⚽ 22:00 26/12 | Tottenham Hotspur vs AFC Bournemouth [GioVang - Mason + Mù - FHD]
+#EXTVLCOPT:http-referrer=https://giovang.hair/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1798051407_hd/1798051407_hd@720p.m3u8
+#EXTINF:-1 tvg-id="6b2477b00cc820fc8fb39e4a" tvg-name="Tottenham Hotspur vs AFC Bournemouth" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/be40cfcadd02.png" group-title="Ngoại Hạng Anh",⏰ ⚽ 22:00 26/12 | Tottenham Hotspur vs AFC Bournemouth [GioVang - Ngọng - FHD]
+#EXTVLCOPT:http-referrer=https://giovang.hair/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1798051416_hd/1798051416_hd@720p.m3u8
+#EXTINF:-1 tvg-id="6b2477b00cc820fc8fb39e4e" tvg-name="Blackburn Rovers vs Birmingham" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/474188cfb95f.png" group-title="Ngoại Hạng Anh",⏰ ⚽ 22:00 26/12 | Blackburn Rovers vs Birmingham [GioVang - Trĩ - FHD]
+#EXTVLCOPT:http-referrer=https://giovang.hair/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1798050868_hd/1798050868_hd@720p.m3u8
 #EXTINF:-1 tvg-id="8d0gor0x3ilo" tvg-name="Hull City vs Liverpool" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/b110bd4d901c.png" group-title="Ngoại Hạng Anh",⏰ ⚽ 00:30 27/12 | Hull City vs Liverpool [GioVang - Đầu cầu cò: Bón + Tỵ - FHD]
 #EXTVLCOPT:http-referrer=https://giovang.hair/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -203,6 +119,10 @@ https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8
+#EXTINF:-1 tvg-id="23xmvzhlv69gqg8" tvg-name="Rush &amp; Cash vs KAL Jumbos" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/32b2f41b4e41.png" group-title="🏐 Bóng Chuyền",⏰ 🏐 12:00 25.12 | Rush &amp; Cash vs KAL Jumbos [XoiLac86 - XoiLac - SV1]
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live1.zelvarmediatransit.com/live/channel80.flv?wsSecret=ebc5574490845366952352b7828143a8&wsABSTime=1798210338
 #EXTINF:-1 tvg-id="vjxm8lh7vekeq6o" tvg-name="Nữ Daejeon KGC vs Nữ GS Caltex" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/227cf0acbe60.png" group-title="🏐 Bóng Chuyền",⏰ 🏐 14:00 25.12 | Nữ Daejeon KGC vs Nữ GS Caltex [XoiLac86 - XoiLac - SV1]
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -211,150 +131,50 @@ https://live1080.nyxelledgepipeline.com/live/channel33.flv
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://live1080.nyxelledgepipeline.com/live/channel32.flv
-#EXTINF:-1 tvg-id="1633941" tvg-name="Công An Hà Nội vs Bắc Ninh" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/d3cb04ad6e4f.png" group-title="V-League",⏰ ⚽ 19:15 25/12 | Công An Hà Nội vs Bắc Ninh [ChuoiChien - Chuối Già - FHD]
+#EXTINF:-1 tvg-id="1633941" tvg-name="Công An Hà Nội vs Bắc Ninh" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/d3cb04ad6e4f.png" group-title="V-League",⏰ ⚽ 19:15 25/12 | Công An Hà Nội vs Bắc Ninh [ChuoiChien - Chuối Tây - FHD]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8
+https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8
 #EXTINF:-1 tvg-id="6b2477ad0cc820fc8fb39abe" tvg-name="Công An Hà Nội vs TDTT Bac Ninh" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/23c447966565.png" group-title="V-League",⏰ ⚽ 19:15 25/12 | Công An Hà Nội vs TDTT Bac Ninh [GioVang - Súp - FHD]
 #EXTVLCOPT:http-referrer=https://giovang.hair/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1798047724_hd/1798047724_hd@720p.m3u8
-#EXTINF:-1 tvg-id="1142" tvg-name="Ittihad Alexandria vs ZED FC" tvg-logo="https://live-peter-ii.obs.ap-southeast-1.myhuaweicloud.com/image/avatar/20261123/5744af0f49de8957cef7223db2949305?imageView2/2/w/200/h/200" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 22:06 24/12 | Ittihad Alexandria vs ZED FC [HoiQuan - CÁ VOI - FHD]
+#EXTINF:-1 tvg-id="1050" tvg-name="Osaka Taiiku University Women vs Waseda University AFC Women" tvg-logo="https://admin.gogosports.live/upload/images/liveScreenShot/20261225/pic_1050_1798163730.jpg" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 08:54 25/12 | Osaka Taiiku University Women vs Waseda University AFC Women [HoiQuan - Trực tiếp gốc - FLV]
 #EXTVLCOPT:http-referrer=https://hoiquantv.tech/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gogozbpull.hbavnna.cn/live/1142_1796650062.m3u8?txSecret=9fd6dc1be38555631e95f8ea30337f0b&txTime=6b2d6d69
-#EXTINF:-1 tvg-id="1063" tvg-name="Al-Sharjah vs Al-Ain SFC" tvg-logo="https://admin.gogosports.live/upload/images/liveScreenShot/20261224/pic_1063_1798125487.jpg" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 22:16 24/12 | Al-Sharjah vs Al-Ain SFC [HoiQuan - Trực tiếp gốc - FLV]
+https://gogozbpull.hbavnna.cn/live/202_6197463_1.flv?txSecret=3b20040fed325b115c1eaf536288cdc1&txTime=6b2df671
+#EXTINF:-1 tvg-id="913" tvg-name="Yamanashi Gakuin University (W) vs Fukuoka University Women" tvg-logo="https://admin.gogosports.live/upload/images/liveScreenShot/20261225/pic_913_1798163792.jpg" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 08:55 25/12 | Yamanashi Gakuin University (W) vs Fukuoka University Women [HoiQuan - Trực tiếp gốc - FLV]
 #EXTVLCOPT:http-referrer=https://hoiquantv.tech/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gogozbpull.hbavnna.cn/live/202_5897935_1.flv?txSecret=bba357329d792b7faaf6ba12f88c3e1c&txTime=6b2d6d63
-#EXTINF:-1 tvg-id="976" tvg-name="Ittihad Alexandria SC vs ZED FC" tvg-logo="https://admin.gogosports.live/upload/images/liveScreenShot/20261224/pic_976_1798125548.jpg" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 22:18 24/12 | Ittihad Alexandria SC vs ZED FC [HoiQuan - Trực tiếp gốc - FLV]
+https://gogozbpull.hbavnna.cn/live/202_6197464_1.flv?txSecret=e3713a211b958fc56016fab5c03be49f&txTime=6b2df671
+#EXTINF:-1 tvg-id="1083" tvg-name="Nanchang County vs Yushan County" tvg-logo="https://admin.gogosports.live/upload/images/liveScreenShot/20261225/pic_1083_1798163853.jpg" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 08:56 25/12 | Nanchang County vs Yushan County [HoiQuan - Trực tiếp gốc - FLV]
 #EXTVLCOPT:http-referrer=https://hoiquantv.tech/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gogozbpull.hbavnna.cn/live/202_5807612_2.flv?txSecret=773bfdea8905d9f91efe7cd99839f534&txTime=6b2d6d63
-#EXTINF:-1 tvg-id="1643089" tvg-name="Sharjah FC vs Al Ain" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/8d6294e88184.png" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 22:35 24/12 | Sharjah FC vs Al Ain [ChuoiChien - Chuối Tây - FHD]
-#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="6b2477ac0cc820fc8fb399bd" tvg-name="Al-Sharjah vs Al Ain" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/63a0e0685baf.png" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 22:35 24/12 | Al-Sharjah vs Al Ain [GioVang - Tỵ - FHD]
-#EXTVLCOPT:http-referrer=https://giovang.hair/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798042945_hd/1798042945_hd@720p.m3u8
-#EXTINF:-1 tvg-id="1145" tvg-name="Al-Sharjah vs Al Ain" tvg-logo="https://live-peter-ii.obs.ap-southeast-1.myhuaweicloud.com/image/avatar/20261204/9fb9d3e023dae5fd936b9a683b454a1d?imageView2/2/w/200/h/200" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 22:38 24/12 | Al-Sharjah vs Al Ain [HoiQuan - BÉ MÈO - FHD]
+https://gogozbpull.hbavnna.cn/live/202_6198882_1.flv?txSecret=3bc718c06d733cd6efe400486ae4176d&txTime=6b2df671
+#EXTINF:-1 tvg-id="1042" tvg-name="Yugan County vs Yuanzhou District" tvg-logo="https://admin.gogosports.live/upload/images/liveScreenShot/20261225/pic_1042_1798163852.jpg" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 08:56 25/12 | Yugan County vs Yuanzhou District [HoiQuan - Trực tiếp gốc - FLV]
 #EXTVLCOPT:http-referrer=https://hoiquantv.tech/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gogozbpull.hbavnna.cn/live/1145_1796667796.m3u8?txSecret=3d6c685470c8fa92ae03c000d827ba73&txTime=6b2d6d69
-#EXTINF:-1 tvg-id="928" tvg-name="Trabzonspor vs Sebat Genclikspor" tvg-logo="https://admin.gogosports.live/upload/images/liveScreenShot/20261224/pic_928_1798127772.jpg" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 22:54 24/12 | Trabzonspor vs Sebat Genclikspor [HoiQuan - Trực tiếp gốc - FLV]
+https://gogozbpull.hbavnna.cn/live/202_6198887_1.flv?txSecret=4d67c970e6d40cf6b595e40f455ff645&txTime=6b2df671
+#EXTINF:-1 tvg-id="962" tvg-name="Aichi Toho University Women vs Nittaidai SMG Yokohama Women" tvg-logo="https://admin.gogosports.live/upload/images/liveScreenShot/20261225/pic_962_1798164153.jpg" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 09:01 25/12 | Aichi Toho University Women vs Nittaidai SMG Yokohama Women [HoiQuan - Trực tiếp gốc - FLV]
 #EXTVLCOPT:http-referrer=https://hoiquantv.tech/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gogozbpull.hbavnna.cn/live/202_6148549_1.flv?txSecret=b33cf37b19a9751dbbc679bc523c3174&txTime=6b2d6d63
-#EXTINF:-1 tvg-id="1654410" tvg-name="Trabzonspor vs Sebat Gençlikspor" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/87f22feaa0c5.png" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 23:00 24/12 | Trabzonspor vs Sebat Gençlikspor [ChuoiChien - Chuối Chao - FHD]
-#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8
-#EXTINF:-1 tvg-id="947" tvg-name="Buri vs Bahrain SC" tvg-logo="https://admin.gogosports.live/upload/images/liveScreenShot/20261225/pic_947_1798128198.jpg" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 23:01 24/12 | Buri vs Bahrain SC [HoiQuan - Trực tiếp gốc - FLV]
+https://gogozbpull.hbavnna.cn/live/202_6198307_1.flv?txSecret=6bb2f504dfb54feaa577d5eaf84ff51a&txTime=6b2df671
+#EXTINF:-1 tvg-id="930" tvg-name="Otemon Gakuin University Women vs Kanagawa University Women" tvg-logo="https://admin.gogosports.live/upload/images/liveScreenShot/20261225/pic_930_1798166914.jpg" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 09:47 25/12 | Otemon Gakuin University Women vs Kanagawa University Women [HoiQuan - Trực tiếp gốc - FLV]
 #EXTVLCOPT:http-referrer=https://hoiquantv.tech/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gogozbpull.hbavnna.cn/live/202_6182198_1.flv?txSecret=76529c9e6a0c9b4612f02766389fb950&txTime=6b2d6d63
-#EXTINF:-1 tvg-id="943" tvg-name="Al Kuwait SC vs Al Fahaheel SC" tvg-logo="https://admin.gogosports.live/upload/images/liveScreenShot/20261225/pic_943_1798131265.jpg" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 23:53 24/12 | Al Kuwait SC vs Al Fahaheel SC [HoiQuan - Trực tiếp gốc - FLV]
-#EXTVLCOPT:http-referrer=https://hoiquantv.tech/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gogozbpull.hbavnna.cn/live/202_6187505_1.flv?txSecret=ddc1e7bd56b2a261a0d71de4f2b2c9a1&txTime=6b2d6d63
-#EXTINF:-1 tvg-id="l8511iete6m4" tvg-name="Besiktas vs Eskisehirspor" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/35a01751a7bc.png" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 00:30 25/12 | Besiktas vs Eskisehirspor [GioVang - Ngọng - FHD]
-#EXTVLCOPT:http-referrer=https://giovang.hair/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798120814_hd/1798120814_hd@720p.m3u8
-#EXTINF:-1 tvg-id="6b2477ad0cc820fc8fb39a44" tvg-name="Petrojet FC vs Future FC" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/38e518506aa7.png" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 01:00 25/12 | Petrojet FC vs Future FC [GioVang - Tèo - FHD]
-#EXTVLCOPT:http-referrer=https://giovang.hair/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1797956864_hd/1797956864_hd@720p.m3u8
-#EXTINF:-1 tvg-id="965mkyhk6dxnr1g" tvg-name="Ittihad Alexandria vs ZED FC" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/f373990c357e.png" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 22:00 24.12 | Ittihad Alexandria vs ZED FC [XoiLac86 - XoiLac - SV1]
+https://gogozbpull.hbavnna.cn/live/202_6198915_1.flv?txSecret=eedc53b2d2adeaf210e519b9b8182316&txTime=6b2df671
+#EXTINF:-1 tvg-id="4wyrn4hyd87yq86" tvg-name="Nữ Osaka Taiiku Uni. vs Nữ Waseda University" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/f968968cfb67.png" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 09:00 25.12 | Nữ Osaka Taiiku Uni. vs Nữ Waseda University [XoiLac86 - XoiLac - SV1]
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1080.nyxelledgepipeline.com/live/channel1.flv
-#EXTINF:-1 tvg-id="2y8m4zh5277xql0" tvg-name="Al Talaba vs Erbil SC" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/4607d5ca827e.png" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 22:30 24.12 | Al Talaba vs Erbil SC [XoiLac86 - XoiLac - SV1]
+https://live1.zelvarmediatransit.com/live/channel20.flv?wsSecret=3333acf7d3b76e74df100ac2ed065b6f&wsABSTime=1798210337
+#EXTINF:-1 tvg-id="dn1m1gh9n4olmoe" tvg-name="Nữ Yamanashi Gakuin vs Nữ Fukuoka University" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/e88098134a20.png" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 09:00 25.12 | Nữ Yamanashi Gakuin vs Nữ Fukuoka University [XoiLac86 - XoiLac - SV1]
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1080.nyxelledgepipeline.com/live/channel20.flv
-#EXTINF:-1 tvg-id="pxwrxlhy6nn5ryk" tvg-name="Karbalaa vs Diyala" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/4be5bf9a858e.png" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 22:30 24.12 | Karbalaa vs Diyala [XoiLac86 - XoiLac - SV1]
+https://live1.zelvarmediatransit.com/live/channel21.flv?wsSecret=f84cea3ce3bd5798af80281f915d43b8&wsABSTime=1798210337
+#EXTINF:-1 tvg-id="2y8m4zhvg34yql0" tvg-name="Nữ Aichi Toho (R) vs Nữ Nittaidai SMG" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/0e0e65c8eeec.png" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 09:00 25.12 | Nữ Aichi Toho (R) vs Nữ Nittaidai SMG [XoiLac86 - XoiLac - SV1]
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1080.nyxelledgepipeline.com/live/channel8.flv
-#EXTINF:-1 tvg-id="965mkyh872zer1g" tvg-name="CFFEB vs FocuSport FC" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/5260c4708b8c.png" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 22:30 24.12 | CFFEB vs FocuSport FC [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=7c15528750152980041cb35d68c1fe84&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="318q66h8o6j7qo9" tvg-name="Sonabel Ouagadougou vs AS Douanes" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/8f232dbaa267.png" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 22:30 24.12 | Sonabel Ouagadougou vs AS Douanes [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=fdb204cf57497ab98cf09951dda72cf8&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="3glrw7h4w3z5qdy" tvg-name="US Comoe vs RC Kadiogo" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/243c2f0b7d89.png" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 22:30 24.12 | US Comoe vs RC Kadiogo [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=656507ad7aaed8981f5c0afe0aef8871&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="vjxm8ghk458dr6o" tvg-name="Vitesse Delft vs Salitas FC" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/e157f14aefdc.png" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 22:30 24.12 | Vitesse Delft vs Salitas FC [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel16.flv?wsSecret=809e532540ac73ea645e74dc7befdf59&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="1l4rjnhny7vxm7v" tvg-name="Al Sharjah vs Al-Ain FC" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/48cffd4d2d99.png" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 22:35 24.12 | Al Sharjah vs Al-Ain FC [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1080.nyxelledgepipeline.com/live/channel13.flv
-#EXTINF:-1 tvg-id="dn1m1gh9vo3vmoe" tvg-name="Nữ Qiryat Gat vs Nữ Hapoel Jerusalem" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/bd6429bdceb2.png" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 23:00 24.12 | Nữ Qiryat Gat vs Nữ Hapoel Jerusalem [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=04574678888be8d49081b237659f2444&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="l7oqdehj6eo9r51" tvg-name="Trabzonspor vs Sebat Genclikspor" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/e41486015836.png" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 23:00 24.12 | Trabzonspor vs Sebat Genclikspor [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1080.nyxelledgepipeline.com/live/channel11.flv
-#EXTINF:-1 tvg-id="2y8m4zhv39ngql0" tvg-name="Al-Tahaddi vs Al Batnan" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/6e698e49bb2a.png" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 23:00 24.12 | Al-Tahaddi vs Al Batnan [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel6.flv?wsSecret=1e3a85f4f7fd603a5dcfa296d5bb2dd3&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="k82rekh2z8y5rep" tvg-name="Nữ AS Tel Aviv vs Nữ Bnot Netanya" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/09011b1868fa.png" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 23:00 24.12 | Nữ AS Tel Aviv vs Nữ Bnot Netanya [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel14.flv?wsSecret=99edfe0fce6fb915c1a7de17f7365e9f&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="y39mp1hdvkj2moj" tvg-name="Nữ Hapoel Raanana vs Nữ Hapoel Tel Aviv" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/01b8964a549c.png" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 23:00 24.12 | Nữ Hapoel Raanana vs Nữ Hapoel Tel Aviv [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel15.flv?wsSecret=cd3a5bd77abf9686228c0ac8d57d051b&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="4jwq2ghgk55km0v" tvg-name="Buri vs Bahrain SC" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/f6cde09955e3.png" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 23:00 24.12 | Buri vs Bahrain SC [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel17.flv?wsSecret=ae9384857fd933c85bea8c1661dd9d8b&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="4jwq2ghgk20zm0v" tvg-name="AS Bakaridjan vs CS Bamako" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/1752f77c0fb4.png" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 23:00 24.12 | AS Bakaridjan vs CS Bamako [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel18.flv?wsSecret=69cefc2daedda805c333ab4a7a996644&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="965mkyh8400er1g" tvg-name="Qalali vs Al-Budaiya" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/24d093b39923.png" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 23:30 24.12 | Qalali vs Al-Budaiya [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel20.flv?wsSecret=dd42756d9a10488f875f868d86000189&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="965mkyh8498nr1g" tvg-name="Al Kuwait SC vs Al Fahaheel SC" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/101be0c6a2fd.png" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 23:45 24.12 | Al Kuwait SC vs Al Fahaheel SC [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel19.flv?wsSecret=76aa9d0d0607ea257208d523ef4d23cd&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="3glrw7h411koqdy" tvg-name="Hapoel Azor vs Kiryat Gat" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/41cf79d63dd6.png" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 00:00 25.12 | Hapoel Azor vs Kiryat Gat [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel8.flv?wsSecret=4b9d36591421409294bab20a30a18b8b&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="pxwrxlhl11pzryk" tvg-name="Hapoel Akko vs Maccabi Ahi Nazareth" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/80785f6d1854.png" group-title="Bóng Đá Khác",🔴 ⚽ LIVE 00:00 25.12 | Hapoel Akko vs Maccabi Ahi Nazareth [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel21.flv?wsSecret=72f577bf2a33b3274b5519feb42de986&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="1654399" tvg-name="Besiktas vs Eskişehirspor" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/1b9aa06c340d.png" group-title="Bóng Đá Khác",⏰ ⚽ 00:30 25/12 | Besiktas vs Eskişehirspor [ChuoiChien - Chuối Kem - FHD]
-#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1612317" tvg-name="Ceramica Cleopatra vs Al Ahly" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/dde1d0ca24e8.png" group-title="Bóng Đá Khác",⏰ ⚽ 01:00 25/12 | Ceramica Cleopatra vs Al Ahly [ChuoiChien - Chuối Già - FHD]
-#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8
-#EXTINF:-1 tvg-id="1612318" tvg-name="Petrojet vs Future FC" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/a072e957a02f.png" group-title="Bóng Đá Khác",⏰ ⚽ 01:00 25/12 | Petrojet vs Future FC [ChuoiChien - Chuối Sấy - FHD]
-#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8
+https://live1.zelvarmediatransit.com/live/channel22.flv?wsSecret=4e363ecef2778d12a8f58350f5484808&wsABSTime=1798210337
 #EXTINF:-1 tvg-id="1647261" tvg-name="Wofoo Tai Po vs Eastern" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/753e95d8b97f.png" group-title="Bóng Đá Khác",⏰ ⚽ 14:00 25/12 | Wofoo Tai Po vs Eastern [ChuoiChien - Chuối Nhỏ - FHD]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -363,14 +183,22 @@ https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8
+#EXTINF:-1 tvg-id="1630489" tvg-name="Zaqatala vs Şahdağ" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/5cc41b65935f.png" group-title="Bóng Đá Khác",⏰ ⚽ 17:00 25/12 | Zaqatala vs Şahdağ [ChuoiChien - Chuối Chao - FHD]
+#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8
 #EXTINF:-1 tvg-id="6b2477ad0cc820fc8fb39a6f" tvg-name="Nassaji Mazandaran vs Sanat Naft" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/75e634b5f6b1.png" group-title="Bóng Đá Khác",⏰ ⚽ 18:30 25/12 | Nassaji Mazandaran vs Sanat Naft [GioVang - Trĩ - FHD]
 #EXTVLCOPT:http-referrer=https://giovang.hair/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1798044681_hd/1798044681_hd@720p.m3u8
-#EXTINF:-1 tvg-id="1602790" tvg-name="Chainat vs Police Tero" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/13a006cdf151.png" group-title="Bóng Đá Khác",⏰ ⚽ 19:00 25/12 | Chainat vs Police Tero [ChuoiChien - Trốc Tru - FHD]
+#EXTINF:-1 tvg-id="1602790" tvg-name="Chainat vs Police Tero" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/13a006cdf151.png" group-title="Bóng Đá Khác",⏰ ⚽ 19:00 25/12 | Chainat vs Police Tero [ChuoiChien - Chuối Lửa - FHD]
 #EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/troctruhd/playlist.m3u8
+https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8
+#EXTINF:-1 tvg-id="1643086" tvg-name="Al-Jazira vs Al-Dhafra" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/3c4aaa41f8b9.png" group-title="Bóng Đá Khác",⏰ ⚽ 19:50 25/12 | Al-Jazira vs Al-Dhafra [ChuoiChien - Chuối Sấy - FHD]
+#EXTVLCOPT:http-referrer=https://fhd-01.cctvsignal.xyz/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8
 #EXTINF:-1 tvg-id="6b2477ad0cc820fc8fb39aeb" tvg-name="Al-Jazira(UAE) vs Al-Dhafra" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/70851dc18ab0.png" group-title="Bóng Đá Khác",⏰ ⚽ 19:50 25/12 | Al-Jazira(UAE) vs Al-Dhafra [GioVang - Tèo - FHD]
 #EXTVLCOPT:http-referrer=https://giovang.hair/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -379,14 +207,14 @@ https://pzhgifbkllliv.vcdn.cloud/1798047760_hd/1798047760_hd@720p.m3u8
 #EXTVLCOPT:http-referrer=https://giovang.hair/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1798047789_hd/1798047789_hd@720p.m3u8
-#EXTINF:-1 tvg-id="6b2477ae0cc820fc8fb39c1a" tvg-name="Bali United FC vs Persebaya Surabaya" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/79b761a95c24.png" group-title="Bóng Đá Khác",⏰ ⚽ 15:30 26/12 | Bali United FC vs Persebaya Surabaya [GioVang - Tỵ - FHD]
-#EXTVLCOPT:http-referrer=https://giovang.hair/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798049423_hd/1798049423_hd@720p.m3u8
 #EXTINF:-1 tvg-id="6b2477ae0cc820fc8fb39c22" tvg-name="Malut United vs Dewa United FC" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/9736445dd9be.png" group-title="Bóng Đá Khác",⏰ ⚽ 15:30 26/12 | Malut United vs Dewa United FC [GioVang - Súp - FHD]
 #EXTVLCOPT:http-referrer=https://giovang.hair/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1798049490_hd/1798049490_hd@720p.m3u8
+#EXTINF:-1 tvg-id="6b2477ae0cc820fc8fb39c1a" tvg-name="Bali United FC vs Persebaya Surabaya" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/79b761a95c24.png" group-title="Bóng Đá Khác",⏰ ⚽ 15:30 26/12 | Bali United FC vs Persebaya Surabaya [GioVang - Tỵ - FHD]
+#EXTVLCOPT:http-referrer=https://giovang.hair/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1798049423_hd/1798049423_hd@720p.m3u8
 #EXTINF:-1 tvg-id="6b2477ae0cc820fc8fb39c44" tvg-name="Western Sydney Wanderers vs Newcastle Jets FC" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/af1c6f41eb78.png" group-title="Bóng Đá Khác",⏰ ⚽ 15:40 26/12 | Western Sydney Wanderers vs Newcastle Jets FC [GioVang - Hấu - FHD]
 #EXTVLCOPT:http-referrer=https://giovang.hair/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -423,15 +251,79 @@ https://pzhgifbkllliv.vcdn.cloud/1798051220_hd/1798051220_hd@720p.m3u8
 #EXTVLCOPT:http-referrer=https://giovang.hair/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1798086434_hd/1798086434_hd@720p.m3u8
+#EXTINF:-1 tvg-id="jw2r09h5xlpgrz8" tvg-name="Nữ Jumonji Gakuin (R) vs Nữ Toyo University" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/370a34c74bdc.png" group-title="Bóng Đá Khác",⏰ ⚽ 12:00 25.12 | Nữ Jumonji Gakuin (R) vs Nữ Toyo University [XoiLac86 - XoiLac - SV1]
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live1.zelvarmediatransit.com/live/channel23.flv?wsSecret=097de64c62530b51b197b8ddc3c746f3&wsABSTime=1798210337
+#EXTINF:-1 tvg-id="k82rekh2vnzwrep" tvg-name="Tai Po vs Eastern AA" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/fc1131c3a2a9.png" group-title="Bóng Đá Khác",⏰ ⚽ 14:00 25.12 | Tai Po vs Eastern AA [XoiLac86 - XoiLac - SV1]
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=21dbf0d4f467c0cd42e7e2c425eff316&wsABSTime=1798210337
+#EXTINF:-1 tvg-id="6ypq3nhk529xmd7" tvg-name="PVF Việt Nam U19 vs Thanh Hoa U19" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/c53f5d238a15.png" group-title="Bóng Đá Khác",⏰ ⚽ 14:30 25.12 | PVF Việt Nam U19 vs Thanh Hoa U19 [XoiLac86 - XoiLac - SV1]
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live1080.nyxelledgepipeline.com/live/channel11.flv
+#EXTINF:-1 tvg-id="1l4rjnhnz6eem7v" tvg-name="HAGL U19 vs SHB Đà Nẵng U19" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/b5d03315d0a2.png" group-title="Bóng Đá Khác",⏰ ⚽ 15:00 25.12 | HAGL U19 vs SHB Đà Nẵng U19 [XoiLac86 - XoiLac - SV1]
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live1080.nyxelledgepipeline.com/live/channel17.flv
+#EXTINF:-1 tvg-id="318q66h8zvyzqo9" tvg-name="PWD Sports Club vs Bashundhara Kings" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/1c4bd07a6281.png" group-title="Bóng Đá Khác",⏰ ⚽ 15:30 25.12 | PWD Sports Club vs Bashundhara Kings [XoiLac86 - XoiLac - SV1]
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=a2493c193ff519a841af086335a00d87&wsABSTime=1798210337
+#EXTINF:-1 tvg-id="l5ergphk0vxvr8k" tvg-name="Mohammedan Dhaka vs Chattogram City FC" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/f325d486c3bb.png" group-title="Bóng Đá Khác",⏰ ⚽ 15:30 25.12 | Mohammedan Dhaka vs Chattogram City FC [XoiLac86 - XoiLac - SV1]
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=8696d87bd7db11f56c4eac6bbe381e9b&wsABSTime=1798210338
+#EXTINF:-1 tvg-id="318q66h80d8nqo9" tvg-name="Dhaka Wanderers vs Bangladesh Police" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/4474bab4a2cc.png" group-title="Bóng Đá Khác",⏰ ⚽ 15:30 25.12 | Dhaka Wanderers vs Bangladesh Police [XoiLac86 - XoiLac - SV1]
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=353967db35f88f32feaf7bbae0b9aa9a&wsABSTime=1798210337
+#EXTINF:-1 tvg-id="318q66hxldjwqo9" tvg-name="Ayeyawady vs Shan United" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/4e7312919661.png" group-title="Bóng Đá Khác",⏰ ⚽ 16:00 25.12 | Ayeyawady vs Shan United [XoiLac86 - XoiLac - SV1]
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live1080.nyxelledgepipeline.com/live/channel4.flv
+#EXTINF:-1 tvg-id="4jwq2ghnl3x3m0v" tvg-name="PFK Zaqatala vs Qusar Shahdagh" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/8d944cfcfa94.png" group-title="Bóng Đá Khác",⏰ ⚽ 17:00 25.12 | PFK Zaqatala vs Qusar Shahdagh [XoiLac86 - XoiLac - SV1]
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live1080.nyxelledgepipeline.com/live/channel23.flv
+#EXTINF:-1 tvg-id="pxwrxlhydgjoryk" tvg-name="H. Marmorek vs MS Jerusalem" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/9bcb6b6927c6.png" group-title="Bóng Đá Khác",⏰ ⚽ 17:00 25.12 | H. Marmorek vs MS Jerusalem [XoiLac86 - XoiLac - SV1]
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=1bab9fb525df6df01f6cd6469ad9be89&wsABSTime=1798210337
+#EXTINF:-1 tvg-id="ednm9wh5zke6ryo" tvg-name="SLNA U19 vs TC - Viettel U19 II" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/6def65a7116b.png" group-title="Bóng Đá Khác",⏰ ⚽ 17:00 25.12 | SLNA U19 vs TC - Viettel U19 II [XoiLac86 - XoiLac - SV1]
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live1080.nyxelledgepipeline.com/live/channel9.flv
+#EXTINF:-1 tvg-id="3glrw7hndwy2qdy" tvg-name="Holon Yermiyahu vs Ironi Beit Shemesh" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/865e52a8cbbf.png" group-title="Bóng Đá Khác",⏰ ⚽ 17:40 25.12 | Holon Yermiyahu vs Ironi Beit Shemesh [XoiLac86 - XoiLac - SV1]
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=29e187d9d1224f546e923c1cbe33496f&wsABSTime=1798210338
+#EXTINF:-1 tvg-id="dj2ryohlwpp5q1z" tvg-name="Al Shorta vs Al Quwa Al Jawiya" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/8a88c29872a4.png" group-title="Bóng Đá Khác",⏰ ⚽ 18:00 25.12 | Al Shorta vs Al Quwa Al Jawiya [XoiLac86 - XoiLac - SV1]
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live1080.nyxelledgepipeline.com/live/channel19.flv
+#EXTINF:-1 tvg-id="1l4rjnh9vypdm7v" tvg-name="Maccabi Nujeidat Ahmed vs Hapoel Ironi Karmiel" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/322254662dc8.png" group-title="Bóng Đá Khác",⏰ ⚽ 18:00 25.12 | Maccabi Nujeidat Ahmed vs Hapoel Ironi Karmiel [XoiLac86 - XoiLac - SV1]
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live1.zelvarmediatransit.com/live/channel7.flv?wsSecret=ed9ec64c937139c88035de41c2d544c2&wsABSTime=1798210338
+#EXTINF:-1 tvg-id="4wyrn4hy85xwq86" tvg-name="Nassaji Mazandaran vs Sanat-Naft" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/e6abb38569d2.png" group-title="Bóng Đá Khác",⏰ ⚽ 18:30 25.12 | Nassaji Mazandaran vs Sanat-Naft [XoiLac86 - XoiLac - SV1]
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live1080.nyxelledgepipeline.com/live/channel12.flv
+#EXTINF:-1 tvg-id="ednm9whwn4n5ryo" tvg-name="Chainat FC vs BEC Tero Sasana" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/72841c99c9f7.png" group-title="Bóng Đá Khác",⏰ ⚽ 19:00 25.12 | Chainat FC vs BEC Tero Sasana [XoiLac86 - XoiLac - SV1]
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live1080.nyxelledgepipeline.com/live/channel24.flv
+#EXTINF:-1 tvg-id="dn1m1gh9vxkymoe" tvg-name="Al Nairyah vs Arar FC" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/b77bbb67da1f.png" group-title="Bóng Đá Khác",⏰ ⚽ 19:00 25.12 | Al Nairyah vs Arar FC [XoiLac86 - XoiLac - SV1]
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live1.zelvarmediatransit.com/live/channel9.flv?wsSecret=e589c52fe0ad410fc52e2826ebc57399&wsABSTime=1798210338
 #EXTINF:-1 tvg-id="l7oqdwf9p1eyr51" tvg-name="Aryna Sabalenka vs Naomi Osaka" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/30194882acb7.png" group-title="🎾 Tennis",⏰ 🎾 12:00 25.12 | Aryna Sabalenka vs Naomi Osaka [XoiLac86 - XoiLac - SV1]
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://live1080.nyxelledgepipeline.com/live/channel32.flv
-#EXTINF:-1 tvg-id="yomowki42jjpr0j" tvg-name="Froglings vs Kalmychata" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/65e689becb4a.png" group-title="🎮 Esport",🔴 🎮 LIVE 23:58 24.12 | Froglings vs Kalmychata [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel74.flv?wsSecret=9642ec9b0e35f51b1053079ddfac97a1&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="cerefalqy5qy" tvg-name="Lynn Vision vs DQZS" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/a49913e19e48.png" group-title="🎮 Esport",⏰ 🎮 10:00 25/12 | Lynn Vision vs DQZS [GioVang - Mickey - FHD]
+#EXTINF:-1 tvg-id="cerefalqy5qy" tvg-name="Lynn Vision vs DQZS" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/a49913e19e48.png" group-title="🎮 Esport",🔴 🎮 LIVE 10:00 25/12 | Lynn Vision vs DQZS [GioVang - Mickey - FHD]
 #EXTVLCOPT:http-referrer=https://giovang.hair/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1798117693_hd/1798117693_hd@720p.m3u8
@@ -439,27 +331,23 @@ https://pzhgifbkllliv.vcdn.cloud/1798117693_hd/1798117693_hd@720p.m3u8
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://live1080.nyxelledgepipeline.com/live/channel30.flv
-#EXTINF:-1 tvg-id="w2r08et0xv4nqz8" tvg-name="Zero Tenacity vs Legends Gaming" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/f4c4c7194c7d.png" group-title="🎮 Esport",⏰ 🎮 00:00 25.12 | Zero Tenacity vs Legends Gaming [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel75.flv?wsSecret=4a956a9c5b09a0f7c0da3192e805f35b&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="y8m4egtpg98pql0" tvg-name="Eclipse vs Troll Division" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/6612bbc95784.png" group-title="🎮 Esport",⏰ 🎮 01:00 25.12 | Eclipse vs Troll Division [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel76.flv?wsSecret=b52eb128b8fe7bd880c705d13a5a6b84&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="ypq3egtnzddjmd7" tvg-name="CyberHero vs Natus Vincere" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/0956762464d5.png" group-title="🎮 Esport",⏰ 🎮 02:00 25.12 | CyberHero vs Natus Vincere [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel77.flv?wsSecret=29c192e8e26587005cc073769459cf0d&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="5erg57c8v60om8k" tvg-name="Yellow Submarine vs 4pirates" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/9a0106d43802.png" group-title="🎮 Esport",⏰ 🎮 23:00 25.12 | Yellow Submarine vs 4pirates [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel73.flv?wsSecret=50be0ea05b651318c3e1a1585ded8f4d&wsABSTime=1798175243
 #EXTINF:-1 tvg-id="vjxm89wuzl88q6o" tvg-name="Lynn Vision vs Dqzs" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/c33e73e1d59d.png" group-title="🎮 Esport",⏰ 🎮 10:00 25.12 | Lynn Vision vs Dqzs [XoiLac86 - XoiLac - SV1]
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel70.flv?wsSecret=5082929d45cdc861c8b1e543a2df495e&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="44uaiemulp9r" tvg-name="Houston Texans vs Philadelphia Eagles" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/759cf57972f2.png" group-title="🏈 NFL",⏰ 🏉 08:15 25/12 | Houston Texans vs Philadelphia Eagles [GioVang - Cận - FHD]
+https://live1.zelvarmediatransit.com/live/channel70.flv?wsSecret=2f7c3894316937424f423f5e57492878&wsABSTime=1798210338
+#EXTINF:-1 tvg-id="6ypq3e6hj3w0md7" tvg-name="5star vs Beast" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/50572c057b22.png" group-title="🎮 Esport",⏰ 🎮 12:00 25.12 | 5star vs Beast [XoiLac86 - XoiLac - SV1]
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live1.zelvarmediatransit.com/live/channel72.flv?wsSecret=97fb9706cfe1f4eeeab064c799441bb4&wsABSTime=1798210338
+#EXTINF:-1 tvg-id="w2r08et0xdyoqz8" tvg-name="Direborn vs Ryvex Esports" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/2d20532155aa.png" group-title="🎮 Esport",⏰ 🎮 11:00 25.12 | Direborn vs Ryvex Esports [XoiLac86 - XoiLac - SV1]
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live1.zelvarmediatransit.com/live/channel71.flv?wsSecret=3771cc931959be8eb3724450eb8a2fd3&wsABSTime=1798210338
+#EXTINF:-1 tvg-id="5erg57c8v60om8k" tvg-name="Yellow Submarine vs 4pirates" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/9a0106d43802.png" group-title="🎮 Esport",⏰ 🎮 23:00 25.12 | Yellow Submarine vs 4pirates [XoiLac86 - XoiLac - SV1]
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live1.zelvarmediatransit.com/live/channel73.flv?wsSecret=5df106ed30e586841f9baa8795956373&wsABSTime=1798210338
+#EXTINF:-1 tvg-id="44uaiemulp9r" tvg-name="Houston Texans vs Philadelphia Eagles" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/759cf57972f2.png" group-title="🏈 NFL",🔴 🏉 LIVE 08:15 25/12 | Houston Texans vs Philadelphia Eagles [GioVang - Cận - FHD]
 #EXTVLCOPT:http-referrer=https://giovang.hair/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1798098576_hd/1798098576_hd@720p.m3u8
@@ -471,38 +359,10 @@ https://pzhgifbkllliv.vcdn.cloud/1798084944_hd/1798084944_hd@720p.m3u8
 #EXTVLCOPT:http-referrer=https://giovang.hair/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1798085031_hd/1798085031_hd@720p.m3u8
-#EXTINF:-1 tvg-id="wpx06o6bqko7" tvg-name="Wyoming Cowboys vs Tulane Green Wave" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/334095051132.png" group-title="Thể Thao Khác",⏰ 🏉 02:30 25/12 | Wyoming Cowboys vs Tulane Green Wave [GioVang - Riko - FHD]
-#EXTVLCOPT:http-referrer=https://giovang.hair/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798120606_hd/1798120606_hd@720p.m3u8
 #EXTINF:-1 tvg-id="dhh4x22247jm" tvg-name="Super RIZIN.6 vs Super RIZIN.6" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/d5aed4331d7f.png" group-title="Thể Thao Khác",⏰ 🥊 11:00 31/12 | Super RIZIN.6 vs Super RIZIN.6 [GioVang - Cú - FHD]
 #EXTVLCOPT:http-referrer=https://giovang.hair/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1797647082_hd/1797647082_hd@720p.m3u8
-#EXTINF:-1 tvg-id="1070" tvg-name="Tambov vs CSKA Moscow 2" tvg-logo="https://admin.gogosports.live/upload/images/liveScreenShot/20261225/pic_1070_1798128133.jpg" group-title="🏀 Bóng Rổ",🔴 🏀 LIVE 23:01 24/12 | Tambov vs CSKA Moscow 2 [HoiQuan - Trực tiếp gốc - FLV]
-#EXTVLCOPT:http-referrer=https://hoiquantv.tech/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gogozbpull.hbavnna.cn/live/201_5807690_1.flv?txSecret=0aab4794ae14876877882afaf5f3d054&txTime=6b2d6d63
-#EXTINF:-1 tvg-id="1002" tvg-name="BC Khimki vs Rusichi Kursk" tvg-logo="https://admin.gogosports.live/upload/images/liveScreenShot/20261225/pic_1002_1798128624.jpg" group-title="🏀 Bóng Rổ",🔴 🏀 LIVE 23:08 24/12 | BC Khimki vs Rusichi Kursk [HoiQuan - Trực tiếp gốc - FLV]
-#EXTVLCOPT:http-referrer=https://hoiquantv.tech/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gogozbpull.hbavnna.cn/live/201_5807686_1.flv?txSecret=872a049cb1e6c71162cb040ce5070746&txTime=6b2d6d63
-#EXTINF:-1 tvg-id="1064" tvg-name="Al Rayyan vs Qatar SC" tvg-logo="https://admin.gogosports.live/upload/images/liveScreenShot/20261225/pic_1064_1798131508.jpg" group-title="🏀 Bóng Rổ",🔴 🏀 LIVE 23:56 24/12 | Al Rayyan vs Qatar SC [HoiQuan - Trực tiếp gốc - FLV]
-#EXTVLCOPT:http-referrer=https://hoiquantv.tech/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gogozbpull.hbavnna.cn/live/201_6195710_1.flv?txSecret=4577fa4c5b472886a244682429294369&txTime=6b2d6d63
-#EXTINF:-1 tvg-id="jw2r02t6z82vqz8" tvg-name="Khimki Moscow Region vs Rusichi Kursk" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/d384d3214e2d.png" group-title="🏀 Bóng Rổ",🔴 🏀 LIVE 23:00 24.12 | Khimki Moscow Region vs Rusichi Kursk [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=f50a79135187837352a3f20b03c031fe&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="y39mp4t0l788moj" tvg-name="Tambov vs CSKA Moscow 2" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/7d253692efa1.png" group-title="🏀 Bóng Rổ",🔴 🏀 LIVE 23:00 24.12 | Tambov vs CSKA Moscow 2 [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1080.nyxelledgepipeline.com/live/channel27.flv
-#EXTINF:-1 tvg-id="k82re8tw99eprep" tvg-name="Al Rayyan vs Qatar SC" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/929a6420a3e1.png" group-title="🏀 Bóng Rổ",🔴 🏀 LIVE 00:00 25.12 | Al Rayyan vs Qatar SC [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel45.flv?wsSecret=0db22829c59347502592bd03a7b70dfb&wsABSTime=1798175243
 #EXTINF:-1 tvg-id="24860378" tvg-name="Goyang Orions vs Ulsan Hyundai Mobis Phoebus" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/790e30c0bb39.png" group-title="🏀 Bóng Rổ",⏰ 🏀 12:00 25/12 | Goyang Orions vs Ulsan Hyundai Mobis Phoebus [GioVang - Cầy - FHD]
 #EXTVLCOPT:http-referrer=https://giovang.hair/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -519,6 +379,10 @@ https://pzhgifbkllliv.vcdn.cloud/1798102139_hd/1798102139_hd@720p.m3u8
 #EXTVLCOPT:http-referrer=https://giovang.hair/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1798044636_hd/1798044636_hd@720p.m3u8
+#EXTINF:-1 tvg-id="31973471" tvg-name="Ningbo Rockets vs Suzhou Dragons Kentier" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/4ae923f1d4c4.png" group-title="🏀 Bóng Rổ",⏰ 🏀 18:35 25/12 | Ningbo Rockets vs Suzhou Dragons Kentier [GioVang - Ngu - FHD]
+#EXTVLCOPT:http-referrer=https://giovang.hair/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1798047646_hd/1798047646_hd@720p.m3u8
 #EXTINF:-1 tvg-id="30973470" tvg-name="SiChuan Jingqiang Blue Whales vs Guangzhou Loong Lions" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/e66c22f3e6ee.png" group-title="🏀 Bóng Rổ",⏰ 🏀 18:35 25/12 | SiChuan Jingqiang Blue Whales vs Guangzhou Loong Lions [GioVang - Cú - FHD]
 #EXTVLCOPT:http-referrer=https://giovang.hair/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -531,10 +395,6 @@ https://pzhgifbkllliv.vcdn.cloud/1798047354_hd/1798047354_hd@720p.m3u8
 #EXTVLCOPT:http-referrer=https://giovang.hair/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1798047477_hd/1798047477_hd@720p.m3u8
-#EXTINF:-1 tvg-id="31973471" tvg-name="Ningbo Rockets vs Suzhou Dragons Kentier" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/4ae923f1d4c4.png" group-title="🏀 Bóng Rổ",⏰ 🏀 18:35 25/12 | Ningbo Rockets vs Suzhou Dragons Kentier [GioVang - Ngu - FHD]
-#EXTVLCOPT:http-referrer=https://giovang.hair/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798047646_hd/1798047646_hd@720p.m3u8
 #EXTINF:-1 tvg-id="36973476" tvg-name="Xinjiang Flying Tigers vs Fujian Xunxing Sturgeons" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/6e7ce3787fb7.png" group-title="🏀 Bóng Rổ",⏰ 🏀 19:00 25/12 | Xinjiang Flying Tigers vs Fujian Xunxing Sturgeons [GioVang - Chồn - FHD]
 #EXTVLCOPT:http-referrer=https://giovang.hair/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -555,10 +415,6 @@ https://pzhgifbkllliv.vcdn.cloud/1798084869_hd/1798084869_hd@720p.m3u8
 #EXTVLCOPT:http-referrer=https://giovang.hair/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1798044389_hd/1798044389_hd@720p.m3u8
-#EXTINF:-1 tvg-id="38973478" tvg-name="Shanxi Loongs Fenjiu vs QingDao Eagles" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/bc90a7497ffc.png" group-title="🏀 Bóng Rổ",⏰ 🏀 18:35 26/12 | Shanxi Loongs Fenjiu vs QingDao Eagles [GioVang - Mickey - FHD]
-#EXTVLCOPT:http-referrer=https://giovang.hair/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798049833_hd/1798049833_hd@720p.m3u8
 #EXTINF:-1 tvg-id="37973477" tvg-name="Jilin Northeast Tigers vs Beijing Royal Fighters" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/c78457d2e7a7.png" group-title="🏀 Bóng Rổ",⏰ 🏀 18:35 26/12 | Jilin Northeast Tigers vs Beijing Royal Fighters [GioVang - Mason - FHD]
 #EXTVLCOPT:http-referrer=https://giovang.hair/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -567,22 +423,14 @@ https://pzhgifbkllliv.vcdn.cloud/1798050182_hd/1798050182_hd@720p.m3u8
 #EXTVLCOPT:http-referrer=https://giovang.hair/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1798049889_hd/1798049889_hd@720p.m3u8
+#EXTINF:-1 tvg-id="38973478" tvg-name="Shanxi Loongs Fenjiu vs QingDao Eagles" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/bc90a7497ffc.png" group-title="🏀 Bóng Rổ",⏰ 🏀 18:35 26/12 | Shanxi Loongs Fenjiu vs QingDao Eagles [GioVang - Mickey - FHD]
+#EXTVLCOPT:http-referrer=https://giovang.hair/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1798049833_hd/1798049833_hd@720p.m3u8
 #EXTINF:-1 tvg-id="10013273" tvg-name="Saski Baskonia vs Pamesa Valencia" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/2b240436ab94.png" group-title="🏀 Bóng Rổ",⏰ 🏀 02:30 30/12 | Saski Baskonia vs Pamesa Valencia [GioVang - Chồn - FHD]
 #EXTVLCOPT:http-referrer=https://giovang.hair/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1797941306_hd/1797941306_hd@720p.m3u8
-#EXTINF:-1 tvg-id="ednm9kt23ow5ryo" tvg-name="Tobol Kostanay vs Atyrau leopard" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/1cba4961a9c0.png" group-title="🏀 Bóng Rổ",⏰ 🏀 21:00 24.12 | Tobol Kostanay vs Atyrau leopard [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=9c2249ee4e3661483c0117b8af409a0b&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="y39mp4t0xgvymoj" tvg-name="Al Khowaidliyah vs Mudhar" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/bbaa72dcc729.png" group-title="🏀 Bóng Rổ",⏰ 🏀 00:00 25.12 | Al Khowaidliyah vs Mudhar [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel43.flv?wsSecret=fb9bbb9b5e97a9d2652163d1ba6aa762&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="y0or5gtzp049qwz" tvg-name="Vojvodina vs Mornar Bascet" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/cccd488cf9b9.png" group-title="🏀 Bóng Rổ",⏰ 🏀 02:00 25.12 | Vojvodina vs Mornar Bascet [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1080.nyxelledgepipeline.com/live/channel25.flv
 #EXTINF:-1 tvg-id="l7oqd4t8pgneq51" tvg-name="Goyang Sono vs Ulsan Phoebus" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/cda348ed505f.png" group-title="🏀 Bóng Rổ",⏰ 🏀 12:00 25.12 | Goyang Sono vs Ulsan Phoebus [XoiLac86 - XoiLac - SV1]
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -590,19 +438,35 @@ https://live1080.nyxelledgepipeline.com/live/channel29.flv
 #EXTINF:-1 tvg-id="y0or5gtzp8e2qwz" tvg-name="Changwon LG Sakers vs Daegu KOGAS" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/af99ccb79c09.png" group-title="🏀 Bóng Rổ",⏰ 🏀 12:00 25.12 | Changwon LG Sakers vs Daegu KOGAS [XoiLac86 - XoiLac - SV1]
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798132043-0-0-ee6dbdb4a5e69d46bbcea530426912cb
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798167137-0-0-a9423b4ef499816e7082875ecf7638f8
+#EXTINF:-1 tvg-id="pxwrx5txk3kyqyk" tvg-name="Nữ Samsunglife Blueminx vs Nữ Sinhan Bank" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/d6bd9be01f3d.png" group-title="🏀 Bóng Rổ",⏰ 🏀 14:00 25.12 | Nữ Samsunglife Blueminx vs Nữ Sinhan Bank [XoiLac86 - XoiLac - SV1]
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=c993d10ffea71708f65ed20d97a89149&wsABSTime=1798210337
+#EXTINF:-1 tvg-id="4wyrn1to3xpgq86" tvg-name="Seoul SK Knights vs Seoul Thunders" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/22c9ceeb2dc9.png" group-title="🏀 Bóng Rổ",⏰ 🏀 14:30 25.12 | Seoul SK Knights vs Seoul Thunders [XoiLac86 - XoiLac - SV1]
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live1080.nyxelledgepipeline.com/live/channel25.flv
+#EXTINF:-1 tvg-id="23xmv1tp175dmg8" tvg-name="Sydney Kings vs lllawarra Hawks" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/da68779ffacc.png" group-title="🏀 Bóng Rổ",⏰ 🏀 15:30 25.12 | Sydney Kings vs lllawarra Hawks [XoiLac86 - XoiLac - SV1]
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live1080.nyxelledgepipeline.com/live/channel27.flv
 #EXTINF:-1 tvg-id="2y8m4ptwk025ml0" tvg-name="Taoyuan Leopards vs New Taipei CTBC DEA" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/8732d81ea2a6.png" group-title="🏀 Bóng Rổ",⏰ 🏀 18:00 25.12 | Taoyuan Leopards vs New Taipei CTBC DEA [XoiLac86 - XoiLac - SV1]
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel47.flv?wsSecret=b25d99c092500a7e2d23a0ba031b0d35&wsABSTime=1798175243
-#EXTINF:-1 tvg-id="l7oqd4t85624q51" tvg-name="Ningbo Rockets vs Jiangsu Dragons" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/3c9b84585daa.png" group-title="🏀 Bóng Rổ",⏰ 🏀 18:35 25.12 | Ningbo Rockets vs Jiangsu Dragons [XoiLac86 - XoiLac - SV1]
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel44.flv?wsSecret=468f11582e0755703b4f35e8a9f4ced0&wsABSTime=1798175243
+https://live1.zelvarmediatransit.com/live/channel47.flv?wsSecret=5940aa3841ca6fd111e1ce4ba84fe1a7&wsABSTime=1798210338
 #EXTINF:-1 tvg-id="8yomovtgdkxzq0j" tvg-name="Sichuan Blue Whales vs Guangzhou Lions" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/eceb185719fd.png" group-title="🏀 Bóng Rổ",⏰ 🏀 18:35 25.12 | Sichuan Blue Whales vs Guangzhou Lions [XoiLac86 - XoiLac - SV1]
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=2d037f9d064536b5a01388a748f49612&wsABSTime=1798175243
+https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=38a4a6b15109b21da50e675d6c6c1bae&wsABSTime=1798210338
+#EXTINF:-1 tvg-id="l7oqd4t85624q51" tvg-name="Ningbo Rockets vs Jiangsu Dragons" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/3c9b84585daa.png" group-title="🏀 Bóng Rổ",⏰ 🏀 18:35 25.12 | Ningbo Rockets vs Jiangsu Dragons [XoiLac86 - XoiLac - SV1]
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live1.zelvarmediatransit.com/live/channel44.flv?wsSecret=ece4de89a248eece5844bea0586642e5&wsABSTime=1798210338
+#EXTINF:-1 tvg-id="6ypq3kt7j5e4md7" tvg-name="Xinjiang Flying Tigers vs Fujian Jinjiang Tourism" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/c99c8f082e5c.png" group-title="🏀 Bóng Rổ",⏰ 🏀 19:00 25.12 | Xinjiang Flying Tigers vs Fujian Jinjiang Tourism [XoiLac86 - XoiLac - SV1]
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live1.zelvarmediatransit.com/live/channel45.flv?wsSecret=58606c17af79f536eba0da3d730017de&wsABSTime=1798210338
 #EXTINF:-1 tvg-id="n54ql7tp06e6rvy" tvg-name="Parma Perm vs MBA Moscow" tvg-logo="https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos/e6147141b9e4.png" group-title="🏀 Bóng Rổ",⏰ 🏀 21:30 25.12 | Parma Perm vs MBA Moscow [XoiLac86 - XoiLac - SV1]
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
