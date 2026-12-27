@@ -148,6 +148,10 @@ def git_push_m3u() -> str:
         add_targets = [M3U_FILE.name]
         if (BASE_DIR / "logos").exists():
             add_targets.append("logos")
+        # Commit luôn config.json (link nguồn đổi qua /doi hoặc tự cập nhật domain)
+        # để không còn thay đổi chưa commit làm kẹt lệnh git pull khi gộp.
+        if SITE_CONFIG_FILE.exists():
+            add_targets.append(SITE_CONFIG_FILE.name)
         subprocess.run(
             ["git", "add", "-A", "--", *add_targets],
             cwd=str(BASE_DIR),
@@ -297,7 +301,8 @@ def handle_command(token: str, chat_id: str, text: str, cfg: dict) -> None:
         site_cfg = load_site_config()
         site_cfg[site_key] = new_url
         save_site_config(site_cfg)
-        tg_send_message(token, chat_id, f"✅ Đã đổi {parts[1].lower()} sang: {new_url}")
+        push_note = git_push_m3u()
+        tg_send_message(token, chat_id, f"✅ Đã đổi {parts[1].lower()} sang: {new_url}{push_note}")
     elif cmd == "/auto":
         if len(parts) < 2 or not parts[1].isdigit():
             tg_send_message(token, chat_id, "Cú pháp: /auto <số_phút> (vd: /auto 60, hoặc /auto 0 để tắt)")
