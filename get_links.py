@@ -33,7 +33,7 @@ DEFAULT_CONFIG = {
     "giovang_url": "https://giovang.hair",
     "xoilac_url": "https://xoilac-tructiepbongda.ca",
     "antlive_url": "https://antlive206.com",
-    "hoiquan_url": "https://hoiquantv.tech",
+    "hoiquan_url": "https://hoiquantv.xyz",
     "btv_url": "https://bonghub.vip",
     "tfix_url": "https://tflix.su",
     "quality": "fhd",
@@ -1426,11 +1426,12 @@ def fetch_antlive(
 
 
 # ---------------------------------------------------------------------------
-# Nguồn 5: Hội Quán TV (hoiquantv.tech)
+# Nguồn 5: Hội Quán TV (tự theo redirect sang domain mới, vd hoiquantv.xyz)
 # ---------------------------------------------------------------------------
 def fetch_hoiquan(site_url: str, quality_mode: str, live_only: bool) -> list[dict]:
     import requests  # type: ignore
 
+    site_url = resolve_final_origin(site_url)
     resp = requests.post(
         f"{site_url}/h5/api/api/",
         data={"service": "Home.GetHot", "limit": "100"},
