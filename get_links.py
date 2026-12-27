@@ -26,6 +26,7 @@ BASE_DIR = Path(__file__).resolve().parent
 CONFIG_FILE = BASE_DIR / "config.json"
 LOGOS_DIR = BASE_DIR / "logos"
 LOGOS_RAW_BASE = "https://raw.githubusercontent.com/tienminh4271/link-bong-da/main/logos"
+PC_EXTRA_FILE = BASE_DIR / "pc_extra.json"
 
 DEFAULT_CONFIG = {
     "chuoichien_url": "https://live14.chuoichientv.me",
@@ -33,6 +34,8 @@ DEFAULT_CONFIG = {
     "xoilac_url": "https://xoilac-tructiepbongda.ca",
     "antlive_url": "https://antlive206.com",
     "hoiquan_url": "https://hoiquantv.tech",
+    "btv_url": "https://bonghub.vip",
+    "tfix_url": "https://tflix.su",
     "quality": "fhd",
     "drive_out": r"K:\My Drive\LinkBongDa\thethao_tonghop.m3u",
     "warp_auto": True,
@@ -48,18 +51,24 @@ FINISHED_STATUSES = {"ft", "aet", "pen", "canc", "pst", "abd", "awd", "wo"}
 NOT_STARTED_STATUSES = {"ns", "tbd", ""}
 
 GROUP_LIVE = "🔴 Trực Tiếp"
+GROUP_ENGLAND = "Bóng Đá Anh"
+GROUP_ITALY = "Bóng Đá Ý"
+GROUP_SPAIN = "Tây Ban Nha"
+GROUP_AUSTRALIA = "Bóng Đá Úc"
 GROUP_FOOTBALL_OTHER = "Bóng Đá Khác"
 GROUP_OTHER_SPORT = "Thể Thao Khác"
 GROUP_BASKETBALL = "🏀 Bóng Rổ"
 GROUP_NFL = "🏈 NFL"
+GROUP_NHL = "🏒 NHL"
 GROUP_RACING = "🏎️ Đua Xe"
+GROUP_FIGHTING = "🥊 Võ Thuật"
 
 # Thứ tự nhóm trong file M3U (đúng thứ tự này, không có nhóm nào khác)
 GROUP_ORDER = [
     GROUP_LIVE,
-    "Ngoại Hạng Anh",
-    "Serie A",
-    "La Liga",
+    GROUP_ENGLAND,
+    GROUP_ITALY,
+    GROUP_SPAIN,
     "Đức",
     "Champions League",
     "Europa League",
@@ -68,12 +77,16 @@ GROUP_ORDER = [
     "V-League",
     "J League (Nhật)",
     "Saudi Pro League",
+    GROUP_AUSTRALIA,
     GROUP_FOOTBALL_OTHER,
     "🏓 Bóng Bàn",
+    "🏸 Cầu Lông",
     "🎾 Tennis",
     "🎮 Esport",
     GROUP_NFL,
+    GROUP_NHL,
     GROUP_RACING,
+    GROUP_FIGHTING,
     GROUP_OTHER_SPORT,
     "🏀 Bóng Rổ",
 ]
@@ -120,6 +133,12 @@ NFL_LEAGUE_RE = re.compile(
     r"\b(?:nfl|national football league|american football|bong bau duc(?: my)?|bau duc(?: my)?|"
     r"super bowl|ncaaf|college football|cfl|xfl|ufl|preseason nfl)\b"
 )
+NHL_SPORT_RE = re.compile(
+    r"\b(?:nhl|ice hockey|khuc con cau(?: tren bang)?)\b"
+)
+NHL_LEAGUE_RE = re.compile(
+    r"\b(?:nhl|national hockey league|stanley cup)\b"
+)
 RACING_SPORT_RE = re.compile(
     r"\b(?:dua xe|duaxe|racing|motorsports?|motor sports?|formula(?: [123e]| one)?|"
     r"f[123]|motogp|moto gp|moto[23]|nascar|indycar|indy car|rally|wrc|wec|dtm|wsbk|superbike|karting?)\b"
@@ -130,20 +149,37 @@ RACING_LEAGUE_RE = re.compile(
     r"wec|le mans|24 hours|wsbk|superbike|sbk|gt3|gt world|dtm|supercars|"
     r"world endurance|touring car|wtcr|tcr|btcc|super formula|formula drift|drift)\b"
 )
+FIGHTING_SPORT_RE = re.compile(
+    r"\b(?:vo thuat|vothuat|dau vo|vo|quyen anh|quyen thai|boxing|mma|ufc|wwe|aew|nxt|"
+    r"muay ?thai|kick ?boxing|bjj|jiu ?jitsu|grappling|wrestling|karate|judo|taekwondo|"
+    r"sumo|one championship|rizin|bellator|pfl|glory|k1|k 1|fight ?night|combat)\b"
+)
+FIGHTING_LEAGUE_RE = re.compile(
+    r"\b(?:vo thuat|dau vo|quyen anh|quyen thai|boxing|mma|ufc|wwe|wrestlemania|raw|smackdown|"
+    r"aew|nxt|tna|impact wrestling|muay ?thai|kick ?boxing|bjj|jiu ?jitsu|grappling|wrestling|"
+    r"one championship|one friday fights|one fight night|rizin|bellator|pfl|glory|k 1|"
+    r"bare knuckle|bkfc|cage warriors|ksw|oktagon|fight ?night)\b"
+)
 
 
 def sport_category(sport: str) -> str:
     s = plain(sport)
     if NFL_SPORT_RE.search(s):
         return "nfl"
+    if NHL_SPORT_RE.search(s):
+        return "nhl"
     if RACING_SPORT_RE.search(s):
         return "racing"
+    if FIGHTING_SPORT_RE.search(s):
+        return "fighting"
     if s in FOOTBALL_SPORTS:
         return "football"
     if "volley" in s or "bong chuyen" in s or s == "bongchuyen":
         return "volleyball"
     if "table tennis" in s or "bong ban" in s or s == "bongban" or "ping pong" in s:
         return "table_tennis"
+    if "badminton" in s or "cau long" in s or s == "caulong":
+        return "badminton"
     if "tennis" in s or s in {"quan vot", "quanvot"}:
         return "tennis"
     if "basketball" in s or "bong ro" in s or s in {"bongro", "nba", "wnba"}:
@@ -160,8 +196,12 @@ def sport_icon(sport: str) -> str:
     cat = sport_category(sport)
     if cat == "nfl":
         return "🏈"
+    if cat == "nhl":
+        return "🏒"
     if cat == "racing":
         return "🏎️"
+    if cat == "fighting":
+        return "🥊"
     if cat == "football":
         return "⚽"
     if cat == "volleyball":
@@ -195,10 +235,10 @@ def sport_icon(sport: str) -> str:
 def _is_epl(k: str, women: bool) -> bool:
     if re.fullmatch(
         r"(?:(?:english|england|eng) )?(?:barclays )?premier league|(?:english|england|eng) (?:pr|epl)|epl|"
-        r"(?:giai )?ngoai hang anh|vdqg anh|fa wsl|wsl|"
+        r"(?:(?:english|england|eng) )?(?:giai )?(?:bong da )?(?:ngoai hang anh|vdqg anh|vo dich quoc gia anh|hang nhat anh)|fa wsl|wsl|"
         r"(?:(?:english|england|eng) )?(?:(?:emirates |adobe |the )?fa cup|(?:carabao |efl |league )cup)"
         r"(?: (?:round \d+|quarter ?finals?|semi ?finals?|final|replay|qualif\w*))?|"
-        r"cup fa(?: anh)?|cup quoc gia anh|cup lien doan(?: anh)?",
+        r"(?:(?:english|england|eng) )?(?:giai )?(?:bong da )?(?:cup fa(?: anh)?|cup quoc gia anh|cup lien doan(?: anh)?)",
         k,
     ):
         return True
@@ -207,13 +247,25 @@ def _is_epl(k: str, women: bool) -> bool:
 
 def _is_serie_a(k: str, women: bool) -> bool:
     return bool(re.fullmatch(
-        r"(?:(?:italian|italy|ita) )?seri[ea] a(?: tim| enilive)?|(?:giai )?vdqg (?:y|italia|italy)", k
+        r"(?:(?:italian|italy|ita) )?(?:giai )?(?:bong da )?(?:(?:italian|italy|ita) )?seri[ea] [ab](?: (?:tim|enilive|kt|y|italia|italy))?|"
+        r"(?:(?:italian|italy|ita) )?(?:giai )?(?:bong da )?(?:vdqg|vo dich quoc gia|hang nhat|hang 2) (?:y|italia|italy)", k
+    ))
+
+
+def _is_australia(k: str, women: bool) -> bool:
+    if EXCLUDE_RE.search(k):
+        return False
+    return bool(re.search(
+        r"\b(?:(?:australia|australian|aussie|aus|uc) )?a ?league(?: (?:men|women|nam|nu|w|youth))?\b|"
+        r"\b(?:vdqg|vo dich quoc gia|hang nhat) uc\b",
+        k,
     ))
 
 
 def _is_la_liga(k: str, women: bool) -> bool:
     if re.fullmatch(
-        r"(?:(?:spanish|spain) )?(?:la liga|laliga)(?: ea sports)?|vdqg tay ban nha|"
+        r"(?:(?:spanish|spain) )?(?:giai )?(?:bong da )?(?:(?:spanish|spain) )?(?:la liga|laliga)(?: ea sports)?|"
+        r"(?:(?:spanish|spain) )?(?:giai )?(?:bong da )?(?:vdqg|vo dich quoc gia) tay ban nha|"
         r"(?:spanish |spain )?primera division",
         k,
     ):
@@ -223,9 +275,9 @@ def _is_la_liga(k: str, women: bool) -> bool:
 
 def _is_germany(k: str, women: bool) -> bool:
     return bool(re.fullmatch(
-        r"(?:(?:german|germany|duc) )?(?:bundesliga(?: [123])?|[12] bundesliga)|"
+        r"(?:(?:german|germany|duc) )?(?:giai )?(?:bong da )?(?:(?:german|germany|duc) )?(?:bundesliga(?: [123])?|[12] bundesliga)|"
         r"(?:german |germany )?3 liga|(?:german |germany )?dfb pokal|german cup|"
-        r"(?:vdqg|hang nhat|hang 2|hang 3|cup quoc gia) duc",
+        r"(?:(?:german|germany|duc) )?(?:giai )?(?:bong da )?(?:vdqg|vo dich quoc gia|hang nhat|hang 2|hang 3|cup quoc gia) duc",
         k,
     ))
 
@@ -263,7 +315,7 @@ def _is_vleague(k: str, women: bool) -> bool:
     if re.search(r"\bv ?league\b|\bvdqg viet ?nam\b|\bhang nhat viet ?nam\b", k):
         return True
     if re.search(r"\b(vietnam|viet nam)\b", k) and not re.search(r"\bcup\b", k):
-        return bool(re.search(r"\b(national|first class|champion|league|vdqg|hang nhat)\b", k))
+        return bool(re.search(r"\b(national|first class|champion|league|vdqg|vo dich quoc gia|hang nhat)\b", k))
     return False
 
 
@@ -292,10 +344,10 @@ def _is_saudi(k: str, women: bool) -> bool:
 
 
 FOOTBALL_RULES = [
-    ("Ngoại Hạng Anh", _is_epl),
-    ("Ngoại Hạng Anh", _is_championship),
-    ("Serie A", _is_serie_a),
-    ("La Liga", _is_la_liga),
+    (GROUP_ENGLAND, _is_epl),
+    (GROUP_ENGLAND, _is_championship),
+    (GROUP_ITALY, _is_serie_a),
+    (GROUP_SPAIN, _is_la_liga),
     ("Đức", _is_germany),
     ("Champions League", _is_champions_league),
     ("Europa League", _is_europa_league),
@@ -303,6 +355,7 @@ FOOTBALL_RULES = [
     ("V-League", _is_vleague),
     ("J League (Nhật)", _is_jleague),
     ("Saudi Pro League", _is_saudi),
+    (GROUP_AUSTRALIA, _is_australia),
 ]
 
 
@@ -327,14 +380,20 @@ def normalize_league_name(sport: str, raw_league: str) -> str:
     lg = plain(raw_league)
     if cat == "nfl" or (lg and NFL_LEAGUE_RE.search(lg)):
         return GROUP_NFL
+    if lg and NHL_LEAGUE_RE.search(lg):
+        return GROUP_NHL
     if cat == "racing" or (lg and RACING_LEAGUE_RE.search(lg)):
         return GROUP_RACING
+    if cat == "fighting" or (lg and FIGHTING_LEAGUE_RE.search(lg)):
+        return GROUP_FIGHTING
     if cat == "football":
         return classify_football(raw_league)
     if cat == "volleyball":
         return "🏐 Bóng Chuyền"
     if cat == "table_tennis":
         return "🏓 Bóng Bàn"
+    if cat == "badminton":
+        return "🏸 Cầu Lông"
     if cat == "tennis":
         return "🎾 Tennis"
     if cat == "basketball":
@@ -439,8 +498,7 @@ def http_get(
                     timeout=timeout,
                 )
                 resp.raise_for_status()
-                resp.encoding = resp.encoding or "utf-8"
-                return resp.text
+                return resp.content.decode("utf-8", "ignore")
             req = urllib.request.Request(url, headers=h)
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 return resp.read().decode("utf-8", "ignore")
@@ -629,6 +687,16 @@ def fetch_chuoichien(site_url: str, quality_mode: str, live_only: bool) -> list[
         home = teams.get("home") or {}
         away = teams.get("away") or {}
         league = m.get("league") or {}
+        lg_name = (league.get("name") or "").strip()
+        lg_country = (league.get("country") or "").strip()
+        if (
+            lg_country
+            and lg_country.lower() not in {"world", "international", "europe"}
+            and lg_country.lower() not in lg_name.lower()
+        ):
+            raw_lg_full = f"{lg_country} {lg_name}".strip()
+        else:
+            raw_lg_full = lg_name
         vn_time, ts = format_vn_time_iso(m.get("matchTime") or "")
 
         results.append(
@@ -637,8 +705,9 @@ def fetch_chuoichien(site_url: str, quality_mode: str, live_only: bool) -> list[
                 "id": str(m.get("externalId") or m.get("_id") or ""),
                 "sport": m.get("sport") or "football",
                 "league": normalize_league_name(
-                    m.get("sport") or "football", league.get("name") or ""
+                    m.get("sport") or "football", raw_lg_full
                 ),
+                "raw_league": raw_lg_full,
                 "home": (home.get("name") or "Home").strip(),
                 "away": (away.get("name") or "Away").strip(),
                 "home_logo": (home.get("logo") or "").strip(),
@@ -743,6 +812,7 @@ def fetch_giovang(site_url: str, quality_mode: str, live_only: bool) -> list[dic
             "id": str(mid),
             "sport": sport,
             "league": normalize_league_name(sport, league.get("title") or ""),
+            "raw_league": (league.get("title") or "").strip(),
             "home": (home.get("name") or "Home").strip(),
             "away": (away.get("name") or "Away").strip(),
             "home_logo": (home.get("logo") or "").strip(),
@@ -872,20 +942,27 @@ def fetch_xoilac(
     html = http_get(site_url, timeout=15, proxy_url=proxy_url)
     grid_pos = html.find('id="grid-matches"')
     if grid_pos == -1:
+        grid_pos = html.find('class="grid-matches"')
+    if grid_pos == -1:
         return []
     grid_html = html[grid_pos:]
 
-    # Tách từng thẻ trận đấu theo <div class="main-grid-match ...
-    blocks = re.split(r'(?=<div\s+class="main-grid-match\b)', grid_html)
+    # Hỗ trợ cả layout mới (grid-matches__item) lẫn layout cũ (main-grid-match)
+    if 'class="grid-matches__item' in grid_html:
+        blocks = re.split(r'(?=<div\s+class="grid-matches__item\b)', grid_html)
+        card_marker = 'class="grid-matches__item'
+    else:
+        blocks = re.split(r'(?=<div\s+class="main-grid-match\b)', grid_html)
+        card_marker = 'class="main-grid-match'
     candidates = []
 
     for blk in blocks:
-        if 'class="main-grid-match' not in blk:
+        if card_marker not in blk:
             continue
-        m_fid = re.search(r'data-fid="([^"]+)"', blk)
-        m_league = re.search(r'data-league="([^"]*)"', blk)
-        m_sport = re.search(r'data-sport="([^"]*)"', blk)
-        m_status = re.search(r'data-status="([^"]*)"', blk)
+        m_fid = re.search(r'data-fid=["\']?([^"\'\s>]+)', blk)
+        m_league = re.search(r'data-league=["\']([^"\']*)["\']', blk)
+        m_sport = re.search(r'data-sport=["\']?([^"\'\s>]+)', blk)
+        m_status = re.search(r'data-status=["\']?([^"\'\s>]+)', blk)
         m_href = re.search(r'href="(/truc-tiep/[^"]+)"', blk)
         if not m_href:
             continue
@@ -901,22 +978,47 @@ def fetch_xoilac(
         if live_only and not is_live:
             continue
 
-        team_names = re.findall(r'<div class="team-name-group">\s*<p>(.*?)</p>', blk, re.S)
-        home_name = re.sub(r"<[^>]+>", "", team_names[0]).strip() if len(team_names) >= 1 else "Home"
-        away_name = re.sub(r"<[^>]+>", "", team_names[1]).strip() if len(team_names) >= 2 else "Away"
+        league_name = m_league.group(1).strip() if m_league else ""
+        if not league_name:
+            m_lg_span = re.search(
+                r'class="grid-match__league"[^>]*>.*?<span[^>]*>(.*?)</span>', blk, re.S
+            )
+            if m_lg_span:
+                league_name = re.sub(r"<[^>]+>", "", m_lg_span.group(1)).strip()
 
-        m_home_logo = re.search(r"src='([^']+)'\s+[^>]*class='lazy team-logo-0'", blk)
-        m_away_logo = re.search(r"src='([^']+)'\s+[^>]*class='lazy team-logo-1'", blk)
+        m_home_name = re.search(r'class="[^"]*grid-match__team--home-name[^"]*"[^>]*>(.*?)</div>', blk, re.S)
+        m_away_name = re.search(r'class="[^"]*grid-match__team--away-name[^"]*"[^>]*>(.*?)</div>', blk, re.S)
+        if m_home_name and m_away_name:
+            home_name = re.sub(r"<[^>]+>", "", m_home_name.group(1)).strip() or "Home"
+            away_name = re.sub(r"<[^>]+>", "", m_away_name.group(1)).strip() or "Away"
+        else:
+            team_names = re.findall(r'<div class="team-name-group">\s*<p>(.*?)</p>', blk, re.S)
+            home_name = re.sub(r"<[^>]+>", "", team_names[0]).strip() if len(team_names) >= 1 else "Home"
+            away_name = re.sub(r"<[^>]+>", "", team_names[1]).strip() if len(team_names) >= 2 else "Away"
+
+        # Ưu tiên lấy logo trong vùng grid-match__body để không dính logo giải/H2H
+        body_pos = blk.find('class="grid-match__body"')
+        footer_pos = blk.find('class="grid-match-item__footer', body_pos if body_pos != -1 else 0)
+        body_html = blk[body_pos:footer_pos] if (body_pos != -1 and footer_pos != -1) else (blk[body_pos:] if body_pos != -1 else blk)
+
+        m_home_logo = re.search(r"team-logo-group-home-logo[^>]*>.*?src=['\"]([^'\"]+)['\"]", body_html, re.S)
+        m_away_logo = re.search(r"team-logo-group-away-logo[^>]*>.*?src=['\"]([^'\"]+)['\"]", body_html, re.S)
         if not m_home_logo:
-            m_home_logo = re.search(r"class='lazy team-logo-0'[^>]*\s+src='([^']+)'", blk)
+            m_home_logo = re.search(r"src=['\"]([^'\"]+)['\"]\s+[^>]*class=['\"]lazy team-logo-0['\"]", body_html)
         if not m_away_logo:
-            m_away_logo = re.search(r"class='lazy team-logo-1'[^>]*\s+src='([^']+)'", blk)
-        imgts_logos = re.findall(r"src='(https?://imgts\.[^']+)'", blk)
+            m_away_logo = re.search(r"src=['\"]([^'\"]+)['\"]\s+[^>]*class=['\"]lazy team-logo-1['\"]", body_html)
+        if not m_home_logo:
+            m_home_logo = re.search(r"class=['\"]lazy team-logo-0['\"][^>]*\s+src=['\"]([^'\"]+)['\"]", body_html)
+        if not m_away_logo:
+            m_away_logo = re.search(r"class=['\"]lazy team-logo-1['\"][^>]*\s+src=['\"]([^'\"]+)['\"]", body_html)
+        imgts_logos = re.findall(r"src=['\"](https?://imgts\.[^'\"]+)['\"]", body_html)
         home_logo = m_home_logo.group(1).strip() if m_home_logo else (imgts_logos[0].strip() if len(imgts_logos) >= 1 else "")
         away_logo = m_away_logo.group(1).strip() if m_away_logo else (imgts_logos[1].strip() if len(imgts_logos) >= 2 else "")
         logo = home_logo or away_logo
 
         m_date = re.search(r'class="grid-match__date[^"]*">\s*<span>(.*?)</span>', blk, re.S)
+        if not m_date:
+            m_date = re.search(r'class="grid-match__date[^"]*">\s*([^<]+)', blk, re.S)
         time_raw = m_date.group(1).strip() if m_date else ""
         time_str = time_raw.replace(" - ", " ")
 
@@ -924,7 +1026,7 @@ def fetch_xoilac(
             {
                 "fid": m_fid.group(1) if m_fid else "",
                 "sport": m_sport.group(1) if m_sport else "football",
-                "league": m_league.group(1) if m_league else "",
+                "league": league_name,
                 "home": home_name,
                 "away": away_name,
                 "home_logo": home_logo,
@@ -996,6 +1098,7 @@ def fetch_xoilac(
                 "id": r["fid"],
                 "sport": r["sport"],
                 "league": normalize_league_name(r["sport"], r["league"]),
+                "raw_league": (r.get("league") or "").strip(),
                 "home": r["home"],
                 "away": r["away"],
                 "home_logo": r.get("home_logo", ""),
@@ -1234,6 +1337,7 @@ def fetch_antlive(
                 "id": hid,
                 "sport": sport,
                 "league": normalize_league_name(sport, raw_league),
+                "raw_league": (raw_league or "").strip(),
                 "home": home_name,
                 "away": away_name,
                 "home_logo": home_logo,
@@ -1304,6 +1408,7 @@ def fetch_antlive(
                     "id": hid,
                     "sport": sport,
                     "league": normalize_league_name(sport, raw_league),
+                    "raw_league": (raw_league or "").strip(),
                     "home": home_name,
                     "away": away_name,
                     "home_logo": home_logo,
@@ -1401,6 +1506,7 @@ def fetch_hoiquan(site_url: str, quality_mode: str, live_only: bool) -> list[dic
                 "id": uid,
                 "sport": sport,
                 "league": normalize_league_name(sport, raw_league),
+                "raw_league": (raw_league or "").strip(),
                 "home": home_name,
                 "away": away_name,
                 "logo": logo,
@@ -1449,6 +1555,368 @@ def is_match_live(m: dict) -> bool:
     if not ts:
         return False
     return 0 <= datetime.now(timezone.utc).timestamp() - ts <= _match_max_duration(m)
+
+
+# ---------------------------------------------------------------------------
+# Nguồn 6: BTV (bonghub.vip — dữ liệu Next.js RSC nhúng sẵn .m3u8 & logo)
+# ---------------------------------------------------------------------------
+BTV_SPORT_MAP = {
+    1: "football",
+    2: "basketball",
+    3: "tennis",
+    4: "volleyball",
+}
+
+
+def _extract_btv_rsc_matches(html: str) -> list[dict]:
+    """Giải mã các mảng self.__next_f.push(...) để lấy object trận đấu có videos."""
+    chunks = re.findall(r'self\.__next_f\.push\(\[1,"((?:\\.|[^"\\])*)"\]\)', html)
+    decoded: list[str] = []
+    for c in chunks:
+        try:
+            decoded.append(json.loads(f'"{c}"'))
+        except Exception:
+            pass
+    joined = "".join(decoded)
+    items: list[dict] = []
+    for m in re.finditer(r'\{[^{}]*"homeTeamName"[^{}]*"videos":\[[^\]]*\][^{}]*\}', joined):
+        try:
+            obj = json.loads(m.group(0))
+            if isinstance(obj, dict):
+                items.append(obj)
+        except Exception:
+            pass
+    return items
+
+
+def fetch_btv(
+    site_url: str, quality_mode: str, live_only: bool
+) -> list[dict]:
+    base = site_url.rstrip("/")
+    seen: dict[str, dict] = {}
+    headers = {
+        "Referer": f"{base}/",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "vi-VN,vi;q=0.9,en-US;q=0.8,en;q=0.7",
+    }
+    for i, path in enumerate(("/onlive", "/match", "/")):
+        if i > 0:
+            time.sleep(0.5)
+        url = f"{base}{path}"
+        try:
+            html = http_get(url, headers=headers, timeout=20)
+        except Exception as exc:
+            print(f"  -> [BTV] Loi tai {path}: {str(exc)[:80]}")
+            continue
+        for obj in _extract_btv_rsc_matches(html):
+            oid = str(obj.get("id") or "").strip()
+            if not oid:
+                continue
+            prev = seen.get(oid)
+            if not prev or (not prev.get("videos") and obj.get("videos")):
+                seen[oid] = obj
+
+    results: list[dict] = []
+    for obj in seen.values():
+        try:
+            st = int(obj.get("matchStatus") or 0)
+        except Exception:
+            st = 0
+        # 8..13 là đã kết thúc / hoãn / hủy
+        if st in {8, 9, 10, 11, 12, 13}:
+            continue
+        is_live = st in {2, 3, 4, 5, 6, 7}
+        if live_only and not is_live:
+            continue
+
+        videos = obj.get("videos") or []
+        raw_streams: list[tuple[str, str, str]] = []
+        seen_urls: set[str] = set()
+        for idx, v in enumerate(videos):
+            if not isinstance(v, dict):
+                continue
+            u = (v.get("url") or "").strip()
+            if not u.startswith("http") or u in seen_urls:
+                continue
+            if ".m3u8" not in u.lower() and ".flv" not in u.lower():
+                continue
+            seen_urls.add(u)
+            key = (v.get("key") or "").strip()
+            if not key or key.lower() == "default":
+                lbl = "HD" if ".m3u8" in u.lower() else f"SV{idx + 1}"
+            else:
+                lbl = key
+            raw_streams.append(("BTV", lbl, u))
+
+        picked = select_streams(raw_streams, quality_mode)
+        if not picked:
+            continue
+
+        try:
+            ts = int(obj.get("matchTimeUnix") or 0)
+        except Exception:
+            ts = 0
+        time_str = format_vn_time_ts(ts) if ts > 0 else ""
+
+        try:
+            mtype = int(obj.get("matchType") or 1)
+        except Exception:
+            mtype = 1
+        sport = BTV_SPORT_MAP.get(mtype, "football")
+
+        home_name = (obj.get("homeTeamName") or "Home").strip()
+        away_name = (obj.get("awayTeamName") or "Away").strip()
+        home_logo = (obj.get("homeTeamLogo") or "").strip()
+        away_logo = (obj.get("awayTeamLogo") or "").strip()
+        league_raw = (obj.get("matchName") or obj.get("matchShortName") or "").strip()
+        logo = home_logo or away_logo or (obj.get("leagueLogo") or "").strip()
+
+        results.append(
+            {
+                "source": "BTV",
+                "id": str(obj.get("id") or ""),
+                "sport": sport,
+                "league": normalize_league_name(sport, league_raw),
+                "raw_league": league_raw,
+                "home": home_name,
+                "away": away_name,
+                "home_logo": home_logo,
+                "away_logo": away_logo,
+                "logo": logo,
+                "live": is_live,
+                "time_str": time_str,
+                "ts": ts,
+                "referer": f"{base}/",
+                "streams": picked,
+            }
+        )
+    return results
+
+
+# ---------------------------------------------------------------------------
+# Nguồn 7: TFIX (tflix.su — JSON API /api/public + kpores.ru HLS 1080p)
+# ---------------------------------------------------------------------------
+def _map_tfix_sport(raw_sport: str) -> str:
+    s = (raw_sport or "").strip().lower()
+    if s in ("football", "soccer"):
+        return "football"
+    if s in ("nba", "basketball", "wnba"):
+        return "basketball"
+    if s in ("nfl", "american football"):
+        return "nfl"
+    return s or "other"
+
+
+def fetch_tfix(
+    site_url: str, quality_mode: str, live_only: bool
+) -> list[dict]:
+    base = site_url.rstrip("/")
+    headers = {"Referer": f"{base}/", "Accept": "application/json"}
+    data = http_get_json(f"{base}/api/public?scope=home", headers=headers, timeout=20)
+    events = data.get("events") or []
+    now = time.time()
+
+    candidates: list[tuple[dict, int, str, bool]] = []
+    for ev in events:
+        if not isinstance(ev, dict):
+            continue
+        if not ev.get("channels") or not ev.get("watch_url"):
+            continue
+        if (ev.get("status") or "").lower() in ("finished", "ended", "cancelled", "postponed"):
+            continue
+        vn_time, ts = format_vn_time_iso(ev.get("starts_at") or "")
+        if not ts:
+            continue
+        # Chỉ lấy trận đang diễn ra (-3h) hoặc sắp đá trong 48h tới
+        ev_live = (ev.get("status") or "").lower() == "live"
+        if not ev_live and (ts < now - 3 * 3600 or ts > now + 48 * 3600):
+            continue
+        is_live = ev_live or ts <= now
+        if live_only and not is_live:
+            continue
+        candidates.append((ev, ts, vn_time, is_live))
+
+    if not candidates:
+        return []
+
+    def _fetch_watch_channels(item: tuple[dict, int, str, bool]) -> tuple[dict, int, str, bool, list[dict]]:
+        ev, ts, vn_time, is_live = item
+        watch_url = f"{base}{ev['watch_url']}"
+        try:
+            html = http_get(watch_url, headers={"Referer": f"{base}/"}, timeout=15)
+            m = re.search(r'id="public-bootstrap"[^>]*>(.*?)</script>', html, re.S)
+            if not m:
+                return ev, ts, vn_time, is_live, []
+            boot = json.loads(m.group(1))
+            evs = boot.get("events") or []
+            chs = (evs[0].get("channels") or []) if evs else []
+            return ev, ts, vn_time, is_live, chs
+        except Exception:
+            return ev, ts, vn_time, is_live, []
+
+    watch_rows: list[tuple[dict, int, str, bool, list[dict]]] = []
+    with ThreadPoolExecutor(max_workers=10) as pool:
+        for row in pool.map(_fetch_watch_channels, candidates):
+            if row[4]:
+                watch_rows.append(row)
+
+    # Giải mã các kênh AQ ClearKey (/player/...) duy nhất để lấy DASH .mpd + ClearKey
+    unique_players: set[str] = set()
+    for _, _, _, _, chs in watch_rows:
+        for c in chs:
+            eu = (c.get("embed_url") or "").strip()
+            if eu.startswith("/player/"):
+                unique_players.add(eu)
+
+    def _resolve_aq(eu: str) -> tuple[str, str, str]:
+        player_url = f"{base}{eu}"
+        try:
+            html = http_get(player_url, headers={"Referer": f"{base}/"}, timeout=15)
+            m_auth = re.search(r'PLAYBACK_AUTHORIZATION="([^"]+)"', html)
+            m_api = re.search(r'CHANNEL_API="([^"]+)"', html)
+            if not m_auth or not m_api:
+                return eu, "", ""
+            data = http_get_json(
+                f"{base}{m_api.group(1)}",
+                headers={
+                    "Referer": player_url,
+                    "X-TFLIX-Playback": m_auth.group(1),
+                    "Accept": "application/json",
+                },
+                timeout=15,
+            )
+            src = (data.get("url") or "").strip()
+            ck = (data.get("clearKey") or "").strip()
+            if src.startswith("http"):
+                return eu, src, ck
+        except Exception:
+            pass
+        return eu, "", ""
+
+    aq_map: dict[str, tuple[str, str]] = {}
+    if unique_players:
+        with ThreadPoolExecutor(max_workers=8) as pool:
+            for eu, src, ck in pool.map(_resolve_aq, sorted(unique_players)):
+                if src:
+                    aq_map[eu] = (src, ck)
+
+    def _q_rank(label: str, is_aq: bool) -> int:
+        u = label.upper()
+        if is_aq and ("1080" in u or "UHD" in u or "4K" in u or "FHD" in u):
+            return 0
+        if is_aq and "720" in u:
+            return 1
+        if is_aq:
+            return 2
+        if "1080" in u or "UHD" in u or "4K" in u or "FHD" in u:
+            return 3
+        return 4
+
+    def _abs_logo(raw: str) -> str:
+        u = (raw or "").strip()
+        if not u:
+            return ""
+        if u.startswith("http"):
+            return u
+        return f"{base}{u if u.startswith('/') else '/' + u}"
+
+    results: list[dict] = []
+    for ev, ts, vn_time, is_live, chs in watch_rows:
+        candidates_streams: list[tuple[int, str, str, str]] = []
+        drm_keys: dict[str, str] = {}
+        seen_urls: set[str] = set()
+        ref = f"{base}/"
+        for c in chs:
+            eu = (c.get("embed_url") or "").strip()
+            ch_name = (c.get("name") or "TFIX").strip()
+            q = (c.get("quality") or "HD").strip().upper()
+            lbl = q if q else "HD"
+
+            if eu.startswith("/player/") and eu in aq_map:
+                src, ck = aq_map[eu]
+                if src in seen_urls:
+                    continue
+                seen_urls.add(src)
+                if ck:
+                    drm_keys[src] = ck
+                candidates_streams.append((_q_rank(lbl, True), ch_name, lbl, src))
+            elif eu.startswith("http") and "/embed/" in eu:
+                if eu in seen_urls:
+                    continue
+                seen_urls.add(eu)
+                parts = urllib.parse.urlsplit(eu)
+                if parts.scheme and parts.netloc:
+                    ref = f"{parts.scheme}://{parts.netloc}/"
+                # Lưu link kpores.ru/embed/... ổn định (tránh token khóa IP VPS -> 403 trên máy xem)
+                candidates_streams.append((_q_rank(lbl, False), ch_name, lbl, eu))
+
+        # Ưu tiên chất lượng cao nhất lên đầu (AQ ClearKey 1080p -> 720p -> HD -> HLS)
+        candidates_streams.sort(key=lambda x: x[0])
+        raw_streams: list[tuple[str, str, str]] = [(n, l, u) for _, n, l, u in candidates_streams]
+        picked = select_streams(raw_streams, quality_mode)
+        if not picked:
+            continue
+
+        sport = _map_tfix_sport(ev.get("sport") or "")
+        raw_lg = (ev.get("competition") or ev.get("sport") or "").strip()
+        home_logo = _abs_logo(ev.get("home_logo") or "")
+        away_logo = _abs_logo(ev.get("away_logo") or "")
+        logo = home_logo or away_logo or _abs_logo(ev.get("competition_logo") or "")
+
+        results.append(
+            {
+                "source": "TFIX",
+                "id": str(ev.get("id") or ""),
+                "sport": sport,
+                "league": normalize_league_name(sport, raw_lg),
+                "raw_league": raw_lg,
+                "home": (ev.get("home_name") or "Home").strip(),
+                "away": (ev.get("away_name") or "Away").strip(),
+                "home_logo": home_logo,
+                "away_logo": away_logo,
+                "logo": logo,
+                "live": is_live,
+                "time_str": vn_time,
+                "ts": ts,
+                "referer": ref,
+                "streams": picked,
+                "drm_keys": drm_keys,
+            }
+        )
+    return results
+
+
+def load_pc_extra_matches(extra_file: Path, live_only: bool, max_age_hours: float = 4.0) -> list[dict]:
+    """Đọc các trận BTV + Antlive do PC đồng bộ lên qua pc_extra.json."""
+    if not extra_file.exists():
+        return []
+    try:
+        data = json.loads(extra_file.read_text(encoding="utf-8"))
+    except Exception as exc:
+        print(f"  -> [pc_extra] Loi doc file: {exc}")
+        return []
+    if not isinstance(data, dict):
+        return []
+    updated_at = float(data.get("updated_at") or 0)
+    age_h = (time.time() - updated_at) / 3600.0 if updated_at > 0 else 999.0
+    if age_h > max_age_hours:
+        print(f"Dang bo qua pc_extra.json (da cu {age_h:.1f} gio > {max_age_hours:.0f} gio)")
+        return []
+    raw_items = data.get("matches") or []
+    kept: list[dict] = []
+    for m in raw_items:
+        if not isinstance(m, dict) or not m.get("streams"):
+            continue
+        if is_match_finished(m):
+            continue
+        if live_only and not is_match_live(m):
+            continue
+        raw_lg = (m.get("raw_league") or "").strip()
+        if raw_lg:
+            m["league"] = normalize_league_name(m.get("sport") or "football", raw_lg)
+        kept.append(m)
+    print(f"Dang gop pc_extra.json ({age_h * 60:.0f} phut truoc): +{len(kept)} tran (BTV/Antlive)")
+    return kept
 
 
 def _download_image_bytes(url: str, referer: str = "", timeout: int = 8) -> bytes | None:
@@ -1564,8 +2032,145 @@ def generate_dual_logos(all_matches: list[dict]) -> None:
     print(f"Logo 2 doi: tao moi {built} | tai su dung {len(valid_hashes) - built} | don {removed} anh cu")
 
 
+_TEAM_NOISE_RE = re.compile(
+    r"\b(?:fc|cf|sc|clb|cau lac bo|bong da|phu nu|nu|women|woman|womens|ladies|w|"
+    r"united|utd|city|town|athletic|sporting|club|afc|ac|as|cd|sd|fk|sv|bk|"
+    r"mien trung|mien nam|mien bac)\b"
+)
+
+
+_TEAM_WOMEN_RE = re.compile(
+    r"(?:^\s*(?:phụ nữ|phu nu|nữ|nu|women'?s?|woman|ladies)\s+|\s+(?:phụ nữ|phu nu|nữ|nu|women'?s?|woman|ladies|w)\s*$|\(\s*(?:w|women|nữ|nu)\s*\))",
+    re.I,
+)
+
+
+def _normalize_women_label(name: str) -> str:
+    """Chuẩn hóa hậu tố/tiền tố đội nữ (W / Women / Phụ nữ / Nữ) về '... Nữ' thống nhất."""
+    s = (name or "").strip()
+    if not s:
+        return s
+    if not _TEAM_WOMEN_RE.search(s):
+        return s
+    cleaned = _TEAM_WOMEN_RE.sub(" ", s)
+    cleaned = re.sub(r"\s+", " ", cleaned).strip(" -·,/")
+    return f"{cleaned} Nữ" if cleaned else s
+
+
+def _team_tokens(name: str) -> set[str]:
+    t = plain(name or "")
+    t = re.sub(r"\s+", " ", _TEAM_NOISE_RE.sub(" ", t)).strip()
+    return {w for w in t.split() if len(w) >= 4}
+
+
+def _team_compact(name: str) -> str:
+    t = plain(name or "")
+    t = re.sub(r"\s+", " ", _TEAM_NOISE_RE.sub(" ", t)).strip()
+    return t.replace(" ", "")
+
+
+def _tokens_match(a: set[str], b: set[str], ca: str = "", cb: str = "") -> bool:
+    if ca and cb and len(ca) >= 6 and len(cb) >= 6:
+        if ca == cb or ca in cb or cb in ca:
+            return True
+    if not a or not b:
+        return False
+    for wa in a:
+        for wb in b:
+            if wa == wb:
+                return True
+            if len(wa) >= 5 and len(wb) >= 5 and (wa in wb or wb in wa):
+                return True
+    # Bắt trường hợp viết dính/tách như "greenwings" vs "green wings"
+    if ca and cb:
+        for wa in a:
+            if len(wa) >= 6 and wa in cb:
+                return True
+        for wb in b:
+            if len(wb) >= 6 and wb in ca:
+                return True
+    return False
+
+
+def _has_vn_diacritics(text: str) -> bool:
+    # Bỏ qua chữ "Nữ" chuẩn hóa để không coi đội tiếng Anh có hậu tố "Nữ" là bản dịch máy
+    cleaned = re.sub(r"\bNữ\b", "", text or "")
+    return bool(re.search(r"[^\x00-\x7f]", cleaned))
+
+
+def _canonical_score(m: dict) -> tuple[int, int, int]:
+    """Điểm ưu tiên tên đội/giải tiếng Anh chuẩn để gộp các bản dịch máy (vd BTV)."""
+    src_rank = {
+        "TFIX": 0,
+        "ChuoiChien": 1,
+        "XoiLac86": 2,
+        "Antlive": 3,
+        "GioVang": 4,
+        "HoiQuan": 5,
+        "BTV": 6,
+    }.get(m.get("source") or "", 5)
+    vn_penalty = 1 if (
+        _has_vn_diacritics(m.get("home") or "")
+        or _has_vn_diacritics(m.get("away") or "")
+        or _has_vn_diacritics(m.get("raw_league") or "")
+    ) else 0
+    return (vn_penalty, src_rank, len(m.get("home") or "") + len(m.get("away") or ""))
+
+
+def _canonicalize_match_names(all_matches: list[dict]) -> None:
+    """Chuẩn hóa tên đội & tên giải về tiếng Anh (giữ hậu tố 'Nữ' thống nhất cho tất cả các giải)."""
+    # Bước 1: Chuẩn hóa W / Women / Ladies / Phụ nữ / Nữ -> "Nữ" trên mọi trận
+    for m in all_matches:
+        if m.get("home"):
+            m["home"] = _normalize_women_label(m["home"])
+        if m.get("away"):
+            m["away"] = _normalize_women_label(m["away"])
+
+    # Bước 2: Gộp tên đội/giải cho trận trùng (cùng nhóm, lệch <= 15p), trừ V-League
+    active = [
+        m for m in all_matches
+        if not is_match_finished(m)
+        and (m.get("league") or "") != "V-League"
+        and (m.get("away") or "").strip()
+    ]
+    if len(active) < 2:
+        return
+
+    canon_pool = sorted(active, key=_canonical_score)
+    meta: list[tuple[dict, str, int, set[str], set[str], str, str]] = []
+    for m in canon_pool:
+        grp = m["league"] if m["league"] in GROUP_RANK else GROUP_FOOTBALL_OTHER
+        ts_val = m.get("ts") or parse_vn_time_to_ts(m.get("time_str") or "") or 0
+        ht = _team_tokens(m.get("home") or "")
+        at = _team_tokens(m.get("away") or "")
+        hc = _team_compact(m.get("home") or "")
+        ac = _team_compact(m.get("away") or "")
+        if ht and at:
+            meta.append((m, grp, ts_val, ht, at, hc, ac))
+
+    renamed = 0
+    for m, grp, ts_val, ht, at, hc, ac in meta:
+        for c, c_grp, c_ts, c_ht, c_at, c_hc, c_ac in meta:
+            if c is m or c_grp != grp:
+                continue
+            if _canonical_score(c) >= _canonical_score(m):
+                continue
+            if ts_val and c_ts and abs(ts_val - c_ts) > 900:
+                continue
+            if _tokens_match(ht, c_ht, hc, c_hc) and _tokens_match(at, c_at, ac, c_ac):
+                m["home"] = c["home"]
+                m["away"] = c["away"]
+                if c.get("raw_league"):
+                    m["raw_league"] = c["raw_league"]
+                renamed += 1
+                break
+    if renamed:
+        print(f"Chuan hoa ten tieng Anh (gop trung): {renamed} tran")
+
+
 def build_m3u(all_matches: list[dict]) -> tuple[str, int, int, int]:
-    entries: list[tuple[tuple[int, int, int], str]] = []
+    _canonicalize_match_names(all_matches)
+    entries: list[tuple[tuple[int, str, int, int], str]] = []
     seen: set[tuple[str, str]] = set()
     group_matches: dict[str, set] = {}
     all_ids: set[tuple[str, str]] = set()
@@ -1582,31 +2187,45 @@ def build_m3u(all_matches: list[dict]) -> tuple[str, int, int, int]:
         else:
             prefix = f"⏰ {icon} {m['time_str']}" if m.get("time_str") else f"📅 {icon} Sắp đá"
         match_title = f"{m['home']} vs {m['away']}" if m["away"] else m["home"]
+        raw_lg = sanitize_attr((m.get("raw_league") or "").strip())
+        # Hiển thị tên giải đấu trên góc trái thẻ cho mọi môn/nhóm (tránh lặp nếu trùng y hệt tên tab)
+        plain_grp = plain(main_group)
+        plain_lg = plain(raw_lg)
+        if raw_lg and plain_lg and plain_lg != plain_grp:
+            display_title = f"{raw_lg} | {match_title}"
+            sort_lg = raw_lg.lower()
+        else:
+            display_title = match_title
+            sort_lg = ""
 
         # Bóng rổ KHÔNG hiện ở tab Trực Tiếp (chỉ nằm trong tab Bóng Rổ)
         show_in_live = live and main_group != GROUP_BASKETBALL
         target_groups = [main_group] + ([GROUP_LIVE] if show_in_live else [])
+
         for grp in target_groups:
             for blv_name, label, stream_url in m["streams"]:
                 if (grp, stream_url) in seen:
                     continue
                 seen.add((grp, stream_url))
-                channel_name = f"{prefix} | {match_title} [{m['source']} - {blv_name} - {label}]"
-                block = "\n".join(
-                    [
-                        (
-                            f'#EXTINF:-1 tvg-id="{sanitize_attr(m["id"])}" '
-                            f'tvg-name="{sanitize_attr(match_title)}" '
-                            f'tvg-logo="{sanitize_attr(m["logo"])}" '
-                            f'group-title="{sanitize_attr(grp)}",'
-                            f"{channel_name}"
-                        ),
-                        f'#EXTVLCOPT:http-referrer={m["referer"]}',
-                        f"#EXTVLCOPT:http-user-agent={USER_AGENT}",
-                        stream_url,
-                    ]
-                )
-                entries.append(((GROUP_RANK[grp], 0 if live else 1, ts_val), block))
+                channel_name = f"{prefix} | {display_title} [{m['source']} - {blv_name} - {label}]"
+                drm_key = (m.get("drm_keys") or {}).get(stream_url, "")
+                block_lines = [
+                    (
+                        f'#EXTINF:-1 tvg-id="{sanitize_attr(m["id"])}" '
+                        f'tvg-name="{sanitize_attr(match_title)}" '
+                        f'tvg-logo="{sanitize_attr(m["logo"])}" '
+                        f'group-title="{sanitize_attr(grp)}",'
+                        f"{channel_name}"
+                    ),
+                ]
+                if drm_key:
+                    block_lines.append("#KODIPROP:inputstream.adaptive.license_type=clearkey")
+                    block_lines.append(f"#KODIPROP:inputstream.adaptive.license_key={drm_key}")
+                block_lines.append(f'#EXTVLCOPT:http-referrer={m["referer"]}')
+                block_lines.append(f"#EXTVLCOPT:http-user-agent={USER_AGENT}")
+                block_lines.append(stream_url)
+                block = "\n".join(block_lines)
+                entries.append(((GROUP_RANK[grp], 0 if live else 1, ts_val, sort_lg), block))
                 group_matches.setdefault(grp, set()).add((m["source"], str(m["id"])))
                 all_ids.add((m["source"], str(m["id"])))
 
@@ -1668,8 +2287,25 @@ def main() -> None:
     parser.add_argument("--xoilac", help="URL trang Xôi Lạc 86")
     parser.add_argument("--antlive", help="URL trang Antlive")
     parser.add_argument("--hoiquan", help="URL trang Hội Quán TV")
+    parser.add_argument("--btv", help="URL trang BTV (bonghub.vip)")
+    parser.add_argument("--tfix", help="URL trang TFIX (tflix.su)")
     parser.add_argument("--quality", choices=["fhd", "all"], help="Chế độ link: fhd hoặc all")
     parser.add_argument("--live-only", action="store_true", help="Chỉ lấy trận đang LIVE")
+    parser.add_argument(
+        "--only-extra",
+        action="store_true",
+        help="Chỉ quét BTV + Antlive (trên PC) và xuất ra pc_extra.json",
+    )
+    parser.add_argument(
+        "--skip-extra",
+        action="store_true",
+        help="Bỏ qua quét BTV + Antlive (trên VPS), chỉ quét 4 nguồn chính + gộp pc_extra.json",
+    )
+    parser.add_argument(
+        "--extra-file",
+        default=str(PC_EXTRA_FILE),
+        help="Đường dẫn file pc_extra.json để xuất/gộp",
+    )
     parser.add_argument(
         "-o", "--out", default=str(BASE_DIR / "thethao_tonghop.m3u"), help="File .m3u đầu ra"
     )
@@ -1686,6 +2322,8 @@ def main() -> None:
         xl_url = normalize_site_url(args.xoilac or "", cfg["xoilac_url"])
         al_url = normalize_site_url(args.antlive or "", cfg["antlive_url"])
         hq_url = normalize_site_url(args.hoiquan or "", cfg["hoiquan_url"])
+        btv_url = normalize_site_url(args.btv or "", cfg.get("btv_url") or cfg.get("bty_url") or DEFAULT_CONFIG["btv_url"])
+        tfix_url = normalize_site_url(args.tfix or "", cfg.get("tfix_url") or DEFAULT_CONFIG["tfix_url"])
         quality_mode = args.quality or cfg.get("quality") or "fhd"
         live_only = args.live_only
         out_path = Path(args.out)
@@ -1695,20 +2333,83 @@ def main() -> None:
     cfg["xoilac_url"] = xl_url
     cfg["antlive_url"] = al_url
     cfg["hoiquan_url"] = hq_url
+    cfg["btv_url"] = btv_url if "btv_url" in locals() else cfg.get("btv_url", cfg.get("bty_url", DEFAULT_CONFIG["btv_url"]))
+    cfg["tfix_url"] = tfix_url if "tfix_url" in locals() else cfg.get("tfix_url", DEFAULT_CONFIG["tfix_url"])
+    cfg.pop("bty_url", None)
     cfg["quality"] = quality_mode
     save_config(cfg)
 
     manual_proxy = (args.proxy or cfg.get("proxy") or "").strip()
     warp_enabled = bool(cfg.get("warp_auto", True)) and not args.no_warp
+    extra_path = Path(args.extra_file)
+    btv_final_url = cfg["btv_url"]
 
     all_matches: list[dict] = []
 
-    # Chuối Chiên, Giờ Vàng & Hội Quán chạy mạng trực tiếp cho nhanh
-    for label, fn, url in (
+    if args.only_extra:
+        # Chế độ PC: chỉ quét 2 nguồn khó (BTV trực tiếp + Antlive qua WARP nếu cần)
+        print(f"Dang quet BTV ({btv_final_url}) ...")
+        try:
+            items = None
+            last_exc = None
+            for attempt in range(1, 4):
+                try:
+                    items = fetch_btv(btv_final_url, quality_mode, live_only)
+                    break
+                except Exception as e:
+                    last_exc = e
+                    if attempt < 3:
+                        print(f"  -> Lan {attempt} loi ({str(e)[:60]}), thu lai...")
+                        time.sleep(2)
+            if items is None:
+                raise last_exc  # type: ignore[misc]
+            print(f"  -> Lay duoc {len(items)} tran co link")
+            all_matches.extend(items)
+        except Exception as exc:
+            print(f"  -> [Loi] Khong quet duoc BTV: {exc}")
+
+        with warp_proxy_session(warp_enabled, manual_proxy) as active_proxy:
+            print(f"Dang quet Antlive ({al_url}) ...")
+            try:
+                items = None
+                last_exc = None
+                for attempt in range(1, 4):
+                    try:
+                        items = fetch_antlive(al_url, quality_mode, live_only, proxy_url=active_proxy)
+                        break
+                    except Exception as e:
+                        last_exc = e
+                        if attempt < 3:
+                            print(f"  -> Lan {attempt} loi ({str(e)[:60]}), thu lai...")
+                            time.sleep(2)
+                if items is None:
+                    raise last_exc  # type: ignore[misc]
+                print(f"  -> Lay duoc {len(items)} tran co link")
+                all_matches.extend(items)
+            except Exception as exc:
+                print(f"  -> [Loi] Khong quet duoc Antlive: {exc}")
+
+        payload = {
+            "updated_at": int(time.time()),
+            "updated_vn": format_vn_time_ts(int(time.time())),
+            "matches": all_matches,
+        }
+        extra_path.parent.mkdir(parents=True, exist_ok=True)
+        extra_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+        print(f"\nDa xuat {len(all_matches)} tran (BTV + Antlive) tai: {extra_path}")
+        return
+
+    # Chuối Chiên, Giờ Vàng, Hội Quán, TFIX (+ BTV nếu không bật --skip-extra)
+    tfix_final_url = cfg["tfix_url"]
+    direct_sources: list[tuple[str, object, str]] = [
         ("ChuoiChienTV", fetch_chuoichien, cc_url),
         ("GioVangTV", fetch_giovang, gv_url),
         ("HoiQuanTV", fetch_hoiquan, hq_url),
-    ):
+        ("TFIX", fetch_tfix, tfix_final_url),
+    ]
+    if not args.skip_extra:
+        direct_sources.append(("BTV", fetch_btv, btv_final_url))
+    for label, fn, url in direct_sources:
         print(f"Dang quet {label} ({url}) ...")
         try:
             items = None
@@ -1729,12 +2430,12 @@ def main() -> None:
         except Exception as exc:
             print(f"  -> [Loi] Khong quet duoc {label}: {exc}")
 
-    # Xôi Lạc & Antlive đi qua WARP Proxy cục bộ (hoặc proxy cấu hình) để không làm chậm mạng nhà
+    # Xôi Lạc (+ Antlive nếu không bật --skip-extra)
+    proxy_sources: list[tuple[str, object, str]] = [("XoiLac86", fetch_xoilac, xl_url)]
+    if not args.skip_extra:
+        proxy_sources.append(("Antlive", fetch_antlive, al_url))
     with warp_proxy_session(warp_enabled, manual_proxy) as active_proxy:
-        for label, fn, url in (
-            ("XoiLac86", fetch_xoilac, xl_url),
-            ("Antlive", fetch_antlive, al_url),
-        ):
+        for label, fn, url in proxy_sources:
             print(f"Dang quet {label} ({url}) ...")
             try:
                 items = None
@@ -1755,6 +2456,10 @@ def main() -> None:
             except Exception as exc:
                 print(f"  -> [Loi] Khong quet duoc {label}: {exc}")
                 print("     (Neu bi reset/timeout: thu kiem tra WARP hoac doi domain trong config.json)")
+
+    # Tự động gộp thêm các trận BTV + Antlive do PC đồng bộ lên (nếu có)
+    if args.skip_extra:
+        all_matches.extend(load_pc_extra_matches(extra_path, live_only))
 
     generate_dual_logos(all_matches)
     m3u_content, league_count, match_count, channel_count = build_m3u(all_matches)

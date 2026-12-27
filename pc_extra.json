@@ -1,0 +1,1409 @@
+{
+  "updated_at": 1798387321,
+  "updated_vn": "23:02 27/12",
+  "matches": [
+    {
+      "source": "BTV",
+      "id": "y0or5jh82y10qwz",
+      "sport": "football",
+      "league": "Bóng Đá Khác",
+      "raw_league": "Giải bóng đá Liga 1 Indonesia",
+      "home": "Bhayangkara Solo",
+      "away": "CLB Persik Kediri",
+      "home_logo": "https://cdn.tv00vibe.org/thesports/football/team/837cf9a178940067578b7343018e003a.png",
+      "away_logo": "https://cdn.tv00vibe.org/thesports/football/team/c80d70c62b8f67dd121a1be0d574bfd5.png",
+      "logo": "https://cdn.tv00vibe.org/thesports/football/team/837cf9a178940067578b7343018e003a.png",
+      "live": true,
+      "time_str": "16:10 27/12",
+      "ts": 1798362600,
+      "referer": "https://bonghub.vip/",
+      "streams": [
+        [
+          "BTV",
+          "HD",
+          "http://live.cds78y11d.org/live/sd-6MxiKavnkP12yMY2SY.m3u8?txSecret=34c83fce5b177b322df217da674e2082&txTime=6B318BD4"
+        ]
+      ]
+    },
+    {
+      "source": "BTV",
+      "id": "2y8m4zhvg89lql0",
+      "sport": "football",
+      "league": "Bóng Đá Khác",
+      "raw_league": "Giải bóng đá nữ Myanmar",
+      "home": "Shan Utd Women",
+      "away": "Ayeyawady Women",
+      "home_logo": "https://cdn.tv00vibe.org/thesports/football/team/087b2b83856f1aad448c32c6a73c8f6f.png",
+      "away_logo": "https://cdn.tv00vibe.org/thesports/football/team/5ef303496cd549d88e0731523218f626.png",
+      "logo": "https://cdn.tv00vibe.org/thesports/football/team/087b2b83856f1aad448c32c6a73c8f6f.png",
+      "live": true,
+      "time_str": "15:30 27/12",
+      "ts": 1798360200,
+      "referer": "https://bonghub.vip/",
+      "streams": [
+        [
+          "BTV",
+          "HD",
+          "http://live.cds78y11d.org/live/sd-6Mxgb5Lev3DZif47kx.m3u8?txSecret=e5c76c1223c736134e8a84d456182120&txTime=6B318BD4"
+        ]
+      ]
+    },
+    {
+      "source": "BTV",
+      "id": "y0or5jh8pl8vqwz",
+      "sport": "football",
+      "league": "Bóng Đá Úc",
+      "raw_league": "Giải vô địch quốc gia Úc",
+      "home": "CLB Adelaide United",
+      "away": "CLB Central Coast",
+      "home_logo": "https://cdn.tv00vibe.org/thesports/football/team/a27d297d3cfaa7a71ce91a3fa0d40dbf.png",
+      "away_logo": "https://cdn.tv00vibe.org/thesports/football/team/4295d4c9acc95550f5a4360f0ba0d93f.png",
+      "logo": "https://cdn.tv00vibe.org/thesports/football/team/a27d297d3cfaa7a71ce91a3fa0d40dbf.png",
+      "live": true,
+      "time_str": "16:00 27/12",
+      "ts": 1798362000,
+      "referer": "https://bonghub.vip/",
+      "streams": [
+        [
+          "BTV",
+          "HD",
+          "http://live.cds78y11d.org/live/sd-6MwarNNGwqCrGD8Whi.m3u8?txSecret=59b9311211506ee26196715f9423caa8&txTime=6B318BD4"
+        ]
+      ]
+    },
+    {
+      "source": "BTV",
+      "id": "dn1m1ghly303moe",
+      "sport": "football",
+      "league": "Bóng Đá Khác",
+      "raw_league": "Giải Bóng đá Vô địch Quốc gia Bồ Đào Nha",
+      "home": "Santa Clara",
+      "away": "Estrela",
+      "home_logo": "https://cdn.tv00vibe.org/thesports/football/team/0c5162e7f8371cb6972ca6413bf228e8.png",
+      "away_logo": "https://cdn.tv00vibe.org/thesports/football/team/606eca9e363f1c1e62542f8b23fdc71a.png",
+      "logo": "https://cdn.tv00vibe.org/thesports/football/team/0c5162e7f8371cb6972ca6413bf228e8.png",
+      "live": true,
+      "time_str": "22:30 27/12",
+      "ts": 1798385400,
+      "referer": "https://bonghub.vip/",
+      "streams": [
+        [
+          "BTV",
+          "HD",
+          "http://live.cds78y11d.org/live/sd-6MweLB35Y36Q2vJjj2.m3u8?txSecret=de387654713976bd72787dee3a487a43&txTime=6B31DF11"
+        ]
+      ]
+    },
+    {
+      "source": "BTV",
+      "id": "dn1m1ghlwyz7moe",
+      "sport": "football",
+      "league": "Bóng Đá Khác",
+      "raw_league": "Giải Ngoại hạng Ai Cập",
+      "home": "Enppi",
+      "away": "NBE SC",
+      "home_logo": "https://cdn.tv00vibe.org/thesports/football/team/1bd9415259f9b04af4c6164660af9a48.png",
+      "away_logo": "https://cdn.tv00vibe.org/thesports/football/team/31f3149a6e207008059cd6bb40a4a423.png",
+      "logo": "https://cdn.tv00vibe.org/thesports/football/team/1bd9415259f9b04af4c6164660af9a48.png",
+      "live": true,
+      "time_str": "22:00 27/12",
+      "ts": 1798383600,
+      "referer": "https://bonghub.vip/",
+      "streams": [
+        [
+          "BTV",
+          "HD",
+          "http://live.cds78y11d.org/live/sd-6MxiKay23SxnxKp4FN.m3u8?txSecret=d41940314f4b6b0c2b7699ce429c3552&txTime=6B31DF11"
+        ]
+      ]
+    },
+    {
+      "source": "BTV",
+      "id": "n54qllhngxoxqvy",
+      "sport": "football",
+      "league": "Bóng Đá Khác",
+      "raw_league": "Giải hạng Hai Bồ Đào Nha",
+      "home": "AVS Futebol SAD",
+      "away": "FC Porto B",
+      "home_logo": "https://cdn.tv00vibe.org/thesports/football/team/54a1c4ce61684e24789083f545049753.png",
+      "away_logo": "https://cdn.tv00vibe.org/thesports/football/team/b9e275b872308f3ea969dfc046b82275.png",
+      "logo": "https://cdn.tv00vibe.org/thesports/football/team/54a1c4ce61684e24789083f545049753.png",
+      "live": true,
+      "time_str": "21:00 27/12",
+      "ts": 1798380000,
+      "referer": "https://bonghub.vip/",
+      "streams": [
+        [
+          "BTV",
+          "HD",
+          "http://live.cds78y11d.org/live/sd-6MweKnKJ3R6QMK7kBe.m3u8?txSecret=81c74dc731af83fd1c23b444e6013a71&txTime=6B31DF11"
+        ]
+      ]
+    },
+    {
+      "source": "BTV",
+      "id": "l5ergph4j69lr8k",
+      "sport": "football",
+      "league": "Bóng Đá Khác",
+      "raw_league": "Giải vô địch quốc gia Bỉ",
+      "home": "Racing Genk",
+      "away": "Lommel SK",
+      "home_logo": "https://cdn.tv00vibe.org/thesports/football/team/0c1fd660c61fbfae819c5e37ba0e1e45.png",
+      "away_logo": "https://cdn.tv00vibe.org/thesports/football/team/5df5c32d065db33b4ce978cd158a3fe8.png",
+      "logo": "https://cdn.tv00vibe.org/thesports/football/team/0c1fd660c61fbfae819c5e37ba0e1e45.png",
+      "live": true,
+      "time_str": "22:00 27/12",
+      "ts": 1798383600,
+      "referer": "https://bonghub.vip/",
+      "streams": [
+        [
+          "BTV",
+          "HD",
+          "http://live.cds78y11d.org/live/sd-6MwdqQkW65mYkbT6pU.m3u8?txSecret=5821d683266293f56eb3072c90ba56f3&txTime=6B31DF11"
+        ]
+      ]
+    },
+    {
+      "source": "BTV",
+      "id": "pxwrxlhyd9vvryk",
+      "sport": "football",
+      "league": "Bóng Đá Khác",
+      "raw_league": "Giải bóng đá hạng nhất Morocco",
+      "home": "Amal Tiznit",
+      "away": "Raja Casablanca",
+      "home_logo": "https://cdn.tv00vibe.org/thesports/football/team/ee4c0c60c5528bf335645ee6445c79f5.png",
+      "away_logo": "https://cdn.tv00vibe.org/thesports/football/team/a3aa0a3edad49e47cf6018481e51054e.png",
+      "logo": "https://cdn.tv00vibe.org/thesports/football/team/ee4c0c60c5528bf335645ee6445c79f5.png",
+      "live": true,
+      "time_str": "23:00 27/12",
+      "ts": 1798387200,
+      "referer": "https://bonghub.vip/",
+      "streams": [
+        [
+          "BTV",
+          "HD",
+          "http://live.cds78y11d.org/live/sd-6Mxip1pHi2VfDnQDYg.m3u8?txSecret=7be4b0b5071cf1f065ea57ae7a412164&txTime=6B31DF11"
+        ]
+      ]
+    },
+    {
+      "source": "BTV",
+      "id": "k82rekh294d4rep",
+      "sport": "football",
+      "league": "Bóng Đá Khác",
+      "raw_league": "Giải Ngoại hạng Mali",
+      "home": "CLB Real Bamako",
+      "away": "FC Diarra",
+      "home_logo": "https://cdn.tv00vibe.org/thesports/football/team/df94cb238e2f7ac5bfeb0a3701a0271e.png",
+      "away_logo": "https://cdn.tv00vibe.org/thesports/football/team/68a8fa8c54a9c504bd08f4834279431a.png",
+      "logo": "https://cdn.tv00vibe.org/thesports/football/team/df94cb238e2f7ac5bfeb0a3701a0271e.png",
+      "live": true,
+      "time_str": "23:00 27/12",
+      "ts": 1798387200,
+      "referer": "https://bonghub.vip/",
+      "streams": [
+        [
+          "BTV",
+          "HD",
+          "http://live.cds78y11d.org/live/sd-6MxgaWnwR66mqTRTyE.m3u8?txSecret=87952a1ae75398cac5078467b0168cc4&txTime=6B31DF11"
+        ]
+      ]
+    },
+    {
+      "source": "BTV",
+      "id": "ednm9whwl40wryo",
+      "sport": "football",
+      "league": "Bóng Đá Anh",
+      "raw_league": "Giải bóng đá Ngoại hạng Anh",
+      "home": "Manchester United",
+      "away": "Câu lạc bộ Bóng đá Nottingham Forest",
+      "home_logo": "https://cdn.tv00vibe.org/thesports/football/team/85f3bc66effc4225b0efb602bb5e85e3.png",
+      "away_logo": "https://cdn.tv00vibe.org/thesports/football/team/8f05da8e406345e0a12aa11ea8ce6506.png",
+      "logo": "https://cdn.tv00vibe.org/thesports/football/team/85f3bc66effc4225b0efb602bb5e85e3.png",
+      "live": false,
+      "time_str": "23:30 27/12",
+      "ts": 1798389000,
+      "referer": "https://bonghub.vip/",
+      "streams": [
+        [
+          "BTV",
+          "HD",
+          "http://live.cds78y11d.org/live/sd-6MwdqQj2nyVBFhTpXE.m3u8?txSecret=67d4ebcf463947d2f8d1608b4b59052c&txTime=6B31DF11"
+        ]
+      ]
+    },
+    {
+      "source": "BTV",
+      "id": "jw2r09hkdv9orz8",
+      "sport": "football",
+      "league": "Bóng Đá Anh",
+      "raw_league": "Giải bóng đá Ngoại hạng Anh",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "home_logo": "https://cdn.tv00vibe.org/thesports/football/team/6c4a14d88b0c4ffc950b06ac67257e97.png",
+      "away_logo": "https://cdn.tv00vibe.org/thesports/football/team/10ea668ae8bd495eba6759f5cbf51898.png",
+      "logo": "https://cdn.tv00vibe.org/thesports/football/team/6c4a14d88b0c4ffc950b06ac67257e97.png",
+      "live": false,
+      "time_str": "02:00 28/12",
+      "ts": 1798398000,
+      "referer": "https://bonghub.vip/",
+      "streams": [
+        [
+          "BTV",
+          "HD",
+          "http://live.cds78y11d.org/live/sd-6MwdqQj2xSyJqdzvsN.m3u8?txSecret=07a900f899344d43dab9163ebbbda6d6&txTime=6B31DF11"
+        ]
+      ]
+    },
+    {
+      "source": "BTV",
+      "id": "965mkyhkv5lpr1g",
+      "sport": "football",
+      "league": "Bóng Đá Ý",
+      "raw_league": "Giải bóng đá Serie B Italia",
+      "home": "Cesena",
+      "away": "CLB Pisa",
+      "home_logo": "https://cdn.tv00vibe.org/thesports/football/team/5898771001e107f09662d4a57e5de9e0.png",
+      "away_logo": "https://cdn.tv00vibe.org/thesports/football/team/7ca5de14056c7290f6787e0943aa11ad.png",
+      "logo": "https://cdn.tv00vibe.org/thesports/football/team/5898771001e107f09662d4a57e5de9e0.png",
+      "live": false,
+      "time_str": "23:15 27/12",
+      "ts": 1798388100,
+      "referer": "https://bonghub.vip/",
+      "streams": [
+        [
+          "BTV",
+          "HD",
+          "http://live.cds78y11d.org/live/sd-6MwarbSUPz8F4ia8WY.m3u8?txSecret=a4042075906df15a301d1de048d42557&txTime=6B31DF11"
+        ]
+      ]
+    },
+    {
+      "source": "BTV",
+      "id": "4wyrn4h63284q86",
+      "sport": "football",
+      "league": "Bóng Đá Ý",
+      "raw_league": "Giải bóng đá Serie B Italia",
+      "home": "U.C. Sampdoria",
+      "away": "Hellas Verona F.C.",
+      "home_logo": "https://cdn.tv00vibe.org/thesports/football/team/50f7236acb882158a34df0e39900acc2.png",
+      "away_logo": "https://cdn.tv00vibe.org/thesports/football/team/b8e39abb18bb1c69396c59ff73ecf124.png",
+      "logo": "https://cdn.tv00vibe.org/thesports/football/team/50f7236acb882158a34df0e39900acc2.png",
+      "live": false,
+      "time_str": "01:30 28/12",
+      "ts": 1798396200,
+      "referer": "https://bonghub.vip/",
+      "streams": [
+        [
+          "BTV",
+          "HD",
+          "http://live.cds78y11d.org/live/sd-6MwarbSTZNAjRBdLiG.m3u8?txSecret=bd81460d7223dba4f67625c49f84cd4e&txTime=6B31DF11"
+        ]
+      ]
+    },
+    {
+      "source": "BTV",
+      "id": "318q66hxdp2dqo9",
+      "sport": "football",
+      "league": "Bóng Đá Anh",
+      "raw_league": "Giải bóng đá Ngoại hạng Anh",
+      "home": "CLB Coventry City",
+      "away": "Chelsea",
+      "home_logo": "https://cdn.tv00vibe.org/thesports/football/team/53e7ec5b7e144f6b8c52a49599dc37ef.png",
+      "away_logo": "https://cdn.tv00vibe.org/thesports/football/team/e498984443da45129524c96731153e82.png",
+      "logo": "https://cdn.tv00vibe.org/thesports/football/team/53e7ec5b7e144f6b8c52a49599dc37ef.png",
+      "live": true,
+      "time_str": "21:00 27/12",
+      "ts": 1798380000,
+      "referer": "https://bonghub.vip/",
+      "streams": [
+        [
+          "BTV",
+          "HD",
+          "http://live.cds78y11d.org/live/sd-6MwdqQiGdquW9XFHtg.m3u8?txSecret=22414551b32b2df51179c546e53cf6e2&txTime=6B31D1F6"
+        ]
+      ]
+    },
+    {
+      "source": "BTV",
+      "id": "1l4rjnh975y7m7v",
+      "sport": "football",
+      "league": "Bóng Đá Ý",
+      "raw_league": "Giải bóng đá Serie B Italia",
+      "home": "Arezzo",
+      "away": "CLB Vicenza",
+      "home_logo": "https://cdn.tv00vibe.org/thesports/football/team/20affb2a60de46489833d2ffdcbf83e5.png",
+      "away_logo": "https://cdn.tv00vibe.org/thesports/football/team/af68158e991ab635b8735937e8d529f7.png",
+      "logo": "https://cdn.tv00vibe.org/thesports/football/team/20affb2a60de46489833d2ffdcbf83e5.png",
+      "live": true,
+      "time_str": "21:00 27/12",
+      "ts": 1798380000,
+      "referer": "https://bonghub.vip/",
+      "streams": [
+        [
+          "BTV",
+          "HD",
+          "http://live.cds78y11d.org/live/sd-6MwarbSUPwvmCEkDMe.m3u8?txSecret=18e90ac05db4fdc64aa08a0b7663a791&txTime=6B31D1F6"
+        ]
+      ]
+    },
+    {
+      "source": "BTV",
+      "id": "318q66hxe2o0qo9",
+      "sport": "football",
+      "league": "Bóng Đá Ý",
+      "raw_league": "Giải bóng đá Serie B Italia",
+      "home": "Mantova",
+      "away": "Calcio Padova",
+      "home_logo": "https://cdn.tv00vibe.org/thesports/football/team/adf79e68db478e32f1a2b2fe39df4668.png",
+      "away_logo": "https://cdn.tv00vibe.org/thesports/football/team/498ce1dc4289645db9437dcaf3cb4439.png",
+      "logo": "https://cdn.tv00vibe.org/thesports/football/team/adf79e68db478e32f1a2b2fe39df4668.png",
+      "live": true,
+      "time_str": "21:00 27/12",
+      "ts": 1798380000,
+      "referer": "https://bonghub.vip/",
+      "streams": [
+        [
+          "BTV",
+          "HD",
+          "http://live.cds78y11d.org/live/sd-6MwarbSUPZwxVSV3pg.m3u8?txSecret=b46e65b1039a8075a9d930203ab401c9&txTime=6B31D1F6"
+        ]
+      ]
+    },
+    {
+      "source": "BTV",
+      "id": "ednm9whwnx8jryo",
+      "sport": "football",
+      "league": "Bóng Đá Ý",
+      "raw_league": "Giải bóng đá Serie B Italia",
+      "home": "U.S. Catanzaro 1929",
+      "away": "Empoli F.C.",
+      "home_logo": "https://cdn.tv00vibe.org/thesports/football/team/40b584c93057f26b44ae5aa31aa3c7ae.png",
+      "away_logo": "https://cdn.tv00vibe.org/thesports/football/team/6f5c8da569fe222bea0134717d622cb0.png",
+      "logo": "https://cdn.tv00vibe.org/thesports/football/team/40b584c93057f26b44ae5aa31aa3c7ae.png",
+      "live": true,
+      "time_str": "21:00 27/12",
+      "ts": 1798380000,
+      "referer": "https://bonghub.vip/",
+      "streams": [
+        [
+          "BTV",
+          "HD",
+          "http://live.cds78y11d.org/live/sd-6MwarbSUQ2KiwCQ3fS.m3u8?txSecret=5b3485df44df54a3b323a79104d2ceb9&txTime=6B31D1F6"
+        ]
+      ]
+    },
+    {
+      "source": "BTV",
+      "id": "k82rekhgk6vvrep",
+      "sport": "football",
+      "league": "Bóng Đá Ý",
+      "raw_league": "Giải bóng đá Serie B Italia",
+      "home": "CLB Entella",
+      "away": "CLB Benevento",
+      "home_logo": "https://cdn.tv00vibe.org/thesports/football/team/b5108109574f7844f3c6c8e6f7b635e4.png",
+      "away_logo": "https://cdn.tv00vibe.org/thesports/football/team/32ea0f2d506ec8181164b8563387f7f0.png",
+      "logo": "https://cdn.tv00vibe.org/thesports/football/team/b5108109574f7844f3c6c8e6f7b635e4.png",
+      "live": true,
+      "time_str": "21:00 27/12",
+      "ts": 1798380000,
+      "referer": "https://bonghub.vip/",
+      "streams": [
+        [
+          "BTV",
+          "HD",
+          "http://live.cds78y11d.org/live/sd-6MwarbSUQ4XCogDxpL.m3u8?txSecret=1571b6fb72fdb76869bf13c0765d94a5&txTime=6B31D1F6"
+        ]
+      ]
+    },
+    {
+      "source": "BTV",
+      "id": "l5ergph41yonr8k",
+      "sport": "football",
+      "league": "Bóng Đá Ý",
+      "raw_league": "Giải bóng đá Serie B Italia",
+      "home": "Sudtirol",
+      "away": "Carrarese",
+      "home_logo": "https://cdn.tv00vibe.org/thesports/football/team/d290c25a10a287144ecd5bc93183c967.png",
+      "away_logo": "https://cdn.tv00vibe.org/thesports/football/team/53c9353ae031916156eef52442da9fb9.png",
+      "logo": "https://cdn.tv00vibe.org/thesports/football/team/d290c25a10a287144ecd5bc93183c967.png",
+      "live": true,
+      "time_str": "21:00 27/12",
+      "ts": 1798380000,
+      "referer": "https://bonghub.vip/",
+      "streams": [
+        [
+          "BTV",
+          "HD",
+          "http://live.cds78y11d.org/live/sd-6MwarbSTZKyFYhoRZN.m3u8?txSecret=841c3096d255cea31c68b2d3a4e9db4d&txTime=6B31D1F6"
+        ]
+      ]
+    },
+    {
+      "source": "BTV",
+      "id": "y39mp1h6lw3vmoj",
+      "sport": "football",
+      "league": "Bóng Đá Ý",
+      "raw_league": "Giải bóng đá Serie B Italia",
+      "home": "U.S. Cremonese",
+      "away": "CLB Ascoli",
+      "home_logo": "https://cdn.tv00vibe.org/thesports/football/team/0b0e25267dabd15c405070329df5fbdb.png",
+      "away_logo": "https://cdn.tv00vibe.org/thesports/football/team/658bd3b9d43944d399af233c1f878cae.png",
+      "logo": "https://cdn.tv00vibe.org/thesports/football/team/0b0e25267dabd15c405070329df5fbdb.png",
+      "live": true,
+      "time_str": "21:00 27/12",
+      "ts": 1798380000,
+      "referer": "https://bonghub.vip/",
+      "streams": [
+        [
+          "BTV",
+          "HD",
+          "http://live.cds78y11d.org/live/sd-6MwarbSUQ6iggA3syE.m3u8?txSecret=fc60e122d0df058b0bd7ad63b8d4ba8b&txTime=6B31D1F6"
+        ]
+      ]
+    },
+    {
+      "source": "BTV",
+      "id": "6ypq3nhv9p6ymd7",
+      "sport": "football",
+      "league": "Bóng Đá Khác",
+      "raw_league": "Giải vô địch Malaysia",
+      "home": "Kelantan Red Warrior",
+      "away": "Melaka FC",
+      "home_logo": "https://cdn.tv00vibe.org/thesports/football/team/142f3c0514bb9729cd759402938856f4.png",
+      "away_logo": "https://cdn.tv00vibe.org/thesports/football/team/3f0555f143e8fbb10c32c68bd7714638.png",
+      "logo": "https://cdn.tv00vibe.org/thesports/football/team/142f3c0514bb9729cd759402938856f4.png",
+      "live": true,
+      "time_str": "20:00 27/12",
+      "ts": 1798376400,
+      "referer": "https://bonghub.vip/",
+      "streams": [
+        [
+          "BTV",
+          "HD",
+          "http://live.cds78y11d.org/live/sd-6MwarpVChi6JgCDL9S.m3u8?txSecret=315a57a3a767ae53a6195cace94a2009&txTime=6B31D1F6"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "08630179",
+      "sport": "football",
+      "league": "Bóng Đá Khác",
+      "raw_league": "Belgian Pro League",
+      "home": "Racing Genk",
+      "away": "KVSK Lommel",
+      "home_logo": "https://img0.aiscore.com/football/team/0c1fd660c61fbfae819c5e37ba0e1e45.png!w80",
+      "away_logo": "https://img0.aiscore.com/football/team/5df5c32d065db33b4ce978cd158a3fe8.png!w80",
+      "logo": "https://img0.aiscore.com/football/team/0c1fd660c61fbfae819c5e37ba0e1e45.png!w80",
+      "live": true,
+      "time_str": "22:00 27/12",
+      "ts": 1798383600,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "MinhAnh",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/08630179_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "00580524",
+      "sport": "football",
+      "league": "Bóng Đá Khác",
+      "raw_league": "Egyptian Premier League",
+      "home": "Enppi",
+      "away": "Bank El Ahly",
+      "home_logo": "https://img0.aiscore.com/football/team/1bd9415259f9b04af4c6164660af9a48.png!w80",
+      "away_logo": "https://img0.aiscore.com/football/team/31f3149a6e207008059cd6bb40a4a423.png!w80",
+      "logo": "https://img0.aiscore.com/football/team/1bd9415259f9b04af4c6164660af9a48.png!w80",
+      "live": true,
+      "time_str": "22:00 27/12",
+      "ts": 1798383600,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "THẠCH  TÚ",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/00580524_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "80411182",
+      "sport": "football",
+      "league": "Bóng Đá Khác",
+      "raw_league": "Portuguese Primeria Liga",
+      "home": "Santa Clara",
+      "away": "CF Estrela Amadora SAD",
+      "home_logo": "https://img0.aiscore.com/football/team/0c5162e7f8371cb6972ca6413bf228e8.png!w80",
+      "away_logo": "https://img0.aiscore.com/football/team/606eca9e363f1c1e62542f8b23fdc71a.png!w80",
+      "logo": "https://img0.aiscore.com/football/team/0c5162e7f8371cb6972ca6413bf228e8.png!w80",
+      "live": true,
+      "time_str": "22:30 27/12",
+      "ts": 1798385400,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "BLV Ngố",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/80411182_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "84440961",
+      "sport": "football",
+      "league": "Bóng Đá Anh",
+      "raw_league": "English Premier League",
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "home_logo": "https://img0.aiscore.com/football/team/85f3bc66effc4225b0efb602bb5e85e3.png!w80",
+      "away_logo": "https://img0.aiscore.com/football/team/8f05da8e406345e0a12aa11ea8ce6506.png!w80",
+      "logo": "https://img0.aiscore.com/football/team/85f3bc66effc4225b0efb602bb5e85e3.png!w80",
+      "live": true,
+      "time_str": "23:30 27/12",
+      "ts": 1798389000,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "Lucky",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/84440961_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "33168120",
+      "sport": "football",
+      "league": "Bóng Đá Khác",
+      "raw_league": "Belgian Pro League",
+      "home": "KV Mechelen",
+      "away": "Zulte-Waregem",
+      "home_logo": "https://img0.aiscore.com/football/team/709f693365f30926be88929adfeae9f9.png!w80",
+      "away_logo": "https://img0.aiscore.com/football/team/1818ea30e1a1e461dd571d54e19962a0.png!w80",
+      "logo": "https://img0.aiscore.com/football/team/709f693365f30926be88929adfeae9f9.png!w80",
+      "live": true,
+      "time_str": "01:15 28/12",
+      "ts": 1798395300,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "A KIM",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/33168120_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "05694781",
+      "sport": "football",
+      "league": "AFC Champions League",
+      "raw_league": "AFC Champions League Elite",
+      "home": "Al Nassr",
+      "away": "Al-Wasl SC",
+      "home_logo": "https://img0.aiscore.com/football/team/0d9975f7e846a1ecb099f4cd62d1b8f7.png!w80",
+      "away_logo": "https://img0.aiscore.com/football/team/17b767b98695df2fb512e992dd8a7af4.png!w80",
+      "logo": "https://img0.aiscore.com/football/team/0d9975f7e846a1ecb099f4cd62d1b8f7.png!w80",
+      "live": true,
+      "time_str": "23:00 27/12",
+      "ts": 1798387200,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "BLV BON",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/05694781_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "57057843",
+      "sport": "football",
+      "league": "Bóng Đá Ý",
+      "raw_league": "Italian Serie B",
+      "home": "Cesena",
+      "away": "Pisa",
+      "home_logo": "https://img0.aiscore.com/football/team/5898771001e107f09662d4a57e5de9e0.png!w80",
+      "away_logo": "https://img0.aiscore.com/football/team/7ca5de14056c7290f6787e0943aa11ad.png!w80",
+      "logo": "https://img0.aiscore.com/football/team/5898771001e107f09662d4a57e5de9e0.png!w80",
+      "live": true,
+      "time_str": "23:15 27/12",
+      "ts": 1798388100,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "BLV Spidey",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/57057843_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "13089167",
+      "sport": "football",
+      "league": "Bóng Đá Anh",
+      "raw_league": "English Premier League",
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "home_logo": "https://img0.aiscore.com/football/team/85f3bc66effc4225b0efb602bb5e85e3.png!w80",
+      "away_logo": "https://img0.aiscore.com/football/team/8f05da8e406345e0a12aa11ea8ce6506.png!w80",
+      "logo": "https://img0.aiscore.com/football/team/85f3bc66effc4225b0efb602bb5e85e3.png!w80",
+      "live": true,
+      "time_str": "23:30 27/12",
+      "ts": 1798389000,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "AK47",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/13089167_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "03228629",
+      "sport": "basketball",
+      "league": "🏀 Bóng Rổ",
+      "raw_league": "National Basketball Association",
+      "home": "Golden State Warriors",
+      "away": "Minnesota Timberwolves",
+      "home_logo": "https://img0.aiscore.com/basketball/team/df3f6f8bb17fd1c618f60f0b14637140.png!w80",
+      "away_logo": "https://img0.aiscore.com/basketball/team/1700678b84ba5a771e76a067027bebb9.png!w80",
+      "logo": "https://img0.aiscore.com/basketball/team/df3f6f8bb17fd1c618f60f0b14637140.png!w80",
+      "live": false,
+      "time_str": "08:30 28/12",
+      "ts": 1798421400,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "Hầu Kaa",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/03228629_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "79717045",
+      "sport": "football",
+      "league": "Bóng Đá Khác",
+      "raw_league": "Belgian Pro League",
+      "home": "KAA Gent",
+      "away": "Royal Antwerp",
+      "home_logo": "https://img0.aiscore.com/football/team/59e9be1ed056bdc0025f6064316485fe.png!w80",
+      "away_logo": "https://img0.aiscore.com/football/team/ddd8c6103c5ee746664405ab7a28bd8f.png!w80",
+      "logo": "https://img0.aiscore.com/football/team/59e9be1ed056bdc0025f6064316485fe.png!w80",
+      "live": false,
+      "time_str": "00:30 28/12",
+      "ts": 1798392600,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "Cháo Hành",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/79717045_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "85217803",
+      "sport": "football",
+      "league": "Bóng Đá Khác",
+      "raw_league": "Portuguese Primeria Liga",
+      "home": "Gil Vicente",
+      "away": "FC Arouca",
+      "home_logo": "https://img0.aiscore.com/football/team/6a2005d20c872db3173d2bf995768055.png!w80",
+      "away_logo": "https://img0.aiscore.com/football/team/04de5924a46acce3fb629534c4e039be.png!w80",
+      "logo": "https://img0.aiscore.com/football/team/6a2005d20c872db3173d2bf995768055.png!w80",
+      "live": false,
+      "time_str": "01:45 29/12",
+      "ts": 1798483500,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "Chí Phèo",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/85217803_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "37130641",
+      "sport": "football",
+      "league": "Bóng Đá Anh",
+      "raw_league": "English Premier League",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "home_logo": "https://img0.aiscore.com/football/team/6c4a14d88b0c4ffc950b06ac67257e97.png!w80",
+      "away_logo": "https://img0.aiscore.com/football/team/10ea668ae8bd495eba6759f5cbf51898.png!w80",
+      "logo": "https://img0.aiscore.com/football/team/6c4a14d88b0c4ffc950b06ac67257e97.png!w80",
+      "live": false,
+      "time_str": "02:00 28/12",
+      "ts": 1798398000,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "Lỏ",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/37130641_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "85342749",
+      "sport": "basketball",
+      "league": "🏀 Bóng Rổ",
+      "raw_league": "National Basketball Association",
+      "home": "New York Knicks",
+      "away": "Brooklyn Nets",
+      "home_logo": "https://img0.aiscore.com/basketball/team/49f8b0ef2ed529b44dba6ebb99a0d5ff.png!w80",
+      "away_logo": "https://img0.aiscore.com/basketball/team/4150a647c6e381a69980e98bb86582a5.png!w80",
+      "logo": "https://img0.aiscore.com/basketball/team/49f8b0ef2ed529b44dba6ebb99a0d5ff.png!w80",
+      "live": false,
+      "time_str": "06:00 28/12",
+      "ts": 1798412400,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "Ji Chang-Wook",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/85342749_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "19312362",
+      "sport": "football",
+      "league": "Bóng Đá Khác",
+      "raw_league": "Egyptian Premier League",
+      "home": "Pyramids FC",
+      "away": "Zamalek SC",
+      "home_logo": "https://img0.aiscore.com/football/team/0c750c05518db78eeabc97fb11574fed.png!w80",
+      "away_logo": "https://img0.aiscore.com/football/team/6ad4e821a96f050ba29f431fbf57801e.png!w80",
+      "logo": "https://img0.aiscore.com/football/team/0c750c05518db78eeabc97fb11574fed.png!w80",
+      "live": false,
+      "time_str": "01:00 28/12",
+      "ts": 1798394400,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "No Name",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/19312362_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "81372019",
+      "sport": "football",
+      "league": "Bóng Đá Khác",
+      "raw_league": "Qatari Stars Cup",
+      "home": "Qatar Sports Club",
+      "away": "Umm Salal",
+      "home_logo": "https://img0.aiscore.com/football/team/e17b91a2f24fb83448c42da816708785.png!w80",
+      "away_logo": "https://img0.aiscore.com/football/team/6e3e684c59aa7d549e002b289f5345dd.png!w80",
+      "logo": "https://img0.aiscore.com/football/team/e17b91a2f24fb83448c42da816708785.png!w80",
+      "live": true,
+      "time_str": "22:30 27/12",
+      "ts": 1798385400,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "XUKA",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/81372019_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "18803049",
+      "sport": "football",
+      "league": "Bóng Đá Khác",
+      "raw_league": "Saudi Arabia Division 1",
+      "home": "Al-Anwar Club",
+      "away": "Al-Raed SFC",
+      "home_logo": "https://img0.aiscore.com/football/team/112d2346959358934a9daf50169ba7b4.png!w80",
+      "away_logo": "https://img0.aiscore.com/football/team/93cb3602a997b8de2f0a671f32ff5c6f.png!w80",
+      "logo": "https://img0.aiscore.com/football/team/112d2346959358934a9daf50169ba7b4.png!w80",
+      "live": false,
+      "time_str": "21:50 28/12",
+      "ts": 1798469400,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "Bé SoDa",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/18803049_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "00863797",
+      "sport": "football",
+      "league": "Bóng Đá Khác",
+      "raw_league": "Belgian Pro League",
+      "home": "Racing Genk",
+      "away": "KVSK Lommel",
+      "home_logo": "https://img0.aiscore.com/football/team/0c1fd660c61fbfae819c5e37ba0e1e45.png!w80",
+      "away_logo": "https://img0.aiscore.com/football/team/5df5c32d065db33b4ce978cd158a3fe8.png!w80",
+      "logo": "https://img0.aiscore.com/football/team/0c1fd660c61fbfae819c5e37ba0e1e45.png!w80",
+      "live": true,
+      "time_str": "22:00 27/12",
+      "ts": 1798383600,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "BLV BOM",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/00863797_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "84440961",
+      "sport": "football",
+      "league": "Bóng Đá Anh",
+      "raw_league": "English Premier League",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "home_logo": "https://img0.aiscore.com/football/team/6c4a14d88b0c4ffc950b06ac67257e97.png!w80",
+      "away_logo": "https://img0.aiscore.com/football/team/10ea668ae8bd495eba6759f5cbf51898.png!w80",
+      "logo": "https://img0.aiscore.com/football/team/6c4a14d88b0c4ffc950b06ac67257e97.png!w80",
+      "live": true,
+      "time_str": "02:00 28/12",
+      "ts": 1798398000,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "Lucky",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/84440961_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "37130641",
+      "sport": "football",
+      "league": "Bóng Đá Úc",
+      "raw_league": "Australia A-League",
+      "home": "Sydney FC",
+      "away": "Macarthur FC",
+      "home_logo": "https://img0.aiscore.com/football/team/a0c772584c00e1b6efd1c421344cd005.png!w80",
+      "away_logo": "https://img0.aiscore.com/football/team/cfa3dbe7828b0928285c243375cbae24.png!w80",
+      "logo": "https://img0.aiscore.com/football/team/a0c772584c00e1b6efd1c421344cd005.png!w80",
+      "live": false,
+      "time_str": "15:00 28/12",
+      "ts": 1798444800,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "Lỏ",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/37130641_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "00580524",
+      "sport": "football",
+      "league": "Bóng Đá Khác",
+      "raw_league": "Portuguese Primeria Liga",
+      "home": "Maritimo",
+      "away": "Sporting Braga",
+      "home_logo": "https://img0.aiscore.com/football/team/a5caa04e895b6b33ba8e816522795c30.png!w80",
+      "away_logo": "https://img0.aiscore.com/football/team/1fe75f826dab40e6e89cbe961c7e9116.png!w80",
+      "logo": "https://img0.aiscore.com/football/team/a5caa04e895b6b33ba8e816522795c30.png!w80",
+      "live": true,
+      "time_str": "01:00 29/12",
+      "ts": 1798480800,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "THẠCH  TÚ",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/00580524_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "57057843",
+      "sport": "football",
+      "league": "Bóng Đá Ý",
+      "raw_league": "Italian Serie B",
+      "home": "Sampdoria",
+      "away": "Hellas Verona",
+      "home_logo": "https://img0.aiscore.com/football/team/50f7236acb882158a34df0e39900acc2.png!w80",
+      "away_logo": "https://img0.aiscore.com/football/team/b8e39abb18bb1c69396c59ff73ecf124.png!w80",
+      "logo": "https://img0.aiscore.com/football/team/50f7236acb882158a34df0e39900acc2.png!w80",
+      "live": true,
+      "time_str": "01:30 28/12",
+      "ts": 1798396200,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "BLV Spidey",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/57057843_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "08630179",
+      "sport": "football",
+      "league": "Bóng Đá Khác",
+      "raw_league": "Egyptian Premier League",
+      "home": "El Mokawloon El Arab",
+      "away": "Abou Qir Fertilizers SC",
+      "home_logo": "https://img0.aiscore.com/football/team/d2ba8945533ebbda0bcccf6cf21a4bd4.png!w80",
+      "away_logo": "https://img0.aiscore.com/football/team/1250ea0fb6814e71bb08eb9996a01c99.png!w80",
+      "logo": "https://img0.aiscore.com/football/team/d2ba8945533ebbda0bcccf6cf21a4bd4.png!w80",
+      "live": true,
+      "time_str": "22:00 28/12",
+      "ts": 1798470000,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "MinhAnh",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/08630179_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "05694781",
+      "sport": "football",
+      "league": "Bóng Đá Khác",
+      "raw_league": "Egyptian Premier League",
+      "home": "Al Ahly FC",
+      "away": "Ittihad Alexandria SC",
+      "home_logo": "https://img0.aiscore.com/football/team/e40a14044c93d0e5e2f9d558aa1640fa.png!w80",
+      "away_logo": "https://img0.aiscore.com/football/team/99cdb0d731f54cc99b6e06e1488480a3.png!w80",
+      "logo": "https://img0.aiscore.com/football/team/e40a14044c93d0e5e2f9d558aa1640fa.png!w80",
+      "live": true,
+      "time_str": "01:00 29/12",
+      "ts": 1798480800,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "BLV BON",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/05694781_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "80411182",
+      "sport": "football",
+      "league": "Bóng Đá Khác",
+      "raw_league": "Liga Portugal 2",
+      "home": "FC Felgueiras",
+      "away": "Academica Coimbra",
+      "home_logo": "https://img0.aiscore.com/football/team/503629cb50e65ea10e315fbf852fc9c5.png!w80",
+      "away_logo": "https://img0.aiscore.com/football/team/a8dce0344224681aba86a111468c5df0.png!w80",
+      "logo": "https://img0.aiscore.com/football/team/503629cb50e65ea10e315fbf852fc9c5.png!w80",
+      "live": true,
+      "time_str": "01:00 28/12",
+      "ts": 1798394400,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "BLV Ngố",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/80411182_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "19312362",
+      "sport": "football",
+      "league": "Bóng Đá Khác",
+      "raw_league": "Liga Portugal 2",
+      "home": "SC Farense",
+      "away": "Portimonense SC",
+      "home_logo": "https://img0.aiscore.com/football/team/98c2ee8cb3277cf417eeab8c4ee0b936.png!w80",
+      "away_logo": "https://img0.aiscore.com/football/team/0cc2d287567257415606ae2958332363.png!w80",
+      "logo": "https://img0.aiscore.com/football/team/98c2ee8cb3277cf417eeab8c4ee0b936.png!w80",
+      "live": false,
+      "time_str": "03:30 28/12",
+      "ts": 1798403400,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "No Name",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/19312362_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "00580524",
+      "sport": "football",
+      "league": "Bóng Đá Khác",
+      "raw_league": "Israel Cup",
+      "home": "Hapoel Tel Aviv",
+      "away": "Maccabi Tel Aviv",
+      "home_logo": "https://img0.aiscore.com/football/team/27c6501fdf7add13ddbf288df88fedec.png!w80",
+      "away_logo": "https://img0.aiscore.com/football/team/a5b0ae972c3c595300e4eea67145a460.png!w80",
+      "logo": "https://img0.aiscore.com/football/team/27c6501fdf7add13ddbf288df88fedec.png!w80",
+      "live": true,
+      "time_str": "01:00 28/12",
+      "ts": 1798394400,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "THẠCH  TÚ",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/00580524_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "33168120",
+      "sport": "football",
+      "league": "Bóng Đá Khác",
+      "raw_league": "The Botola Pro",
+      "home": "Amal Tiznit",
+      "away": "Raja Club Athletic",
+      "home_logo": "https://img0.aiscore.com/football/team/ee4c0c60c5528bf335645ee6445c79f5.png!w80",
+      "away_logo": "https://img0.aiscore.com/football/team/a3aa0a3edad49e47cf6018481e51054e.png!w80",
+      "logo": "https://img0.aiscore.com/football/team/ee4c0c60c5528bf335645ee6445c79f5.png!w80",
+      "live": true,
+      "time_str": "23:00 27/12",
+      "ts": 1798387200,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "A KIM",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/33168120_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "08630179",
+      "sport": "football",
+      "league": "Bóng Đá Khác",
+      "raw_league": "The Botola Pro",
+      "home": "Wydad Casablanca",
+      "away": "Hassania Agadir",
+      "home_logo": "https://img0.aiscore.com/football/team/d01e355bc3e95af3c33dbd9bfb0ee39f.png!w80",
+      "away_logo": "https://img0.aiscore.com/football/team/ae14c6f6f29e1007559cfa54b729a3d9.png!w80",
+      "logo": "https://img0.aiscore.com/football/team/d01e355bc3e95af3c33dbd9bfb0ee39f.png!w80",
+      "live": true,
+      "time_str": "01:00 28/12",
+      "ts": 1798394400,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "MinhAnh",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/08630179_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "79717045",
+      "sport": "football",
+      "league": "Bóng Đá Khác",
+      "raw_league": "The Botola Pro",
+      "home": "DHJ Difaa Hassani Jadidi",
+      "away": "Renaissance de Berkane",
+      "home_logo": "https://img0.aiscore.com/football/team/ff72f737712274ec5124e6da29814c45.png!w80",
+      "away_logo": "https://img0.aiscore.com/football/team/643cec02806b6e82d15d0570d39febca.png!w80",
+      "logo": "https://img0.aiscore.com/football/team/ff72f737712274ec5124e6da29814c45.png!w80",
+      "live": false,
+      "time_str": "03:00 28/12",
+      "ts": 1798401600,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "Cháo Hành",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/79717045_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "85217803",
+      "sport": "football",
+      "league": "Bóng Đá Khác",
+      "raw_league": "Albanian Super Cup",
+      "home": "Egnatia",
+      "away": "FC Dinamo City",
+      "home_logo": "https://img0.aiscore.com/football/team/caa1464dfa3740d8e7ba32959576cb66.png!w80",
+      "away_logo": "https://img0.aiscore.com/football/team/de0b90b1c49a62ed9dcca91f67ac5c90.png!w80",
+      "logo": "https://img0.aiscore.com/football/team/caa1464dfa3740d8e7ba32959576cb66.png!w80",
+      "live": false,
+      "time_str": "00:30 28/12",
+      "ts": 1798392600,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "Chí Phèo",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/85217803_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "80411182",
+      "sport": "football",
+      "league": "Bóng Đá Khác",
+      "raw_league": "Saudi Arabia Division 1",
+      "home": "Al-Jandal",
+      "away": "Al Ula FC",
+      "home_logo": "https://img0.aiscore.com/football/team/fd5aee9ffe07250e37324ffc26a296a3.png!w80",
+      "away_logo": "https://img0.aiscore.com/football/team/549d4646fcb8ca785a05d18da7a1c9b7.png!w80",
+      "logo": "https://img0.aiscore.com/football/team/fd5aee9ffe07250e37324ffc26a296a3.png!w80",
+      "live": true,
+      "time_str": "19:30 28/12",
+      "ts": 1798461000,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "BLV Ngố",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/80411182_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "79717045",
+      "sport": "football",
+      "league": "Bóng Đá Khác",
+      "raw_league": "Saudi Arabia Division 1",
+      "home": "Al-Tai",
+      "away": "Al Jeel",
+      "home_logo": "https://img0.aiscore.com/football/team/fdf42dd465f17ab274ec8a74cb4ef4e2.png!w80",
+      "away_logo": "https://img0.aiscore.com/football/team/e0b666f2f625d56a961d3916193c8c31.png!w80",
+      "logo": "https://img0.aiscore.com/football/team/fdf42dd465f17ab274ec8a74cb4ef4e2.png!w80",
+      "live": false,
+      "time_str": "19:30 28/12",
+      "ts": 1798461000,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "Cháo Hành",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/79717045_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "80411182",
+      "sport": "football",
+      "league": "Bóng Đá Khác",
+      "raw_league": "Indonesian Super League",
+      "home": "Arema FC",
+      "away": "Persita Tangerang",
+      "home_logo": "https://img0.aiscore.com/football/team/55cba4a142146e2cdc317d21eb4daf76.png!w80",
+      "away_logo": "https://img0.aiscore.com/football/team/da85ffb03146e72ce9928729dcabda51.png!w80",
+      "logo": "https://img0.aiscore.com/football/team/55cba4a142146e2cdc317d21eb4daf76.png!w80",
+      "live": true,
+      "time_str": "15:30 28/12",
+      "ts": 1798446600,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "BLV Ngố",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/80411182_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "81372019",
+      "sport": "football",
+      "league": "Bóng Đá Khác",
+      "raw_league": "Qatari Stars Cup",
+      "home": "Al-Arabi Sports Club",
+      "away": "Lusail Sports Club",
+      "home_logo": "https://img0.aiscore.com/football/team/00bb4a98ec1224af879bd139519ce3b7.png!w80",
+      "away_logo": "https://img0.aiscore.com/football/team/234f17b18318995dfe374be88abcc7b7.png!w80",
+      "logo": "https://img0.aiscore.com/football/team/00bb4a98ec1224af879bd139519ce3b7.png!w80",
+      "live": false,
+      "time_str": "20:00 28/12",
+      "ts": 1798462800,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "XUKA",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/81372019_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "84440961",
+      "sport": "football",
+      "league": "Bóng Đá Khác",
+      "raw_league": "Qatari Stars Cup",
+      "home": "Al Kharaitiyat",
+      "away": "Al Bidda SC",
+      "home_logo": "https://img0.aiscore.com/football/team/718ad64f1a3de007af0de47a9ca2df8f.jpg!w80",
+      "away_logo": "https://img0.aiscore.com/football/team/db990f93b11b13eda3dda4fc992ed9b2.png!w80",
+      "logo": "https://img0.aiscore.com/football/team/718ad64f1a3de007af0de47a9ca2df8f.jpg!w80",
+      "live": true,
+      "time_str": "22:30 28/12",
+      "ts": 1798471800,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "Lucky",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/84440961_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "79717045",
+      "sport": "football",
+      "league": "Bóng Đá Khác",
+      "raw_league": "Australia W-League",
+      "home": "WS Wanderers Women",
+      "away": "Canberra United Women",
+      "home_logo": "https://img0.aiscore.com/football/team/1f0d56832a72a49d8e9e3506658ad67b.png!w80",
+      "away_logo": "https://img0.aiscore.com/football/team/fd8ad42f4f7a3b8cbe094e6d166a0b2c.png!w80",
+      "logo": "https://img0.aiscore.com/football/team/1f0d56832a72a49d8e9e3506658ad67b.png!w80",
+      "live": false,
+      "time_str": "13:00 28/12",
+      "ts": 1798437600,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "Cháo Hành",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/79717045_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "85342749",
+      "sport": "basketball",
+      "league": "🏀 Bóng Rổ",
+      "raw_league": "National Basketball Association",
+      "home": "Los Angeles Lakers",
+      "away": "Memphis Grizzlies",
+      "home_logo": "https://img0.aiscore.com/basketball/team/fa6f985041ec3f9729172380ae9cebf8.png!w80",
+      "away_logo": "https://img0.aiscore.com/basketball/team/5150102b33043405b63b2e7c72759fa8.png!w80",
+      "logo": "https://img0.aiscore.com/basketball/team/fa6f985041ec3f9729172380ae9cebf8.png!w80",
+      "live": false,
+      "time_str": "09:00 28/12",
+      "ts": 1798423200,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "Ji Chang-Wook",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/85342749_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "03228629",
+      "sport": "basketball",
+      "league": "🏀 Bóng Rổ",
+      "raw_league": "National Basketball Association",
+      "home": "Boston Celtics",
+      "away": "Cleveland Cavaliers",
+      "home_logo": "https://img0.aiscore.com/basketball/team/884c1c1f5db46c170df3c34a8e213ec9.png!w80",
+      "away_logo": "https://img0.aiscore.com/basketball/team/57c938e35ceb2ee92562a09c4165fb47.png!w80",
+      "logo": "https://img0.aiscore.com/basketball/team/884c1c1f5db46c170df3c34a8e213ec9.png!w80",
+      "live": false,
+      "time_str": "08:00 29/12",
+      "ts": 1798506000,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "Hầu Kaa",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/03228629_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "03228629",
+      "sport": "basketball",
+      "league": "🏀 Bóng Rổ",
+      "raw_league": "National Basketball Association",
+      "home": "Denver Nuggets",
+      "away": "Minnesota Timberwolves",
+      "home_logo": "https://img0.aiscore.com/basketball/team/403a12aa187f47045c18d137cd8103dc.png!w80",
+      "away_logo": "https://img0.aiscore.com/basketball/team/1700678b84ba5a771e76a067027bebb9.png!w80",
+      "logo": "https://img0.aiscore.com/basketball/team/403a12aa187f47045c18d137cd8103dc.png!w80",
+      "live": false,
+      "time_str": "10:30 29/12",
+      "ts": 1798515000,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "Hầu Kaa",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/03228629_tsc.m3u8"
+        ]
+      ]
+    },
+    {
+      "source": "Antlive",
+      "id": "03228629",
+      "sport": "basketball",
+      "league": "🏀 Bóng Rổ",
+      "raw_league": "Korean Basketball League",
+      "home": "Wonju Dongbu Promy",
+      "away": "Suwon KT Sonicboom",
+      "home_logo": "https://img0.aiscore.com/basketball/team/e94f441698752284a7b2f6c37ea3aee6.png!w80",
+      "away_logo": "https://img0.aiscore.com/basketball/team/624b1a84ff50919f44835640108bdd42.png!w80",
+      "logo": "https://img0.aiscore.com/basketball/team/e94f441698752284a7b2f6c37ea3aee6.png!w80",
+      "live": false,
+      "time_str": "17:00 28/12",
+      "ts": 1798452000,
+      "referer": "https://antlive206.com/",
+      "streams": [
+        [
+          "Hầu Kaa",
+          "FHD",
+          "https://live02.sssjiwjs.app/live/03228629_tsc.m3u8"
+        ]
+      ]
+    }
+  ]
+}

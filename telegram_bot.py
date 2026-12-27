@@ -29,6 +29,8 @@ SITE_KEY_MAP = {
     "xoilac": "xoilac_url",
     "antlive": "antlive_url",
     "hoiquan": "hoiquan_url",
+    "btv": "btv_url",
+    "tfix": "tfix_url",
 }
 
 
@@ -138,11 +140,74 @@ def tg_send_file(token: str, chat_id: str, file_path: Path, caption: str = "") -
         tg_send_message(token, chat_id, f"Loi gui file: {exc}")
 
 
+def git_push_m3u() -> str:
+    """Tự động commit & push thethao_tonghop.m3u và thư mục logos/ lên GitHub nếu có repo .git."""
+    if not (BASE_DIR / ".git").exists() or not M3U_FILE.exists():
+        return ""
+    try:
+        add_targets = [M3U_FILE.name]
+        if (BASE_DIR / "logos").exists():
+            add_targets.append("logos")
+        subprocess.run(
+            ["git", "add", "-A", "--", *add_targets],
+            cwd=str(BASE_DIR),
+            capture_output=True,
+            text=True,
+            timeout=30,
+        )
+        diff = subprocess.run(
+            ["git", "diff", "--cached", "--quiet"],
+            cwd=str(BASE_DIR),
+            timeout=15,
+        )
+        if diff.returncode == 0:
+            return "\nGitHub: Không có thay đổi mới."
+        commit = subprocess.run(
+            ["git", "commit", "-m", "Auto update M3U & dual logos from Altare"],
+            cwd=str(BASE_DIR),
+            capture_output=True,
+            text=True,
+            timeout=30,
+        )
+        if commit.returncode != 0:
+            return f"\nGitHub: Lỗi commit ({(commit.stderr or commit.stdout).strip()[:120]})"
+        push = subprocess.run(
+            ["git", "push", "origin", "main"],
+            cwd=str(BASE_DIR),
+            capture_output=True,
+            text=True,
+            timeout=60,
+        )
+        if push.returncode != 0:
+            err_msg = (push.stderr or push.stdout).strip()
+            if "fetch first" in err_msg or "non-fast-forward" in err_msg:
+                # Đồng bộ commit mới trên GitHub nhưng luôn ưu tiên M3U & logos vừa quét trên VPS
+                subprocess.run(
+                    ["git", "pull", "--no-rebase", "-X", "ours", "--no-edit", "origin", "main"],
+                    cwd=str(BASE_DIR),
+                    capture_output=True,
+                    text=True,
+                    timeout=60,
+                )
+                push = subprocess.run(
+                    ["git", "push", "origin", "main"],
+                    cwd=str(BASE_DIR),
+                    capture_output=True,
+                    text=True,
+                    timeout=60,
+                )
+            if push.returncode != 0:
+                return f"\nGitHub: Lỗi push ({(push.stderr or push.stdout).strip()[:120]})"
+        return "\nGitHub: ✅ Đã cập nhật M3U & logo 2 đội mới nhất."
+    except Exception as exc:
+        return f"\nGitHub: Lỗi ({exc})"
+
+
 def run_scan(live_only: bool = False) -> tuple[bool, str]:
     if not SCAN_LOCK.acquire(blocking=False):
         return False, "⏳ Đang có một lượt quét chạy, vui lòng đợi xong..."
     try:
-        cmd = [sys.executable, str(GET_LINKS_SCRIPT), "--no-prompt"]
+        cmd = [sys.executable, str(GET_LINKS_SCRIPT), "--no-prompt", "--no-warp", "--skip-extra"]
         if live_only:
             cmd.append("--live-only")
         proc = subprocess.run(
@@ -167,11 +232,12 @@ def run_scan(live_only: bool = False) -> tuple[bool, str]:
         summary_lines = []
         for line in out.splitlines():
             s = line.strip()
-            if s.startswith(("Dang quet", "->", "So tran", "-", "Tong ket:", "Da dong bo", "Che do:")):
+            if s.startswith(("Dang quet", "Dang gop", "Dang bo qua", "->", "So tran", "-", "Tong ket:", "Da dong bo", "Che do:", "Logo 2 doi:")):
                 summary_lines.append(line)
         summary = "\n".join(summary_lines) if summary_lines else out[-1500:]
+        push_note = git_push_m3u()
         now_str = datetime.now().strftime("%H:%M %d/%m")
-        return True, f"✅ Quét xong lúc {now_str}:\n\n{summary}"
+        return True, f"✅ Quét xong lúc {now_str}:\n\n{summary}{push_note}"
     except Exception as exc:
         return False, f"❌ Lỗi chạy tool: {exc}"
     finally:
@@ -188,7 +254,7 @@ def help_text(cfg: dict) -> str:
         "• /live — Chỉ quét các trận đang LIVE\n"
         "• /file — Gửi file thethao_tonghop.m3u về Telegram\n"
         "• /doi <web> <link> — Đổi tên miền (vd: /doi xoilac https://xoilac87.co)\n"
-        "   (<web>: chuoichien | giovang | xoilac | antlive | hoiquan)\n"
+        "   (<web>: chuoichien | giovang | xoilac | antlive | hoiquan | btv | tfix)\n"
         "• /auto <phut> — Tự quét định kỳ (vd: /auto 60, tắt: /auto 0)\n"
         "• /status — Xem cấu hình hiện tại\n\n"
         f"⏱ Tự động quét: {auto_str}"
@@ -206,7 +272,7 @@ def handle_command(token: str, chat_id: str, text: str, cfg: dict) -> None:
         tg_send_message(token, chat_id, help_text(cfg))
     elif cmd in ("/quet", "/scan"):
         print(f"[{datetime.now().strftime('%H:%M:%S')}] Nhan lenh /quet -> dang quet 4 nguon...")
-        tg_send_message(token, chat_id, "🔄 Đang quét cả 4 nguồn (tự bật WARP Proxy cho Xôi Lạc & Antlive)...")
+        tg_send_message(token, chat_id, "🔄 Đang quét 4 nguồn VPS + gộp dữ liệu BTV/Antlive từ PC...")
         ok, msg = run_scan(live_only=False)
         tg_send_message(token, chat_id, msg)
     elif cmd == "/live":
@@ -251,6 +317,8 @@ def handle_command(token: str, chat_id: str, text: str, cfg: dict) -> None:
             f"• Xôi Lạc: {site_cfg.get('xoilac_url', '')}",
             f"• Antlive: {site_cfg.get('antlive_url', '')}",
             f"• Hội Quán: {site_cfg.get('hoiquan_url', '')}",
+            f"• BTV: {site_cfg.get('btv_url', 'https://bonghub.vip')}",
+            f"• TFIX: {site_cfg.get('tfix_url', 'https://tflix.su')}",
             f"• Chế độ link: {site_cfg.get('quality', 'fhd')}",
             f"• Tự động quét: {f'Mỗi {mins} phút' if mins > 0 else 'Tắt'}",
         ]
