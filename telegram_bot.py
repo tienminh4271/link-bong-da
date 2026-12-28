@@ -222,7 +222,7 @@ def run_scan(live_only: bool = False) -> tuple[bool, str]:
             encoding="utf-8",
             errors="replace",
             env={**os.environ, "PYTHONIOENCODING": "utf-8"},
-            timeout=180,
+            timeout=240,
         )
         out = (proc.stdout or "").strip()
         err = (proc.stderr or "").strip()

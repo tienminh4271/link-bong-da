@@ -55,6 +55,7 @@ GROUP_ENGLAND = "Bóng Đá Anh"
 GROUP_ITALY = "Bóng Đá Ý"
 GROUP_SPAIN = "Tây Ban Nha"
 GROUP_AUSTRALIA = "Bóng Đá Úc"
+GROUP_SAUDI = "Saudi Arabia"
 GROUP_FOOTBALL_OTHER = "Bóng Đá Khác"
 GROUP_OTHER_SPORT = "Thể Thao Khác"
 GROUP_BASKETBALL = "🏀 Bóng Rổ"
@@ -70,13 +71,15 @@ GROUP_ORDER = [
     GROUP_ITALY,
     GROUP_SPAIN,
     "Đức",
-    "Champions League",
-    "Europa League",
-    "AFC Champions League",
+    "UEFA Champions League",
+    "UEFA Europa League",
+    "UEFA Conference League",
+    "AFC Champions League Elite",
+    "AFC Champions League Two",
     "🏐 Bóng Chuyền",
     "V-League",
     "J League (Nhật)",
-    "Saudi Pro League",
+    GROUP_SAUDI,
     GROUP_AUSTRALIA,
     GROUP_FOOTBALL_OTHER,
     "🏓 Bóng Bàn",
@@ -255,9 +258,15 @@ def _is_serie_a(k: str, women: bool) -> bool:
 def _is_australia(k: str, women: bool) -> bool:
     if EXCLUDE_RE.search(k):
         return False
+    if women and re.search(r"\b(?:australia|australian|aussie|aus|uc)\b", k) and (
+        "league" in k or "bong da" in k or k.strip() in {"uc", "australia", "giai uc"}
+    ):
+        return True
     return bool(re.search(
-        r"\b(?:(?:australia|australian|aussie|aus|uc) )?a ?league(?: (?:men|women|nam|nu|w|youth))?\b|"
-        r"\b(?:vdqg|vo dich quoc gia|hang nhat) uc\b",
+        r"\b(?:(?:australia|australian|aussie|aus|uc) )?[aw] ?league(?: (?:men|women|nam|nu|w|youth))?\b|"
+        r"\b(?:giai )?(?:bong da )?(?:vdqg|vo dich quoc gia|hang nhat|cup) uc\b|"
+        r"\bgiai bong da uc\b|"
+        r"\b(?:australia|australian) (?:cup|championship)\b",
         k,
     ))
 
@@ -302,11 +311,30 @@ def _is_europa_league(k: str, women: bool) -> bool:
     ))
 
 
-def _is_afc_cl(k: str, women: bool) -> bool:
-    # AFC Champions League Elite / Two / (nữ) -> gộp 1 nhóm; bỏ U23/U20/futsal...
+def _is_conference_league(k: str, women: bool) -> bool:
+    return bool(re.search(
+        r"\b(?:uefa )?(?:europa )?conference league\b|\buecl\b|\bcup c3(?: chau au)?\b",
+        k,
+    ))
+
+
+def _is_afc_cl_two(k: str, women: bool) -> bool:
     if EXCLUDE_RE.search(k):
         return False
-    return bool(re.search(r"\bafc champions league\b|\bcup c[12] chau a\b", k))
+    return bool(re.search(
+        r"\bafc (?:giai vo dich )?champions(?: league)? (?:two|2)\b|"
+        r"\bacl ?(?:two|2)\b|\bafc cup\b|\bcup c2 chau a\b",
+        k,
+    ))
+
+
+def _is_afc_cl_elite(k: str, women: bool) -> bool:
+    if EXCLUDE_RE.search(k) or _is_afc_cl_two(k, women):
+        return False
+    return bool(re.search(
+        r"\bafc (?:giai vo dich )?champions(?: league)?(?: elite)?\b|\bcup c1 chau a\b",
+        k,
+    ))
 
 
 def _is_vleague(k: str, women: bool) -> bool:
@@ -336,11 +364,12 @@ def _is_championship(k: str, women: bool) -> bool:
 
 
 def _is_saudi(k: str, women: bool) -> bool:
-    if EXCLUDE_RE.search(k) or re.search(r"\b(cup|division|first|second|king|super)\b", k):
+    if EXCLUDE_RE.search(k):
         return False
-    if re.search(r"\bsaudi\b", k) and "league" in k:
-        return True
-    return bool(re.search(r"\bvdqg a rap\b", k))
+    return bool(re.search(
+        r"\bsaudi\b|\b(?:vdqg|vo dich quoc gia|hang nhat|hang 2|cup) a rap\b|\ba rap xe ut\b",
+        k,
+    ))
 
 
 FOOTBALL_RULES = [
@@ -349,12 +378,14 @@ FOOTBALL_RULES = [
     (GROUP_ITALY, _is_serie_a),
     (GROUP_SPAIN, _is_la_liga),
     ("Đức", _is_germany),
-    ("Champions League", _is_champions_league),
-    ("Europa League", _is_europa_league),
-    ("AFC Champions League", _is_afc_cl),
+    ("UEFA Champions League", _is_champions_league),
+    ("UEFA Europa League", _is_europa_league),
+    ("UEFA Conference League", _is_conference_league),
+    ("AFC Champions League Two", _is_afc_cl_two),
+    ("AFC Champions League Elite", _is_afc_cl_elite),
     ("V-League", _is_vleague),
     ("J League (Nhật)", _is_jleague),
-    ("Saudi Pro League", _is_saudi),
+    (GROUP_SAUDI, _is_saudi),
     (GROUP_AUSTRALIA, _is_australia),
 ]
 
@@ -481,12 +512,14 @@ def http_get(
     headers: dict | None = None,
     timeout: int = 15,
     proxy_url: str = "",
+    retries: int = 3,
 ) -> str:
     h = {"User-Agent": USER_AGENT}
     if headers:
         h.update(headers)
     last_exc: Exception | None = None
-    for attempt in range(3):
+    attempts = max(1, int(retries))
+    for attempt in range(attempts):
         try:
             if proxy_url:
                 import requests  # type: ignore
@@ -504,15 +537,21 @@ def http_get(
                 return resp.read().decode("utf-8", "ignore")
         except Exception as exc:  # thử lại khi rớt mạng / bị reset tạm thời
             last_exc = exc
-            time.sleep(0.8 * (attempt + 1))
+            if attempt + 1 < attempts:
+                time.sleep(0.8 * (attempt + 1))
     raise last_exc  # type: ignore[misc]
 
 
-def http_get_json(url: str, headers: dict | None = None, timeout: int = 15) -> dict:
+def http_get_json(
+    url: str,
+    headers: dict | None = None,
+    timeout: int = 15,
+    retries: int = 3,
+) -> dict:
     h = {"Accept": "application/json"}
     if headers:
         h.update(headers)
-    return json.loads(http_get(url, headers=h, timeout=timeout))
+    return json.loads(http_get(url, headers=h, timeout=timeout, retries=retries))
 
 
 def load_config() -> dict:
@@ -561,7 +600,7 @@ def parse_vn_time_to_ts(time_str: str) -> int:
     """Chuyển chuỗi 'HH:MM dd/mm' (giờ VN) sang Unix timestamp để sắp xếp đúng thứ tự."""
     if not time_str:
         return 0
-    m = re.search(r"(\d{1,2}):(\d{2})\s+(\d{1,2})/(\d{1,2})", time_str)
+    m = re.search(r"(\d{1,2}):(\d{2})\s+(\d{1,2})[/.-](\d{1,2})", time_str)
     if not m:
         return 0
     try:
@@ -626,6 +665,360 @@ def select_streams(
             seen.add(best_url)
             out.append((blv, best_label, best_url))
     return out
+
+
+def _safe_int(val) -> int | None:
+    if val is None or val == "" or isinstance(val, bool):
+        return None
+    try:
+        return int(float(str(val).strip()))
+    except Exception:
+        return None
+
+
+def _extract_chuoichien_score(m: dict, status_raw: str) -> dict:
+    """Trích xuất tỷ số, thời gian & trạng thái an toàn từ API Chuối Chiên."""
+    st = (status_raw or "").strip().lower()
+    cat = sport_category(m.get("sport") or "football")
+    score_obj = m.get("score") or m.get("scores") or {}
+    if not isinstance(score_obj, dict):
+        score_obj = {}
+    ft_obj = score_obj.get("fulltime") or score_obj.get("ft") or score_obj.get("current") or {}
+    ht_obj = score_obj.get("halftime") or score_obj.get("ht") or {}
+    home_sc = _safe_int(
+        ft_obj.get("home") if isinstance(ft_obj, dict) else None
+    )
+    away_sc = _safe_int(
+        ft_obj.get("away") if isinstance(ft_obj, dict) else None
+    )
+    if home_sc is None:
+        home_sc = _safe_int(score_obj.get("home") if score_obj else m.get("homeScore"))
+    if away_sc is None:
+        away_sc = _safe_int(score_obj.get("away") if score_obj else m.get("awayScore"))
+    ht_str = ""
+    if isinstance(ht_obj, dict):
+        hh, ha = _safe_int(ht_obj.get("home")), _safe_int(ht_obj.get("away"))
+        if hh is not None and ha is not None:
+            ht_str = f"{hh}-{ha}"
+    minute = _safe_int(m.get("elapsed") or m.get("minute") or (m.get("time") or {}).get("elapsed") if isinstance(m.get("time"), dict) else m.get("elapsed") or m.get("minute"))
+    is_ft = st in FINISHED_STATUSES
+    is_ns = st in NOT_STARTED_STATUSES
+    is_ht = st in {"ht", "half", "break"}
+    if is_ft:
+        norm_status, label = "FT", "Kết thúc"
+    elif is_ht:
+        norm_status, label = "HT", "HT"
+    elif is_ns:
+        norm_status, label = "NS", "Sắp đá"
+    else:
+        norm_status = "LIVE"
+        if cat == "tennis":
+            label = f"SET {minute}" if minute and 1 <= minute <= 5 else st.upper() or "LIVE"
+        elif minute is not None and minute > 0:
+            label = f"{minute}'"
+        else:
+            label = st.upper() if st and st not in {"live", "inprogress"} else "LIVE"
+    return {
+        "status": norm_status,
+        "status_label": label,
+        "home_score": home_sc,
+        "away_score": away_sc,
+        "ht_score": ht_str,
+        "minute": minute,
+        "clock": f"{minute}'" if (minute is not None and cat == "football" and not is_ht and not is_ft) else "",
+        "periods": [],
+        "sets": [],
+        "game_points": [],
+        "server": "",
+    }
+
+
+def _extract_giovang_score(item: dict, data: dict, status_code: str, is_live: bool) -> dict:
+    """Trích xuất tỷ số, thời gian & trạng thái an toàn từ API Giờ Vàng."""
+    src = data or item or {}
+    st = (status_code or str(src.get("status_code") or "")).strip().upper()
+    sport = src.get("type") or item.get("type") or "football"
+    cat = sport_category(sport)
+    sc = src.get("scores") or src.get("score") or item.get("scores") or item.get("score") or {}
+    home_sc: int | None = None
+    away_sc: int | None = None
+    ht_str = ""
+    periods: list[list[int | None]] = []
+    sets: list[list[int | None]] = []
+    game_points: list[str] = []
+    if isinstance(sc, dict):
+        ft = sc.get("fulltime") or sc.get("ft") or sc.get("current") or {}
+        if isinstance(ft, dict) and (ft.get("home") is not None or ft.get("away") is not None):
+            home_sc = _safe_int(ft.get("home"))
+            away_sc = _safe_int(ft.get("away"))
+        else:
+            h_val = sc.get("home")
+            a_val = sc.get("away")
+            if isinstance(h_val, dict) or isinstance(a_val, dict):
+                h_val = h_val or {}
+                a_val = a_val or {}
+                home_sc = _safe_int(h_val.get("total") if h_val.get("total") is not None else h_val.get("current"))
+                away_sc = _safe_int(a_val.get("total") if a_val.get("total") is not None else a_val.get("current"))
+                if cat == "basketball":
+                    for qk in ("quarter_1", "quarter_2", "quarter_3", "quarter_4"):
+                        qh, qa = _safe_int(h_val.get(qk)), _safe_int(a_val.get(qk))
+                        if qh is not None or qa is not None:
+                            periods.append([qh, qa])
+                elif cat == "tennis":
+                    for sk in ("set_1", "set_2", "set_3", "set_4", "set_5"):
+                        sh, sa = _safe_int(h_val.get(sk)), _safe_int(a_val.get(sk))
+                        if sh is not None or sa is not None:
+                            sets.append([sh, sa])
+            else:
+                home_sc = _safe_int(h_val)
+                away_sc = _safe_int(a_val)
+        ht = sc.get("ht") or sc.get("halftime") or {}
+        if isinstance(ht, dict):
+            hh, ha = _safe_int(ht.get("home")), _safe_int(ht.get("away"))
+            if hh is not None and ha is not None:
+                ht_str = f"{hh}-{ha}"
+    elif isinstance(sc, str) and "-" in sc:
+        parts = sc.split("-", 1)
+        home_sc, away_sc = _safe_int(parts[0]), _safe_int(parts[1])
+
+    if home_sc is None:
+        home_sc = _safe_int(src.get("home_score") or item.get("home_score"))
+    if away_sc is None:
+        away_sc = _safe_int(src.get("away_score") or item.get("away_score"))
+
+    live_time_str = str(src.get("live_time") or item.get("live_time") or "").strip()
+    minute = _safe_int(src.get("time_elapsed") or src.get("minute") or src.get("elapsed") or item.get("time_elapsed") or item.get("minute"))
+    clock_str = str(src.get("timer") or src.get("clock") or live_time_str or "").strip()
+    is_ft = st in {"FT", "AET", "PEN", "CANC", "PST", "ENDED", "FINISHED"} and not is_live
+    is_ht = st in {"HT", "HALF", "BREAK"}
+    if is_ft:
+        norm_status, label = "FT", "Kết thúc"
+    elif is_ht:
+        norm_status, label = "HT", "HT"
+    elif not is_live and st in {"", "NS", "TBD"}:
+        norm_status, label = "NS", "Sắp đá"
+        if not (home_sc or away_sc):
+            home_sc, away_sc = None, None
+    else:
+        norm_status = "LIVE"
+        if cat == "basketball" and st.startswith("Q"):
+            label = f"{st} • {clock_str}" if clock_str else st
+        elif cat == "tennis" and (st.startswith("S") or st.startswith("SET")):
+            label = st.replace("S", "SET ") if re.fullmatch(r"S\d", st) else st
+        elif minute is not None and minute > 0 and cat == "football":
+            label = f"{minute}'"
+        elif clock_str:
+            label = clock_str
+        else:
+            label = st if st and st not in {"LIVE", "INPROGRESS"} else "LIVE"
+
+    return {
+        "status": norm_status,
+        "status_label": label,
+        "home_score": home_sc,
+        "away_score": away_sc,
+        "ht_score": ht_str,
+        "minute": minute,
+        "clock": clock_str or (f"{minute}'" if (minute is not None and cat == "football" and not is_ht and not is_ft) else ""),
+        "periods": periods,
+        "sets": sets,
+        "game_points": game_points,
+        "server": str(src.get("server") or "").strip().lower(),
+    }
+
+
+def _extract_antlive_score(res_m: dict, sport: str, is_live: bool) -> dict:
+    """Trích xuất tỷ số, hiệp/set & giao bóng từ dữ liệu matchStatus/homeScores kiểu AiScore (Antlive)."""
+    cat = sport_category(sport)
+    ms = _safe_int(res_m.get("matchStatus")) or 0
+    st_id = _safe_int(res_m.get("statusId")) or 0
+    h_arr = res_m.get("homeScores") if isinstance(res_m.get("homeScores"), list) else []
+    a_arr = res_m.get("awayScores") if isinstance(res_m.get("awayScores"), list) else []
+
+    home_sc: int | None = None
+    away_sc: int | None = None
+    ht_str = ""
+    periods: list[list[int | None]] = []
+    sets: list[list[int | None]] = []
+    game_points: list[str] = []
+    server = ""
+
+    if cat == "football" and len(h_arr) >= 1 and len(a_arr) >= 1:
+        home_sc = _safe_int(h_arr[0])
+        away_sc = _safe_int(a_arr[0])
+        if len(h_arr) >= 2 and len(a_arr) >= 2:
+            hh, ha = _safe_int(h_arr[1]), _safe_int(a_arr[1])
+            if hh is not None and ha is not None:
+                ht_str = f"{hh}-{ha}"
+    elif cat == "basketball" and len(h_arr) >= 1 and len(a_arr) >= 1:
+        for i in range(min(4, len(h_arr), len(a_arr))):
+            periods.append([_safe_int(h_arr[i]), _safe_int(a_arr[i])])
+        # AiScore basketball: tổng điểm thường là tổng 4 hiệp (+OT nếu có)
+        hs_vals = [_safe_int(x) for x in h_arr if _safe_int(x) is not None]
+        as_vals = [_safe_int(x) for x in a_arr if _safe_int(x) is not None]
+        if hs_vals and as_vals:
+            home_sc = sum(hs_vals)
+            away_sc = sum(as_vals)
+    elif cat == "tennis" and len(h_arr) >= 1 and len(a_arr) >= 1:
+        # AiScore tennis: mảng phần tử là từng set
+        sets_won_h = 0
+        sets_won_a = 0
+        for i in range(min(5, len(h_arr), len(a_arr))):
+            sh, sa = _safe_int(h_arr[i]), _safe_int(a_arr[i])
+            if sh is not None or sa is not None:
+                sets.append([sh, sa])
+                if (sh or 0) > (sa or 0) and (sh or 0) >= 6:
+                    sets_won_h += 1
+                elif (sa or 0) > (sh or 0) and (sa or 0) >= 6:
+                    sets_won_a += 1
+        home_sc = _safe_int(res_m.get("homeScore")) if res_m.get("homeScore") is not None else sets_won_h
+        away_sc = _safe_int(res_m.get("awayScore")) if res_m.get("awayScore") is not None else sets_won_a
+        srv = _safe_int(res_m.get("serve") or res_m.get("serving"))
+        if srv == 1:
+            server = "home"
+        elif srv == 2:
+            server = "away"
+        if isinstance(res_m.get("gamePoints"), list) and len(res_m["gamePoints"]) == 2:
+            game_points = [str(res_m["gamePoints"][0]), str(res_m["gamePoints"][1])]
+
+    is_ft = ms in {3, 4, 8} or st_id in {8, 9, 10, 11, 12, 13, 100}
+    is_ht = (cat == "football" and st_id == 3)
+    match_ts = _safe_int(res_m.get("matchTime")) or 0
+    not_started_by_time = match_ts > 0 and match_ts > int(time.time()) + 120
+    minute = _safe_int(res_m.get("minute") or res_m.get("elapsed"))
+    if is_ft:
+        norm_status, label = "FT", "Kết thúc"
+    elif is_ht:
+        norm_status, label = "HT", "HT"
+    elif not_started_by_time or (ms in {0, 1} and not (home_sc or away_sc)):
+        norm_status, label = "NS", "Sắp đá"
+        home_sc, away_sc = None, None
+        periods, sets, game_points = [], [], []
+        ht_str = ""
+    elif ms == 2 or (is_live and not not_started_by_time):
+        norm_status = "LIVE"
+        if cat == "tennis":
+            label = f"SET {max(1, len(sets))}"
+        elif cat == "basketball":
+            q_num = max(1, min(4, sum(1 for p in periods if (p[0] or 0) + (p[1] or 0) > 0)))
+            label = f"Q{q_num}"
+        elif minute is not None and minute > 0:
+            label = f"{minute}'"
+        else:
+            label = "LIVE"
+    else:
+        norm_status, label = "NS", "Sắp đá"
+
+    return {
+        "status": norm_status,
+        "status_label": label,
+        "home_score": home_sc,
+        "away_score": away_sc,
+        "ht_score": ht_str,
+        "minute": minute,
+        "clock": f"{minute}'" if (minute is not None and cat == "football" and not is_ht and not is_ft) else "",
+        "periods": periods,
+        "sets": sets,
+        "game_points": game_points,
+        "server": server,
+    }
+
+
+def _match_score_key(home: str, away: str) -> str:
+    h = plain(home or "")
+    a = plain(away or "")
+    return f"{h}__{a}" if a else h
+
+
+def build_live_scores_payload(all_matches: list[dict], extra_finished: list[dict] | None = None) -> dict:
+    """Xây dựng payload live_scores.json nhẹ cho MPV Studio (tự động cập nhật & ẩn FT sau 60s)."""
+    now_ts = int(time.time())
+    by_id: dict[str, dict] = {}
+    by_key: dict[str, dict] = {}
+    items: list[dict] = []
+
+    def push_record(m: dict, force_ft: bool = False) -> None:
+        sc = dict(m.get("score_info") or {})
+        home = (m.get("home") or "").strip()
+        away = (m.get("away") or "").strip()
+        if not home:
+            return
+        cat = sport_category(m.get("sport") or "football")
+        status = sc.get("status") or ("FT" if force_ft or is_match_finished(m) else ("LIVE" if is_match_live(m) else "NS"))
+        if force_ft or is_match_finished(m):
+            status = "FT"
+        status_label = sc.get("status_label") or ("Kết thúc" if status == "FT" else ("LIVE" if status == "LIVE" else "Sắp đá"))
+        rec = {
+            "id": str(m.get("id") or ""),
+            "source": m.get("source") or "",
+            "sport": cat,
+            "league": (m.get("raw_league") or m.get("league") or "").strip(),
+            "home": home,
+            "away": away,
+            "home_logo": (m.get("home_logo") or "").strip(),
+            "away_logo": (m.get("away_logo") or "").strip(),
+            "time_str": (m.get("time_str") or "").strip(),
+            "ts": int(m.get("ts") or 0),
+            "status": status,
+            "status_label": status_label,
+            "home_score": sc.get("home_score"),
+            "away_score": sc.get("away_score"),
+            "ht_score": sc.get("ht_score") or "",
+            "minute": sc.get("minute"),
+            "clock": sc.get("clock") or "",
+            "periods": sc.get("periods") or [],
+            "sets": sc.get("sets") or [],
+            "game_points": sc.get("game_points") or [],
+            "server": sc.get("server") or "",
+            "finished_at": now_ts if status == "FT" else 0,
+            "updated_at": now_ts,
+        }
+        key = _match_score_key(home, away)
+        prev = by_key.get(key)
+        # Ưu tiên bản ghi có tỷ số thực tế, chi tiết set/quarter, và thứ tự nguồn: XoiLac86 > GioVang > Antlive/ChuoiChien
+        def _rank(r: dict) -> tuple[int, int, int, int]:
+            has_sc = 1 if (r.get("home_score") is not None and r.get("away_score") is not None) else 0
+            has_detail = 1 if (r.get("periods") or r.get("sets") or r.get("clock")) else 0
+            live_rank = 2 if r.get("status") in {"LIVE", "HT"} else (1 if r.get("status") == "FT" else 0)
+            src_rank = {"XoiLac86": 3, "GioVang": 2, "Antlive": 1, "ChuoiChien": 1}.get(r.get("source") or "", 0)
+            return (has_sc, has_detail, src_rank, live_rank)
+        if prev is None or _rank(rec) >= _rank(prev):
+            by_key[key] = rec
+            if rec["id"]:
+                by_id[rec["id"]] = rec
+
+    for m in all_matches:
+        push_record(m, force_ft=False)
+    for fm in extra_finished or []:
+        push_record(fm, force_ft=True)
+
+    items = list(by_key.values())
+    return {
+        "updated_at": now_ts,
+        "updated_vn": format_vn_time_ts(now_ts),
+        "count": len(items),
+        "by_id": by_id,
+        "by_key": by_key,
+    }
+
+
+def _save_live_scores(payload: dict, out_path: Path, drive_out_raw: str = "") -> None:
+    scores_local = out_path.with_name("live_scores.json")
+    try:
+        scores_local.parent.mkdir(parents=True, exist_ok=True)
+        scores_local.write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
+        print(f"Da luu file ty so live tai: {scores_local} ({payload.get('count', 0)} tran)")
+    except Exception as exc:
+        print(f"[Canh bao] Khong ghi duoc live_scores.json ({scores_local}): {exc}")
+
+    if drive_out_raw:
+        drive_scores = Path(drive_out_raw).with_name("live_scores.json")
+        if drive_scores.parent.exists() and drive_scores.resolve() != scores_local.resolve():
+            try:
+                drive_scores.write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
+                print(f"Da dong bo live_scores.json len Google Drive: {drive_scores}")
+            except Exception as exc:
+                print(f"[Canh bao] Khong ghi de duoc live_scores.json tren Drive ({drive_scores}): {exc}")
 
 
 # ---------------------------------------------------------------------------
@@ -716,6 +1109,7 @@ def fetch_chuoichien(site_url: str, quality_mode: str, live_only: bool) -> list[
                 "live": live,
                 "time_str": vn_time,
                 "ts": ts,
+                "score_info": _extract_chuoichien_score(m, status),
                 "referer": referer,
                 "streams": picked,
             }
@@ -821,6 +1215,7 @@ def fetch_giovang(site_url: str, quality_mode: str, live_only: bool) -> list[dic
             "live": is_live,
             "time_str": format_vn_time_ts(ts),
             "ts": ts,
+            "score_info": _extract_giovang_score(item, data, str(data.get("status_code") or item.get("status_code") or ""), is_live),
             "referer": f"{site_url}/",
             "streams": picked,
         }
@@ -933,6 +1328,174 @@ def resolve_final_origin(url: str, proxy_url: str = "") -> str:
     except Exception:
         pass
     return url.rstrip("/")
+
+
+def _fmt_mmss(sec: int | None) -> str:
+    if sec is None or sec < 0:
+        return ""
+    m, s = divmod(int(sec), 60)
+    return f"{m:02d}:{s:02d}"
+
+
+def _fetch_xoilac_detail_live(html: str, site_url: str, proxy_url: str = "") -> dict[str, dict]:
+    """Lấy tỷ số, đồng hồ, hiệp/set, điểm game & người giao bóng trực tiếp từ API detail_live của Xôi Lạc."""
+    m = re.search(r"var\s+sport_data\s*=\s*(\{.*?\});", html, re.S)
+    apis: dict[str, str] = {
+        "football": "https://fb-api.sportliveapiz.com/football",
+        "basketball": "https://bkb.sportflowlivez.com/basketball",
+        "tennis": "https://tn.sportflowlivez.com/tennis",
+    }
+    if m:
+        try:
+            sd = json.loads(m.group(1))
+            for sp_name, obj in sd.items():
+                if isinstance(obj, dict) and obj.get("api") and sp_name in ("football", "basketball", "tennis", "volleyball"):
+                    apis[sp_name] = str(obj["api"]).rstrip("/")
+        except Exception:
+            pass
+
+    hdrs = {"Referer": f"{site_url}/", "Accept": "application/json"}
+    out: dict[str, dict] = {}
+
+    for sp_name, base_url in apis.items():
+        try:
+            raw = http_get(f"{base_url}/match/detail_live", headers=hdrs, timeout=8, proxy_url=proxy_url)
+            payload = json.loads(raw)
+            rows = payload.get("results") or []
+        except Exception:
+            continue
+
+        for row in rows:
+            if not isinstance(row, dict):
+                continue
+            fid = str(row.get("id") or "").strip()
+            sc = row.get("score")
+            if not fid or not isinstance(sc, list) or len(sc) < 3:
+                continue
+
+            st_id = _safe_int(sc[1]) or 0
+
+            if sp_name == "tennis" and len(sc) >= 4 and isinstance(sc[3], dict):
+                obj = sc[3]
+                srv_num = _safe_int(sc[2]) or 0
+                server = "home" if srv_num == 1 else ("away" if srv_num == 2 else "")
+                ft = obj.get("ft") if isinstance(obj.get("ft"), list) and len(obj["ft"]) >= 2 else [0, 0]
+                sets: list[list[int | None]] = []
+                for pk in ("p1", "p2", "p3", "p4", "p5"):
+                    pv = obj.get(pk)
+                    if isinstance(pv, list) and len(pv) >= 2:
+                        sets.append([_safe_int(pv[0]), _safe_int(pv[1])])
+                pt = obj.get("pt") if isinstance(obj.get("pt"), list) and len(obj["pt"]) >= 2 else []
+                game_pts = [str(pt[0]), str(pt[1])] if pt else []
+                is_ft = st_id in {100, 10, 11, 12, 13}
+                if is_ft:
+                    norm_st, lbl = "FT", "Kết thúc"
+                elif 51 <= st_id <= 55:
+                    norm_st, lbl = "LIVE", f"SET {st_id - 50}"
+                elif st_id >= 2:
+                    norm_st, lbl = "LIVE", f"SET {max(1, len(sets))}"
+                else:
+                    norm_st, lbl = "NS", "Sắp đá"
+                out[fid] = {
+                    "status": norm_st,
+                    "status_label": lbl,
+                    "home_score": _safe_int(ft[0]),
+                    "away_score": _safe_int(ft[1]),
+                    "ht_score": "",
+                    "minute": None,
+                    "clock": "",
+                    "periods": [],
+                    "sets": sets,
+                    "game_points": game_pts,
+                    "server": server,
+                }
+
+            elif sp_name == "basketball" and len(sc) >= 5 and isinstance(sc[3], list) and isinstance(sc[4], list):
+                rem_sec = _safe_int(sc[2])
+                h_arr, a_arr = sc[3], sc[4]
+                periods: list[list[int | None]] = []
+                for i in range(min(4, len(h_arr), len(a_arr))):
+                    periods.append([_safe_int(h_arr[i]), _safe_int(a_arr[i])])
+                home_sc = sum(_safe_int(x) or 0 for x in h_arr)
+                away_sc = sum(_safe_int(x) or 0 for x in a_arr)
+                is_ft = st_id in {10, 11, 12, 13, 100}
+                q_map = {2: "Q1", 4: "Q2", 6: "Q3", 8: "Q4", 9: "OT"}
+                clock_str = _fmt_mmss(rem_sec) if (rem_sec is not None and not is_ft) else ""
+                if is_ft:
+                    norm_st, lbl = "FT", "Kết thúc"
+                elif st_id in q_map:
+                    q_lbl = q_map[st_id]
+                    norm_st, lbl = "LIVE", (f"{q_lbl} • {clock_str}" if clock_str else q_lbl)
+                elif st_id in {3, 5, 7}:
+                    norm_st, lbl = "HT", "HT"
+                elif st_id >= 2:
+                    norm_st, lbl = "LIVE", (f"Q4 • {clock_str}" if clock_str else "LIVE")
+                else:
+                    norm_st, lbl = "NS", "Sắp đá"
+                out[fid] = {
+                    "status": norm_st,
+                    "status_label": lbl,
+                    "home_score": home_sc,
+                    "away_score": away_sc,
+                    "ht_score": "",
+                    "minute": None,
+                    "clock": clock_str,
+                    "periods": periods,
+                    "sets": [],
+                    "game_points": [],
+                    "server": "",
+                }
+
+            elif sp_name == "football" and len(sc) >= 4 and isinstance(sc[2], list) and isinstance(sc[3], list):
+                h_arr, a_arr = sc[2], sc[3]
+                home_sc = _safe_int(h_arr[0]) if h_arr else None
+                away_sc = _safe_int(a_arr[0]) if a_arr else None
+                hh = _safe_int(h_arr[1]) if len(h_arr) >= 2 else None
+                ha = _safe_int(a_arr[1]) if len(a_arr) >= 2 else None
+                ht_str = f"{hh}-{ha}" if (hh is not None and ha is not None) else ""
+                kick_ts = _safe_int(sc[4]) if len(sc) >= 5 else None
+                now_sec = int(time.time())
+                minute: int | None = None
+                clock_str = ""
+                is_ft = st_id in {8, 9, 10, 11, 12, 13, 100}
+                is_ht = st_id == 3
+                if is_ft:
+                    norm_st, lbl = "FT", "Kết thúc"
+                elif is_ht:
+                    norm_st, lbl = "HT", "HT"
+                elif st_id in {2, 4, 5, 6, 7}:
+                    norm_st = "LIVE"
+                    if kick_ts and kick_ts > 1_000_000_000 and now_sec >= kick_ts:
+                        elapsed_min = int((now_sec - kick_ts) // 60)
+                        if st_id == 2:
+                            minute = elapsed_min + 1
+                            clock_str = f"45+{minute - 45}'" if minute > 45 else f"{minute}'"
+                        elif st_id == 4:
+                            minute = elapsed_min + 46
+                            clock_str = f"90+{minute - 90}'" if minute > 90 else f"{minute}'"
+                        elif st_id == 5:
+                            minute = elapsed_min + 91
+                            clock_str = f"{minute}'"
+                        elif st_id == 6:
+                            minute = elapsed_min + 106
+                            clock_str = f"{minute}'"
+                    lbl = clock_str or {2: "H1", 4: "H2", 5: "HP1", 6: "HP2", 7: "PEN"}.get(st_id, "LIVE")
+                else:
+                    norm_st, lbl = "NS", "Sắp đá"
+                out[fid] = {
+                    "status": norm_st,
+                    "status_label": lbl,
+                    "home_score": home_sc,
+                    "away_score": away_sc,
+                    "ht_score": ht_str,
+                    "minute": minute,
+                    "clock": clock_str,
+                    "periods": [],
+                    "sets": [],
+                    "game_points": [],
+                    "server": "",
+                }
+    return out
 
 
 def fetch_xoilac(
@@ -1075,6 +1638,7 @@ def fetch_xoilac(
         if all_player_urls
         else {}
     )
+    live_scores_map = _fetch_xoilac_detail_live(html, site_url, proxy_url=proxy_url)
 
     results: list[dict] = []
     for r in rooms:
@@ -1107,6 +1671,7 @@ def fetch_xoilac(
                 "live": r["live"],
                 "time_str": r["time_str"],
                 "ts": parse_vn_time_to_ts(r["time_str"]),
+                "score_info": live_scores_map.get(r["fid"]) or {},
                 "referer": player_referer,
                 "streams": picked,
             }
@@ -1346,6 +1911,7 @@ def fetch_antlive(
                 "live": room_live,
                 "time_str": format_vn_time_ts(ts),
                 "ts": ts,
+                "score_info": _extract_antlive_score(((linked_match.get("result") or {}).get("match") or {}) if linked_match else {}, sport, room_live),
                 "referer": f"{site_url}/",
                 "streams": picked,
             }
@@ -1417,6 +1983,7 @@ def fetch_antlive(
                     "live": is_live,
                     "time_str": format_vn_time_ts(ts),
                     "ts": ts,
+                    "score_info": _extract_antlive_score(res_m, sport, is_live),
                     "referer": f"{site_url}/",
                     "streams": picked,
                 }
@@ -1772,7 +2339,7 @@ def fetch_tfix(
     def _resolve_aq(eu: str) -> tuple[str, str, str]:
         player_url = f"{base}{eu}"
         try:
-            html = http_get(player_url, headers={"Referer": f"{base}/"}, timeout=15)
+            html = http_get(player_url, headers={"Referer": f"{base}/"}, timeout=6, retries=1)
             m_auth = re.search(r'PLAYBACK_AUTHORIZATION="([^"]+)"', html)
             m_api = re.search(r'CHANNEL_API="([^"]+)"', html)
             if not m_auth or not m_api:
@@ -1784,7 +2351,8 @@ def fetch_tfix(
                     "X-TFLIX-Playback": m_auth.group(1),
                     "Accept": "application/json",
                 },
-                timeout=15,
+                timeout=6,
+                retries=1,
             )
             src = (data.get("url") or "").strip()
             ck = (data.get("clearKey") or "").strip()
@@ -1796,10 +2364,28 @@ def fetch_tfix(
 
     aq_map: dict[str, tuple[str, str]] = {}
     if unique_players:
-        with ThreadPoolExecutor(max_workers=8) as pool:
-            for eu, src, ck in pool.map(_resolve_aq, sorted(unique_players)):
-                if src:
-                    aq_map[eu] = (src, ck)
+        sorted_players = sorted(unique_players)
+        # Thử trước 1 kênh AQ: nếu /player/ bị timeout/chặn thì bỏ qua nhanh,
+        # vẫn giữ đầy đủ các link kpores.ru/embed/... để không làm treo cả lượt quét.
+        first_eu, first_src, first_ck = _resolve_aq(sorted_players[0])
+        if first_src:
+            aq_map[first_eu] = (first_src, first_ck)
+            remaining = sorted_players[1:]
+            if remaining:
+                aq_deadline = time.time() + 25
+                with ThreadPoolExecutor(max_workers=8) as pool:
+                    futures = [pool.submit(_resolve_aq, eu) for eu in remaining]
+                    for fut in as_completed(futures):
+                        if time.time() > aq_deadline:
+                            break
+                        try:
+                            eu, src, ck = fut.result(timeout=1)
+                            if src:
+                                aq_map[eu] = (src, ck)
+                        except Exception:
+                            pass
+        else:
+            print("  -> [TFIX] /player/ AQ khong phan hoi, bo qua nhanh (giu link embed kpores).")
 
     def _q_rank(label: str, is_aq: bool) -> int:
         u = label.upper()
@@ -2189,6 +2775,28 @@ def build_m3u(all_matches: list[dict]) -> tuple[str, int, int, int]:
             prefix = f"⏰ {icon} {m['time_str']}" if m.get("time_str") else f"📅 {icon} Sắp đá"
         match_title = f"{m['home']} vs {m['away']}" if m["away"] else m["home"]
         raw_lg = sanitize_attr((m.get("raw_league") or "").strip())
+        # Chuẩn hóa nhãn giải cho 5 tab cúp châu Âu / châu Á sang tiếng Anh gọn nhất (không đụng V-League)
+        if main_group in (
+            "UEFA Champions League",
+            "UEFA Europa League",
+            "UEFA Conference League",
+            "AFC Champions League Elite",
+            "AFC Champions League Two",
+        ):
+            raw_lg = main_group
+        elif main_group == GROUP_AUSTRALIA:
+            lg_plain = plain(raw_lg)
+            if "cup" in lg_plain:
+                raw_lg = "Australia Cup"
+            elif (
+                WOMEN_RE.search(lg_plain)
+                or re.search(r"\bw ?league\b", lg_plain)
+                or m.get("home", "").endswith(" Nữ")
+                or m.get("away", "").endswith(" Nữ")
+            ):
+                raw_lg = "A-League Women"
+            else:
+                raw_lg = "A-League Men"
         # Hiển thị tên giải đấu trên góc trái thẻ cho mọi môn/nhóm (tránh lặp nếu trùng y hệt tên tab)
         plain_grp = plain(main_group)
         plain_lg = plain(raw_lg)
@@ -2398,6 +3006,9 @@ def main() -> None:
         extra_path.parent.mkdir(parents=True, exist_ok=True)
         extra_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
         print(f"\nDa xuat {len(all_matches)} tran (BTV + Antlive) tai: {extra_path}")
+
+        scores_payload = build_live_scores_payload(all_matches)
+        _save_live_scores(scores_payload, out_path, cfg.get("drive_out") or "")
         return
 
     # Chuối Chiên, Giờ Vàng, Hội Quán, TFIX (+ BTV nếu không bật --skip-extra)
@@ -2476,6 +3087,10 @@ def main() -> None:
                 print(f"Da dong bo ghi de Google Drive: {drive_path}")
             except Exception as exc:
                 print(f"[Canh bao] Khong ghi de duoc Google Drive ({drive_path}): {exc}")
+
+    # Xuất thêm live_scores.json nhẹ cho MPV Studio (cập nhật tỷ số/thời gian & tự ẩn FT sau 60s)
+    scores_payload = build_live_scores_payload(all_matches)
+    _save_live_scores(scores_payload, out_path, drive_out_raw)
 
     mode_text = "FullHD (hoac 1 link du phong)" if quality_mode == "fhd" else "Tat ca link"
     print(f"\nChe do: {mode_text}")
